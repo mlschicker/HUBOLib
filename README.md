@@ -201,6 +201,6 @@ HUBOLib/
 
 ## References
 
-- **hues**: HUBO modelling, solving, and bounds ([`../hues`](../hues))
+- **hues**: HUBO modelling, solving, and bounds ([`hues`](https://github.com/mlschicker/hues))
 - **PACE 2025**: Hitting Set challenge — source for `08-cover-problems`
-- **HUBO/HUSO format**: [`../hues/FILE_FORMAT.md`](../hues/FILE_FORMAT.md)
+- **HUBO/HUSO format**: [`FILE_FORMAT.md`](./FILE_FORMAT.md)
