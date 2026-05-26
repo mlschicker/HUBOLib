@@ -1,0 +1,65 @@
+[INFO] date/time : 2026-05-23 16:04:57 +02:00
+[INFO] hardware  : host=htc-cmp522, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./09-random-hubo/results/hues//logs/random_hubo_n040_m080_k03_s06.log -s ./09-random-hubo/results/hues//solutions/random_hubo_n040_m080_k03_s06.sol ./09-random-hubo/models/hubo/instances/random_hubo_n040_m080_k03_s06.hubo
+[INFO] 
+[INFO] reading ./09-random-hubo/models/hubo/instances/random_hubo_n040_m080_k03_s06.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Bin  n_vars=40  n_terms=80  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Bin, vars=40, terms=80
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 40 -> 34, terms 80 -> 75
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.000s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Bin, n_vars=34, n_terms=75
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=34, n_terms=75, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-167.90030072689302, iters=258332, time=0.008s, tts=0.001s
+[INFO] Tabu: n_vars=34, n_terms=75, restarts=1, tenure=6, max_iter=68000
+[INFO] Tabu finished: status=completed, obj=-167.90030072703772, iters=68000, time=0.025s, tts=0.025s
+[INFO] PT: n_vars=34, n_terms=75, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-167.90030072689285, iters=32640000, time=0.501s, swap_rate=0.642
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │    -239.709905 │      n/a │   0.001 │
+│ ws-sa      │        0 │        1 │        0 │        0 │    -167.900301 │    -239.709905 │    29.96 │   0.009 │
+│ bound      │        5 │        6 │        0 │        0 │    -167.900301 │    -234.681257 │    28.46 │   0.536 │
+│ bound      │        7 │        8 │        0 │        0 │    -167.900301 │     -227.32704 │    26.14 │   0.536 │
+│ bound      │        9 │       10 │        0 │        0 │    -167.900301 │     -221.59245 │    24.23 │   0.537 │
+│ bound      │       11 │       12 │        0 │        0 │    -167.900301 │    -218.263377 │    23.07 │   0.537 │
+│ bound      │       13 │       14 │        0 │        0 │    -167.900301 │    -213.452826 │    21.34 │   0.537 │
+│ bound      │       15 │       16 │        0 │        0 │    -167.900301 │    -210.763902 │    20.34 │   0.538 │
+│ bound      │       24 │       21 │        2 │        0 │    -167.900301 │    -206.951321 │    18.87 │   0.539 │
+│ bound      │       28 │       23 │        3 │        0 │    -167.900301 │     -202.14077 │    16.94 │   0.539 │
+│ bound      │       39 │       26 │        7 │        0 │    -167.900301 │    -199.398854 │    15.80 │   0.541 │
+│ bound      │       47 │       32 │        8 │        0 │    -167.900301 │    -196.660313 │    14.62 │   0.541 │
+│ bound      │       74 │       41 │       17 │        0 │    -167.900301 │    -194.349334 │    13.61 │   0.543 │
+│ bound      │       94 │       45 │       25 │        0 │    -167.900301 │    -190.512204 │    11.87 │   0.545 │
+│ bound      │      115 │       44 │       36 │        0 │    -167.900301 │    -188.177719 │    10.78 │   0.546 │
+│ bound      │      137 │       42 │       48 │        0 │    -167.900301 │    -186.022418 │     9.74 │   0.548 │
+│ bound      │      197 │       36 │       81 │        0 │    -167.900301 │    -183.738658 │     8.62 │   0.550 │
+│ bound      │      214 │       31 │       92 │        0 │    -167.900301 │    -181.489189 │     7.49 │   0.550 │
+│ bound      │      251 │       16 │      117 │        1 │    -167.900301 │    -179.436716 │     6.43 │   0.551 │
+│ final      │        0 │        0 │        0 │        0 │    -167.900301 │    -167.900301 │     0.00 │   0.552 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] lifted solution: obj = -167.9003007268929, best_bound = -167.90030072689285, solution = 1101111111011111111110111110110111111001
+[INFO] solution written to ./09-random-hubo/results/hues//solutions/random_hubo_n040_m080_k03_s06.sol
+[INFO] kernelized BnB solved reduced problem with 6 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -167.9003007268929
+  best bound : -167.90030072689285
+  time       : 0.552 s
+  tts        : 0.008 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : 1101111111011111111110111110110111111001
+══════════════════════════════════════

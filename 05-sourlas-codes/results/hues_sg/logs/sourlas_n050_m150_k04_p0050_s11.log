@@ -1,0 +1,75 @@
+[INFO] date/time : 2026-05-23 21:38:53 +02:00
+[INFO] hardware  : host=htc-cmp521, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./05-sourlas-codes/results/hues_sg//logs/sourlas_n050_m150_k04_p0050_s11.log -s ./05-sourlas-codes/results/hues_sg//solutions/sourlas_n050_m150_k04_p0050_s11.sol ./05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k04_p0050_s11.hubo
+[INFO] 
+[INFO] reading ./05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k04_p0050_s11.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=50  n_terms=150  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=50, terms=150
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 50 -> 49, terms 150 -> 150
+[INFO] objective granularity: grid spacing = 2, base = -6 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=49, n_terms=150
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=49, n_terms=150, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-86, iters=372302, time=0.011s, tts=0.001s
+[INFO] Tabu: n_vars=49, n_terms=150, restarts=1, tenure=7, max_iter=98000
+[INFO] Tabu finished: status=completed, obj=-88, iters=98000, time=0.069s, tts=0.001s
+[INFO] PT: n_vars=49, n_terms=150, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-134, iters=47040000, time=0.500s, swap_rate=0.640
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -140 │      n/a │   0.014 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -86 │           -140 │    38.57 │   0.025 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -88 │           -140 │    37.14 │   0.094 │
+│ ws-pt      │        0 │        1 │        0 │        0 │           -134 │           -140 │     4.29 │   0.594 │
+│ expand     │      200 │       33 │       84 │        0 │           -134 │           -140 │     4.29 │   0.790 │
+│ expand     │      400 │       33 │      184 │        0 │           -134 │           -140 │     4.29 │   0.912 │
+│ expand     │      600 │       31 │      285 │        0 │           -134 │           -140 │     4.29 │   1.032 │
+│ expand     │      800 │       15 │      393 │        0 │           -134 │           -140 │     4.29 │   1.132 │
+│ expand     │     1000 │       29 │      486 │        0 │           -134 │           -140 │     4.29 │   1.256 │
+│ expand     │     1200 │       33 │      584 │        0 │           -134 │           -140 │     4.29 │   1.378 │
+│ expand     │     1400 │       23 │      689 │        0 │           -134 │           -140 │     4.29 │   1.483 │
+│ expand     │     1600 │       17 │      792 │        0 │           -134 │           -140 │     4.29 │   1.607 │
+│ expand     │     1800 │       19 │      891 │        0 │           -134 │           -140 │     4.29 │   1.739 │
+│ expand     │     2000 │       21 │      990 │        0 │           -134 │           -140 │     4.29 │   1.863 │
+│ expand     │     2200 │       15 │     1093 │        0 │           -134 │           -140 │     4.29 │   1.966 │
+│ expand     │     2400 │       25 │     1188 │        0 │           -134 │           -140 │     4.29 │   2.107 │
+│ expand     │     2600 │       23 │     1289 │        0 │           -134 │           -140 │     4.29 │   2.215 │
+│ expand     │     2800 │       21 │     1390 │        0 │           -134 │           -140 │     4.29 │   2.333 │
+│ expand     │     3000 │       23 │     1489 │        0 │           -134 │           -140 │     4.29 │   2.465 │
+│ expand     │     3200 │       15 │     1593 │        0 │           -134 │           -140 │     4.29 │   2.564 │
+│ expand     │     3400 │       21 │     1690 │        0 │           -134 │           -140 │     4.29 │   2.699 │
+│ expand     │     3600 │       13 │     1794 │        0 │           -134 │           -140 │     4.29 │   2.818 │
+│ expand     │     3800 │        9 │     1896 │        0 │           -134 │           -140 │     4.29 │   2.932 │
+│ expand     │     4000 │       19 │     1991 │        0 │           -134 │           -140 │     4.29 │   3.066 │
+│ expand     │     4200 │       15 │     2093 │        0 │           -134 │           -140 │     4.29 │   3.180 │
+│ expand     │     4400 │       29 │     2186 │        0 │           -134 │           -140 │     4.29 │   3.311 │
+│ expand     │     4600 │        9 │     2296 │        0 │           -134 │           -140 │     4.29 │   3.407 │
+│ expand     │     4800 │        7 │     2397 │        0 │           -134 │           -140 │     4.29 │   3.525 │
+│ expand     │     5000 │       11 │     2495 │        0 │           -134 │           -140 │     4.29 │   3.653 │
+│ final      │        0 │        0 │        0 │        0 │           -134 │           -134 │     0.00 │   3.721 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] lifted solution: obj = -134, best_bound = -134, solution = -++--+++++-+-++++++--+-+-+--+-++-+++-++--+--++-+-+
+[INFO] solution written to ./05-sourlas-codes/results/hues_sg//solutions/sourlas_n050_m150_k04_p0050_s11.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -134
+  best bound : -134
+  time       : 3.721 s
+  tts        : 0.500 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : -++--+++++-+-++++++--+-+-+--+-++-+++-++--+--++-+-+
+══════════════════════════════════════

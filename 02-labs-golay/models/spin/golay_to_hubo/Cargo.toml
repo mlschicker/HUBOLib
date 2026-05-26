@@ -1,0 +1,10 @@
+[package]
+name = "golay_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Reads a `.golay` parameter file and emits the HUSO encoding for the
+# binary-Golay-pair search (degree-4 sum-of-autocorrelations squared).
+
+[dependencies]
+hues = { path = "../../../../../hues" }

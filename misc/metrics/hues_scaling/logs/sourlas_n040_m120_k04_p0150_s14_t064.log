@@ -1,0 +1,122 @@
+[INFO] date/time : 2026-05-23 18:10:39 +02:00
+[INFO] hardware  : host=htc-cmp135, os=linux, arch=x86_64, logical_cpus=128, cpu_model=Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 64 -l /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/logs/sourlas_n040_m120_k04_p0150_s14_t064.log -s /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/sourlas_n040_m120_k04_p0150_s14_t064.sol /scratch/htc/mschicker/projects/HUBOLib/05-sourlas-codes/models/spin/instances/sourlas_n040_m120_k04_p0150_s14.hubo
+[INFO] 
+[INFO] reading /scratch/htc/mschicker/projects/HUBOLib/05-sourlas-codes/models/spin/instances/sourlas_n040_m120_k04_p0150_s14.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=40  n_terms=120  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=40, terms=120
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 40 -> 39, terms 120 -> 120
+[INFO] objective granularity: grid spacing = 2, base = -10 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (64 threads): var_type=Spin, n_vars=39, n_terms=120
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=39, n_terms=120, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-66, iters=296322, time=0.018s, tts=0.001s
+[INFO] Tabu: n_vars=39, n_terms=120, restarts=1, tenure=7, max_iter=78000
+[INFO] Tabu finished: status=completed, obj=-84, iters=78000, time=0.087s, tts=0.000s
+[INFO] PT: n_vars=39, n_terms=120, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-98, iters=37440000, time=0.500s, swap_rate=0.703
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -108 │      n/a │   0.002 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -66 │           -108 │    38.89 │   0.020 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -84 │           -108 │    22.22 │   0.107 │
+│ ws-pt      │        0 │        1 │        0 │        0 │            -98 │           -108 │     9.26 │   0.608 │
+│ expand     │      200 │       63 │       69 │        0 │            -98 │           -108 │     9.26 │   0.800 │
+│ expand     │      400 │       75 │      163 │        0 │            -98 │           -108 │     9.26 │   0.890 │
+│ expand     │      601 │       68 │      267 │        0 │            -98 │           -108 │     9.26 │   0.956 │
+│ expand     │      801 │       98 │      352 │        0 │            -98 │           -108 │     9.26 │   1.085 │
+│ expand     │     1001 │       92 │      455 │        0 │            -98 │           -108 │     9.26 │   1.165 │
+│ expand     │     1201 │       88 │      557 │        0 │            -98 │           -108 │     9.26 │   1.244 │
+│ expand     │     1401 │      100 │      651 │        0 │            -98 │           -108 │     9.26 │   1.351 │
+│ expand     │     1601 │       94 │      754 │        0 │            -98 │           -108 │     9.26 │   1.445 │
+│ expand     │     1801 │      100 │      851 │        0 │            -98 │           -108 │     9.26 │   1.532 │
+│ expand     │     2001 │      122 │      940 │        0 │            -98 │           -108 │     9.26 │   1.640 │
+│ expand     │     2201 │      122 │     1040 │        0 │            -98 │           -108 │     9.26 │   1.726 │
+│ expand     │     2401 │      130 │     1136 │        0 │            -98 │           -108 │     9.26 │   1.815 │
+│ expand     │     2601 │      114 │     1244 │        0 │            -98 │           -108 │     9.26 │   1.900 │
+│ expand     │     2801 │      114 │     1344 │        0 │            -98 │           -108 │     9.26 │   1.968 │
+│ expand     │     3001 │      130 │     1436 │        0 │            -98 │           -108 │     9.26 │   2.093 │
+│ expand     │     3201 │      140 │     1531 │        0 │            -98 │           -108 │     9.26 │   2.200 │
+│ expand     │     3401 │      132 │     1635 │        0 │            -98 │           -108 │     9.26 │   2.290 │
+│ expand     │     3601 │      132 │     1735 │        0 │            -98 │           -108 │     9.26 │   2.377 │
+│ expand     │     3801 │      122 │     1840 │        0 │            -98 │           -108 │     9.26 │   2.446 │
+│ expand     │     4001 │      126 │     1938 │        0 │            -98 │           -108 │     9.26 │   2.540 │
+│ expand     │     4201 │      144 │     2029 │        0 │            -98 │           -108 │     9.26 │   2.645 │
+│ expand     │     4401 │      136 │     2133 │        0 │            -98 │           -108 │     9.26 │   2.763 │
+│ expand     │     4601 │      130 │     2236 │        0 │            -98 │           -108 │     9.26 │   2.839 │
+│ expand     │     4802 │      129 │     2337 │        0 │            -98 │           -108 │     9.26 │   2.922 │
+│ expand     │     5002 │      157 │     2423 │        0 │            -98 │           -108 │     9.26 │   3.043 │
+│ expand     │     5202 │      143 │     2530 │        0 │            -98 │           -108 │     9.26 │   3.121 │
+│ expand     │     5402 │      145 │     2629 │        0 │            -98 │           -108 │     9.26 │   3.209 │
+│ expand     │     5602 │      155 │     2724 │        0 │            -98 │           -108 │     9.26 │   3.301 │
+│ expand     │     5802 │      155 │     2824 │        0 │            -98 │           -108 │     9.26 │   3.393 │
+│ expand     │     6002 │      213 │     2895 │        0 │            -98 │           -108 │     9.26 │   3.576 │
+│ expand     │     6202 │      215 │     2994 │        0 │            -98 │           -108 │     9.26 │   3.656 │
+│ expand     │     6402 │      211 │     3096 │        0 │            -98 │           -108 │     9.26 │   3.751 │
+│ expand     │     6603 │      202 │     3201 │        0 │            -98 │           -108 │     9.26 │   3.828 │
+│ expand     │     6803 │      210 │     3297 │        0 │            -98 │           -108 │     9.26 │   3.939 │
+│ expand     │     7003 │      208 │     3398 │        0 │            -98 │           -108 │     9.26 │   4.017 │
+│ expand     │     7203 │      230 │     3487 │        0 │            -98 │           -108 │     9.26 │   4.151 │
+│ expand     │     7403 │      240 │     3582 │        0 │            -98 │           -108 │     9.26 │   4.262 │
+│ expand     │     7603 │      224 │     3690 │        0 │            -98 │           -108 │     9.26 │   4.347 │
+│ expand     │     7803 │      238 │     3783 │        0 │            -98 │           -108 │     9.26 │   4.441 │
+│ expand     │     8003 │      230 │     3887 │        0 │            -98 │           -108 │     9.26 │   4.517 │
+│ expand     │     8203 │      238 │     3983 │        0 │            -98 │           -108 │     9.26 │   4.622 │
+│ expand     │     8403 │      218 │     4093 │        0 │            -98 │           -108 │     9.26 │   4.693 │
+│ expand     │     8603 │      228 │     4188 │        0 │            -98 │           -108 │     9.26 │   4.798 │
+│ expand     │     8803 │      230 │     4287 │        0 │            -98 │           -108 │     9.26 │   4.883 │
+│ expand     │     9003 │      238 │     4383 │        0 │            -98 │           -108 │     9.26 │   4.973 │
+│ expand     │     9203 │      236 │     4484 │        0 │            -98 │           -108 │     9.26 │   5.052 │
+│ expand     │     9403 │      234 │     4585 │        0 │            -98 │           -108 │     9.26 │   5.121 │
+│ expand     │     9603 │      250 │     4677 │        0 │            -98 │           -108 │     9.26 │   5.223 │
+│ progress   │      350 │      139 │      181 │       28 │            -98 │           -108 │     9.26 │   5.372 │
+│ progress   │      590 │      154 │      294 │       74 │            -98 │           -108 │     9.26 │   5.672 │
+│ progress   │      795 │      164 │      405 │      107 │            -98 │           -108 │     9.26 │   5.872 │
+│ progress   │     1002 │      169 │      507 │      148 │            -98 │           -108 │     9.26 │   6.072 │
+│ progress   │     1289 │      145 │      684 │      198 │            -98 │           -108 │     9.26 │   6.373 │
+│ progress   │     1645 │      115 │      887 │      273 │            -98 │           -108 │     9.26 │   6.773 │
+│ progress   │     1853 │      116 │      986 │      321 │            -98 │           -108 │     9.26 │   7.073 │
+│ progress   │     2110 │      114 │     1119 │      372 │            -98 │           -108 │     9.26 │   7.373 │
+│ progress   │     2351 │      102 │     1243 │      428 │            -98 │           -108 │     9.26 │   7.674 │
+│ progress   │     2551 │       78 │     1377 │      461 │            -98 │           -108 │     9.26 │   7.874 │
+│ progress   │     2763 │       74 │     1464 │      518 │            -98 │           -108 │     9.26 │   8.174 │
+│ progress   │     3019 │       98 │     1578 │      568 │            -98 │           -108 │     9.26 │   8.474 │
+│ progress   │     3245 │      118 │     1675 │      616 │            -98 │           -108 │     9.26 │   8.774 │
+│ progress   │     3497 │      130 │     1795 │      666 │            -98 │           -108 │     9.26 │   9.075 │
+│ progress   │     3743 │      127 │     1936 │      708 │            -98 │           -108 │     9.26 │   9.275 │
+│ progress   │     4027 │      138 │     2077 │      766 │            -98 │           -108 │     9.26 │   9.575 │
+│ progress   │     4280 │      121 │     2221 │      816 │            -98 │           -106 │     7.55 │   9.875 │
+│ progress   │     4543 │       99 │     2375 │      868 │            -98 │           -106 │     7.55 │  10.175 │
+│ progress   │     4747 │       88 │     2497 │      902 │            -98 │           -106 │     7.55 │  10.376 │
+│ progress   │     4973 │       75 │     2633 │      942 │            -98 │           -106 │     7.55 │  10.576 │
+│ progress   │     5233 │       64 │     2778 │      992 │            -98 │           -106 │     7.55 │  10.876 │
+│ progress   │     5453 │       24 │     2906 │     1048 │            -98 │           -106 │     7.55 │  11.176 │
+│ final      │     5638 │        0 │     3002 │     1162 │            -98 │            -98 │     0.00 │  12.379 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 1162 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=12.379s, threads=64, explored=5638, pruned=3002, best_bound=-98
+[INFO] lifted solution: obj = -98, best_bound = -98, solution = ---+-++-++-+-+++-+-+-----++--+++--++++++
+[INFO] solution written to /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/sourlas_n040_m120_k04_p0150_s14_t064.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -98
+  best bound : -98
+  time       : 12.380 s
+  tts        : 0.500 s
+  explored   : 5638
+  unexplored : 0
+  pruned     : 3002
+  solution   : ---+-++-++-+-+++-+-+-----++--+++--++++++
+══════════════════════════════════════

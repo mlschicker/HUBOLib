@@ -1,0 +1,10 @@
+[package]
+name = "random_hubo_gen"
+version = "0.1.0"
+edition = "2024"
+
+# Raw random-HUBO instance generator. Samples m degree-k monomials and
+# uniform [-coeff_max, coeff_max] coefficients; writes a `.rhubo` text file.
+
+[dependencies]
+rand = "0.10.1"

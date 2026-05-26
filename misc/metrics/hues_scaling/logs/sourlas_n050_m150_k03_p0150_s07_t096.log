@@ -1,0 +1,131 @@
+[INFO] date/time : 2026-05-23 18:13:41 +02:00
+[INFO] hardware  : host=htc-cmp127, os=linux, arch=x86_64, logical_cpus=128, cpu_model=Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/logs/sourlas_n050_m150_k03_p0150_s07_t096.log -s /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/sourlas_n050_m150_k03_p0150_s07_t096.sol /scratch/htc/mschicker/projects/HUBOLib/05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k03_p0150_s07.hubo
+[INFO] 
+[INFO] reading /scratch/htc/mschicker/projects/HUBOLib/05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k03_p0150_s07.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=50  n_terms=147  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=50, terms=147
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 50 -> 50, terms 147 -> 147
+[INFO] objective granularity: grid spacing = 2, base = -16 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=50, n_terms=147
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=50, n_terms=147, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-102, iters=379900, time=0.015s, tts=0.001s
+[INFO] Tabu: n_vars=50, n_terms=147, restarts=1, tenure=8, max_iter=100000
+[INFO] Tabu finished: status=completed, obj=-102, iters=100000, time=0.069s, tts=0.000s
+[INFO] PT: n_vars=50, n_terms=147, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-102, iters=48000000, time=0.500s, swap_rate=0.634
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -134 │      n/a │   0.002 │
+│ ws-sa      │        0 │        1 │        0 │        0 │           -102 │           -134 │    23.88 │   0.017 │
+│ expand     │      200 │      201 │        0 │        0 │           -102 │           -134 │    23.88 │   1.095 │
+│ progress   │     3730 │     1238 │     2050 │        0 │           -102 │           -134 │    23.88 │   1.673 │
+│ progress   │     5869 │     1727 │     3297 │       10 │           -102 │           -134 │    23.88 │   1.773 │
+│ progress   │     7188 │     1934 │     4108 │       25 │           -102 │           -134 │    23.88 │   1.873 │
+│ progress   │     8899 │     2162 │     5186 │       51 │           -102 │           -134 │    23.88 │   1.973 │
+│ progress   │    10293 │     2341 │     6077 │       68 │           -102 │           -134 │    23.88 │   2.073 │
+│ progress   │    11729 │     2496 │     7012 │      101 │           -102 │           -134 │    23.88 │   2.174 │
+│ progress   │    13535 │     2685 │     8187 │      126 │           -102 │           -134 │    23.88 │   2.274 │
+│ progress   │    15329 │     2920 │     9317 │      157 │           -102 │           -132 │    22.73 │   2.374 │
+│ progress   │    17021 │     3114 │    10424 │      177 │           -102 │           -132 │    22.73 │   2.474 │
+│ progress   │    18713 │     3191 │    11594 │      203 │           -102 │           -132 │    22.73 │   2.574 │
+│ progress   │    20236 │     3394 │    12547 │      226 │           -102 │           -132 │    22.73 │   2.674 │
+│ progress   │    21938 │     3601 │    13635 │      248 │           -102 │           -132 │    22.73 │   2.774 │
+│ progress   │    23683 │     3755 │    14783 │      274 │           -102 │           -132 │    22.73 │   2.874 │
+│ progress   │    25775 │     3870 │    16228 │      303 │           -102 │           -132 │    22.73 │   2.974 │
+│ progress   │    27370 │     3938 │    17348 │      321 │           -102 │           -132 │    22.73 │   3.074 │
+│ progress   │    28772 │     3966 │    18337 │      346 │           -102 │           -132 │    22.73 │   3.175 │
+│ progress   │    30328 │     4069 │    19387 │      366 │           -102 │           -132 │    22.73 │   3.275 │
+│ progress   │    31849 │     4155 │    20427 │      388 │           -102 │           -132 │    22.73 │   3.375 │
+│ progress   │    33360 │     4250 │    21449 │      414 │           -102 │           -132 │    22.73 │   3.475 │
+│ progress   │    34901 │     4356 │    22495 │      431 │           -102 │           -132 │    22.73 │   3.575 │
+│ progress   │    36636 │     4369 │    23741 │      460 │           -102 │           -132 │    22.73 │   3.675 │
+│ progress   │    38225 │     4435 │    24839 │      478 │           -102 │           -132 │    22.73 │   3.775 │
+│ progress   │    39830 │     4470 │    25978 │      508 │           -102 │           -132 │    22.73 │   3.875 │
+│ progress   │    41564 │     4452 │    27236 │      532 │           -102 │           -132 │    22.73 │   3.975 │
+│ progress   │    42980 │     4469 │    28244 │      556 │           -102 │           -132 │    22.73 │   4.076 │
+│ progress   │    44777 │     4501 │    29518 │      577 │           -102 │           -132 │    22.73 │   4.176 │
+│ progress   │    46552 │     4555 │    30758 │      600 │           -102 │           -132 │    22.73 │   4.276 │
+│ progress   │    48384 │     4583 │    32062 │      628 │           -102 │           -132 │    22.73 │   4.376 │
+│ progress   │    49812 │     4671 │    33027 │      647 │           -102 │           -132 │    22.73 │   4.476 │
+│ progress   │    51607 │     4745 │    34276 │      670 │           -102 │           -132 │    22.73 │   4.576 │
+│ progress   │    53170 │     4743 │    35411 │      697 │           -102 │           -132 │    22.73 │   4.676 │
+│ progress   │    54795 │     4712 │    36594 │      724 │           -102 │           -132 │    22.73 │   4.776 │
+│ progress   │    56940 │     4687 │    38167 │      744 │           -102 │           -132 │    22.73 │   4.876 │
+│ progress   │    58736 │     4646 │    39496 │      768 │           -102 │           -132 │    22.73 │   4.976 │
+│ progress   │    60593 │     4661 │    40831 │      792 │           -102 │           -132 │    22.73 │   5.076 │
+│ progress   │    62533 │     4636 │    42237 │      821 │           -102 │           -132 │    22.73 │   5.177 │
+│ progress   │    64627 │     4669 │    43743 │      846 │           -102 │           -132 │    22.73 │   5.277 │
+│ progress   │    66494 │     4658 │    45099 │      871 │           -102 │           -132 │    22.73 │   5.377 │
+│ progress   │    68318 │     4616 │    46438 │      894 │           -102 │           -132 │    22.73 │   5.477 │
+│ progress   │    70687 │     4484 │    48250 │      912 │           -102 │           -132 │    22.73 │   5.577 │
+│ progress   │    72703 │     4480 │    49697 │      939 │           -102 │           -132 │    22.73 │   5.677 │
+│ progress   │    74970 │     4432 │    51373 │      960 │           -102 │           -132 │    22.73 │   5.777 │
+│ progress   │    76633 │     4442 │    52582 │      981 │           -102 │           -132 │    22.73 │   5.877 │
+│ progress   │    78005 │     4430 │    53581 │     1003 │           -102 │           -132 │    22.73 │   5.977 │
+│ progress   │    79816 │     4392 │    54904 │     1035 │           -102 │           -132 │    22.73 │   6.077 │
+│ progress   │    82029 │     4306 │    56567 │     1058 │           -102 │           -130 │    21.54 │   6.177 │
+│ progress   │    83701 │     4195 │    57860 │     1073 │           -102 │           -130 │    21.54 │   6.278 │
+│ progress   │    85669 │     4034 │    59392 │     1098 │           -102 │           -130 │    21.54 │   6.378 │
+│ progress   │    87600 │     3937 │    60854 │     1130 │           -102 │           -130 │    21.54 │   6.478 │
+│ progress   │    89544 │     3870 │    62313 │     1150 │           -102 │           -130 │    21.54 │   6.578 │
+│ progress   │    91859 │     3718 │    64080 │     1176 │           -102 │           -128 │    20.31 │   6.678 │
+│ progress   │    94561 │     3405 │    66261 │     1196 │           -102 │           -128 │    20.31 │   6.778 │
+│ progress   │    96753 │     3239 │    67979 │     1214 │           -102 │           -128 │    20.31 │   6.878 │
+│ progress   │    99000 │     3173 │    69664 │     1233 │           -102 │           -128 │    20.31 │   6.978 │
+│ progress   │   101214 │     3109 │    71319 │     1258 │           -102 │           -128 │    20.31 │   7.078 │
+│ progress   │   103219 │     3011 │    72830 │     1279 │           -102 │           -128 │    20.31 │   7.179 │
+│ progress   │   105827 │     2847 │    74830 │     1309 │           -102 │           -128 │    20.31 │   7.279 │
+│ progress   │   108276 │     2874 │    76604 │     1324 │           -102 │           -128 │    20.31 │   7.379 │
+│ progress   │   110473 │     2910 │    78166 │     1344 │           -102 │           -128 │    20.31 │   7.479 │
+│ progress   │   112677 │     2974 │    79723 │     1365 │           -102 │           -128 │    20.31 │   7.579 │
+│ progress   │   114420 │     2977 │    80989 │     1387 │           -102 │           -128 │    20.31 │   7.679 │
+│ progress   │   116272 │     3021 │    82304 │     1407 │           -102 │           -128 │    20.31 │   7.779 │
+│ progress   │   118132 │     3079 │    83594 │     1430 │           -102 │           -128 │    20.31 │   7.879 │
+│ progress   │   120273 │     3132 │    85107 │     1455 │           -102 │           -128 │    20.31 │   7.979 │
+│ progress   │   122432 │     3122 │    86679 │     1477 │           -102 │           -126 │    19.05 │   8.079 │
+│ progress   │   124520 │     3133 │    88174 │     1500 │           -102 │           -126 │    19.05 │   8.180 │
+│ progress   │   126640 │     3165 │    89682 │     1522 │           -102 │           -126 │    19.05 │   8.280 │
+│ progress   │   128527 │     3127 │    91080 │     1544 │           -102 │           -126 │    19.05 │   8.380 │
+│ progress   │   130527 │     3150 │    92524 │     1566 │           -102 │           -126 │    19.05 │   8.480 │
+│ progress   │   132494 │     3068 │    94016 │     1583 │           -102 │           -126 │    19.05 │   8.580 │
+│ progress   │   134599 │     2990 │    95613 │     1604 │           -102 │           -126 │    19.05 │   8.680 │
+│ progress   │   136651 │     2859 │    97194 │     1627 │           -102 │           -126 │    19.05 │   8.780 │
+│ progress   │   138789 │     2759 │    98799 │     1656 │           -102 │           -126 │    19.05 │   8.880 │
+│ progress   │   141680 │     2529 │   101078 │     1675 │           -102 │           -126 │    19.05 │   8.980 │
+│ progress   │   144016 │     2302 │   102930 │     1699 │           -102 │           -124 │    17.74 │   9.081 │
+│ progress   │   146558 │     2063 │   104946 │     1723 │           -102 │           -124 │    17.74 │   9.181 │
+│ progress   │   149045 │     1862 │   106890 │     1744 │           -102 │           -124 │    17.74 │   9.281 │
+│ progress   │   151683 │     1559 │   109023 │     1761 │           -102 │           -124 │    17.74 │   9.381 │
+│ progress   │   155160 │      946 │   111968 │     1783 │           -102 │           -124 │    17.74 │   9.481 │
+│ progress   │   158951 │      293 │   115177 │     1801 │           -102 │           -124 │    17.74 │   9.581 │
+│ progress   │   160676 │        0 │   116664 │     1828 │           -102 │           -110 │     7.27 │   9.681 │
+│ final      │   160676 │        0 │   116664 │     1873 │           -102 │           -102 │     0.00 │  10.026 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 1873 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=10.026s, threads=96, explored=160676, pruned=116664, best_bound=-102
+[INFO] lifted solution: obj = -102, best_bound = -102, solution = +-+-+-+++--+++------+++-++--+-++-+-+--+++-+-+-++++
+[INFO] solution written to /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/sourlas_n050_m150_k03_p0150_s07_t096.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -102
+  best bound : -102
+  time       : 10.027 s
+  tts        : 0.015 s
+  explored   : 160676
+  unexplored : 0
+  pruned     : 116664
+  solution   : +-+-+-+++--+++------+++-++--+-++-+-+--+++-+-+-++++
+══════════════════════════════════════

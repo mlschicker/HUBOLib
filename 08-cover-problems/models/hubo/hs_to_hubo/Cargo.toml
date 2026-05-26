@@ -1,0 +1,11 @@
+[package]
+name = "hs_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Reads a PACE 2025 Hitting Set instance (.hgr) and emits the binary HUBO
+# objective  H = n + Σ_v(-y_v) + P · Σ_S Π_{v∈S} y_v   where y_v = 1 - x_v.
+# Penalty defaults to n+1.
+
+[dependencies]
+hues = { path = "../../../../../hues" }

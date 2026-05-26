@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.out
+*.err
+*.sol
+# ./logs/*
+ solutions/*
+
+target/
+**/*.rs.bk
+
+*.pdf
+*.png
+*.tex
+*.npz

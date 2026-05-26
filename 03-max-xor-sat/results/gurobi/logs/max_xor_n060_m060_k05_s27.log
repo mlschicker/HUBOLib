@@ -1,0 +1,89 @@
+
+Gurobi 13.0.2 (linux64) logging started Fri May 15 10:55:05 2026
+
+Set parameter LogFile to value "./03-max-xor-sat/results/gurobi//logs/max_xor_n060_m060_k05_s27.log"
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 96 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  96
+
+Optimize a model with 0 rows, 61 columns and 0 nonzeros (Min)
+Model fingerprint: 0xafb3a7f1
+Model has 1 linear objective coefficients
+Model has 1 general nonlinear constraint (240 nonlinear terms)
+Variable types: 1 continuous, 60 integer (60 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+  NLCon coe range  [0e+00, 4e+00]
+
+Added 281 variables to disaggregate expressions
+Presolve time: 0.00s
+Presolved: 1071 rows, 510 columns, 2810 nonzeros
+Presolved model has 168 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 170 continuous, 340 integer (178 binary)
+Found heuristic solution: objective -8.0000000
+
+Root relaxation: objective -6.000000e+01, 486 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -60.00000    0  305   -8.00000  -60.00000   650%     -    0s
+H    0     0                     -32.0000000  -60.00000  87.5%     -    0s
+H    0     0                     -34.0000000  -60.00000  76.5%     -    0s
+     0     0  -60.00000    0  295  -34.00000  -60.00000  76.5%     -    0s
+H    0     0                     -36.0000000  -60.00000  66.7%     -    0s
+     0     0  -60.00000    0  275  -36.00000  -60.00000  66.7%     -    0s
+     0     0  -60.00000    0  248  -36.00000  -60.00000  66.7%     -    0s
+H    0     0                     -38.0000000  -60.00000  57.9%     -    0s
+H    0     0                     -42.0000000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  248  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  248  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  300  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  282  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  271  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  271  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  271  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  271  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  271  -42.00000  -60.00000  42.9%     -    0s
+     0     0  -60.00000    0  201  -42.00000  -60.00000  42.9%     -    0s
+     0     2  -60.00000    0  201  -42.00000  -60.00000  42.9%     -    0s
+H   63   128                     -44.0000000  -60.00000  36.4%   106    0s
+H  105   128                     -48.0000000  -60.00000  25.0%   126    0s
+H 1112  1971                     -52.0000000  -60.00000  15.4%   146    0s
+* 5464  4434              30     -54.0000000  -60.00000  11.1%   113    1s
+H 9949  5183                     -56.0000000  -60.00000  7.14%   122    3s
+ 26844  6761     cutoff   31       -56.00000  -60.00000  7.14%   128    5s
+*44003  5911              31     -58.0000000  -60.00000  3.45%   130    7s
+ 69979  7052  -60.00000   22  236  -58.00000  -60.00000  3.45%   137   10s
+ 112136  9049  -59.00000   27   72  -58.00000  -60.00000  3.45%   143   15s
+ 157391 10825     cutoff   26       -58.00000  -60.00000  3.45%   146   20s
+ 205006 12691  -58.66667   26  154  -58.00000  -60.00000  3.45%   148   25s
+ 260117 11771  -60.00000   24  108  -58.00000  -60.00000  3.45%   149   30s
+
+Cutting planes:
+  Gomory: 1
+  MIR: 5
+  Flow cover: 14
+  Zero half: 4
+  RLT: 8
+  BQP: 3
+
+Explored 298454 nodes (44078100 simplex iterations) in 32.87 seconds (28.46 work units)
+Thread count was 96 (of 96 available processors)
+
+Solution count 10: -58 -56 -54 ... -34
+No other solutions better than -58
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -5.800000000000e+01, best bound -5.800000000000e+01, gap 0.0000%

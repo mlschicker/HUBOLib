@@ -1,0 +1,114 @@
+=== Run environment ===
+Date:        2026-05-15 02:48:35 +0200
+Host:        htc-gpu115.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      39%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./01-p-spin/models/spin/instances/pspin_n045_p03_m135_s05.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./01-p-spin/results/qbpp//logs/pspin_n045_p03_m135_s05.log
+Sol file:    ./01-p-spin/results/qbpp//solutions/pspin_n045_p03_m135_s05.sol
+
+Variables:   45
+Terms:       135
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      0
+
+Warning: exhaustive solver is O(2^n) — 45 variables may take very long
+
+Scaling coefficients by 100000000 for integer arithmetic
+  (solver 'Energy' output is scaled — divide by 100000000 for true value)
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.004s Energy = 6485880
+TTS = 0.005s Energy = -67536028
+TTS = 0.005s Energy = -217567342
+TTS = 0.005s Energy = -636994922
+TTS = 0.005s Energy = -754334184
+TTS = 0.005s Energy = -964479250
+TTS = 0.005s Energy = -1048726088
+TTS = 0.005s Energy = -1468153668
+TTS = 0.005s Energy = -1585492930
+TTS = 0.005s Energy = -1795637996
+TTS = 0.005s Energy = -1964137086
+TTS = 0.005s Energy = -2117446794
+TTS = 0.005s Energy = -2171133804
+TTS = 0.005s Energy = -2220591820
+TTS = 0.005s Energy = -2274278830
+TTS = 0.005s Energy = -2325344256
+TTS = 0.005s Energy = -2518557918
+TTS = 0.005s Energy = -2783789486
+TTS = 0.005s Energy = -2937099194
+TTS = 0.005s Energy = -2990786204
+TTS = 0.005s Energy = -3041851630
+TTS = 0.005s Energy = -3123862636
+TTS = 0.005s Energy = -3174156540
+TTS = 0.005s Energy = -3347066362
+TTS = 0.005s Energy = -3511727716
+TTS = 0.005s Energy = -3562021620
+TTS = 0.006s Energy = -3565618880
+TTS = 0.006s Energy = -3741740188
+TTS = 0.006s Energy = -3906401542
+TTS = 0.006s Energy = -3956695446
+TTS = 0.007s Energy = -4120880508
+TTS = 0.007s Energy = -4150898378
+TTS = 0.007s Energy = -4154590120
+TTS = 0.007s Energy = -4328217726
+TTS = 0.008s Energy = -4400337458
+TTS = 0.008s Energy = -4405084168
+TTS = 0.008s Energy = -4515554334
+TTS = 0.008s Energy = -4545572204
+TTS = 0.056s Energy = -4629459840
+TTS = 0.056s Energy = -4702776534
+TTS = 0.081s Energy = -4723067620
+TTS = 0.081s Energy = -4746547746
+TTS = 0.081s Energy = -4971412462
+TTS = 0.084s Energy = -5160117220
+TTS = 0.335s Energy = -5160187882
+TTS = 0.336s Energy = -5222132088
+TTS = 0.382s Energy = -5267257436
+TTS = 0.382s Energy = -5320944446
+TTS = 0.382s Energy = -5371137720
+TTS = 0.393s Energy = -5428231516
+TTS = 0.393s Energy = -5493472622
+TTS = 1.324s Energy = -5604315720
+TTS = 1.399s Energy = -5608041548
+TTS = 1.974s Energy = -5659393596
+TTS = 1.974s Energy = -5835514904
+TTS = 1.974s Energy = -5889201914
+TTS = 6.598s Energy = -5891250378
+TTS = 14.381s Energy = -6002862266
+TTS = 15.724s Energy = -6065426348
+TTS = 22.419s Energy = -6191872588
+TTS = 22.502s Energy = -6399875144
+TTS = 27.102s Energy = -6453760530
+TTS = 27.102s Energy = -6685785700
+TTS = 185.796s Energy = -6743412896
+TTS = 185.796s Energy = -6869551566
+TTS = 185.828s Energy = -6875507752
+TTS = 185.828s Energy = -7029719556
+TTS = 504.049s Energy = -7119279722
+TTS = 504.113s Energy = -7202982016
+TTS = 504.113s Energy = -7233925986
+TTS = 504.113s Energy = -7262059492
+TTS = 504.113s Energy = -7416271296

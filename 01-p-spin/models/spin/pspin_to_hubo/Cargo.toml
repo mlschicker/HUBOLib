@@ -1,0 +1,10 @@
+[package]
+name = "pspin_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Converter: reads a `.pspin` raw instance and writes a HUSO `.hubo`
+# encoding using hues's HuboModel API.
+
+[dependencies]
+hues = { path = "../../../../../hues" }

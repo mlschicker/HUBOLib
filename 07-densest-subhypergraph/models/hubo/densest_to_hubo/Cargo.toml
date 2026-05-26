@@ -1,0 +1,10 @@
+[package]
+name = "densest_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Converter: reads a .hgr hypergraph plus a target size t, and writes the
+# binary HUBO encoding of the t-densest-subhypergraph problem.
+
+[dependencies]
+hues = { path = "../../../../../hues" }

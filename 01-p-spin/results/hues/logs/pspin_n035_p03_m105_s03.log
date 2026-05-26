@@ -1,0 +1,56 @@
+[INFO] date/time : 2026-05-23 11:59:53 +02:00
+[INFO] hardware  : host=htc-cmp515, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./01-p-spin/results/hues//logs/pspin_n035_p03_m105_s03.log -s ./01-p-spin/results/hues//solutions/pspin_n035_p03_m105_s03.sol ./01-p-spin/models/spin/instances/pspin_n035_p03_m105_s03.hubo
+[INFO] 
+[INFO] reading ./01-p-spin/models/spin/instances/pspin_n035_p03_m105_s03.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Spin  n_vars=35  n_terms=105  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=35, terms=105
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 35 -> 35, terms 105 -> 105
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.000s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=35, n_terms=105
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=35, n_terms=105, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-58.37468511449765, iters=265930, time=0.012s, tts=0.004s
+[INFO] Tabu: n_vars=35, n_terms=105, restarts=1, tenure=6, max_iter=70000
+[INFO] Tabu finished: status=completed, obj=-58.374685114497666, iters=70000, time=0.037s, tts=0.000s
+[INFO] PT: n_vars=35, n_terms=105, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-58.37468511449766, iters=33600000, time=0.500s, swap_rate=0.602
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │     -72.194864 │      n/a │   0.003 │
+│ ws-sa      │        0 │        1 │        0 │        0 │     -58.374685 │     -72.194864 │    19.14 │   0.014 │
+│ expand     │      200 │      197 │        2 │        0 │     -58.374685 │     -72.194864 │    19.14 │   2.367 │
+│ progress   │      201 │      256 │       69 │        8 │     -58.374685 │     -71.084265 │    17.88 │   4.009 │
+│ progress   │      436 │      207 │       99 │      133 │     -58.374685 │     -70.775579 │    17.52 │   4.410 │
+│ progress   │      665 │      130 │      124 │      273 │     -58.374685 │     -70.775579 │    17.52 │   4.910 │
+│ progress   │      890 │       69 │      150 │      402 │     -58.374685 │     -69.666578 │    16.21 │   5.410 │
+│ progress   │     1122 │       43 │      162 │      525 │     -58.374685 │     -69.128055 │    15.56 │   5.914 │
+│ progress   │     1345 │        8 │      176 │      647 │     -58.374685 │     -68.008039 │    14.17 │   6.415 │
+│ final      │     1366 │        0 │      176 │      757 │     -58.374685 │     -58.374685 │     0.00 │   7.019 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 757 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=7.019s, threads=96, explored=1366, pruned=176, best_bound=-58.37468511449766
+[INFO] lifted solution: obj = -58.37468511449766, best_bound = -58.37468511449766, solution = +-+----+++++-++---+-+-+-+-+--++++++
+[INFO] solution written to ./01-p-spin/results/hues//solutions/pspin_n035_p03_m105_s03.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -58.37468511449766
+  best bound : -58.37468511449766
+  time       : 7.019 s
+  tts        : 0.012 s
+  explored   : 1366
+  unexplored : 0
+  pruned     : 176
+  solution   : +-+----+++++-++---+-+-+-+-+--++++++
+══════════════════════════════════════

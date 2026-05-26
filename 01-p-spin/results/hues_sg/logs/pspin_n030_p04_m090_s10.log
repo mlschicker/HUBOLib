@@ -1,0 +1,50 @@
+[INFO] date/time : 2026-05-23 19:37:37 +02:00
+[INFO] hardware  : host=htc-cmp509, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./01-p-spin/results/hues_sg//logs/pspin_n030_p04_m090_s10.log -s ./01-p-spin/results/hues_sg//solutions/pspin_n030_p04_m090_s10.sol ./01-p-spin/models/spin/instances/pspin_n030_p04_m090_s10.hubo
+[INFO] 
+[INFO] reading ./01-p-spin/models/spin/instances/pspin_n030_p04_m090_s10.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Spin  n_vars=30  n_terms=90  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=30, terms=90
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 30 -> 29, terms 90 -> 90
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=29, n_terms=90
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=29, n_terms=90, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-49.62119798278391, iters=220342, time=0.008s, tts=0.001s
+[INFO] Tabu: n_vars=29, n_terms=90, restarts=1, tenure=6, max_iter=58000
+[INFO] Tabu finished: status=completed, obj=-49.62119798278391, iters=58000, time=0.108s, tts=0.000s
+[INFO] PT: n_vars=29, n_terms=90, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-56.58839214558927, iters=27840000, time=0.500s, swap_rate=0.577
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │     -67.936196 │      n/a │   0.010 │
+│ ws-sa      │        0 │        1 │        0 │        0 │     -49.621198 │     -67.936196 │    26.96 │   0.019 │
+│ ws-pt      │        0 │        1 │        0 │        0 │     -56.588392 │     -67.936196 │    16.70 │   0.627 │
+│ enum-par   │        0 │        0 │        0 │        1 │     -56.588392 │     -56.588392 │     0.00 │   1.885 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] parallel gray-code enumeration: 29 vars, k=4 (16 tasks, 96 threads)
+[INFO] lifted solution: obj = -56.58839214558927, best_bound = -56.58839214558927, solution = --+-+++++++--+--+----+------++
+[INFO] solution written to ./01-p-spin/results/hues_sg//solutions/pspin_n030_p04_m090_s10.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -56.58839214558927
+  best bound : -56.58839214558927
+  time       : 1.885 s
+  tts        : 0.500 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : --+-+++++++--+--+----+------++
+══════════════════════════════════════

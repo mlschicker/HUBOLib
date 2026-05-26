@@ -1,0 +1,56 @@
+[INFO] date/time : 2026-05-23 20:42:28 +02:00
+[INFO] hardware  : host=htc-cmp509, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./02-labs-golay/results/hues_sg//logs/labs_L034.log -s ./02-labs-golay/results/hues_sg//solutions/labs_L034.sol ./02-labs-golay/models/spin/instances/labs_L034.hubo
+[INFO] 
+[INFO] reading ./02-labs-golay/models/spin/instances/labs_L034.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=34  n_terms=3128  offset=561  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=34, terms=3128
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 34 -> 32, terms 3128 -> 3128
+[INFO] objective granularity: grid spacing = 8, base = 8681 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.014s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=32, n_terms=3128
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=32, n_terms=3128, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=169, iters=243136, time=0.004s, tts=0.000s
+[INFO] Tabu: n_vars=32, n_terms=3128, restarts=1, tenure=6, max_iter=64000
+[INFO] Tabu finished: status=time limit, obj=113, iters=33519, time=0.500s, tts=0.000s
+[INFO] PT: n_vars=32, n_terms=3128, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=89, iters=30720000, time=0.500s, swap_rate=0.697
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │          -8639 │      n/a │   0.244 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            169 │          -8639 │   101.96 │   0.249 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            113 │          -8639 │   101.31 │   0.749 │
+│ ws-pt      │        0 │        1 │        0 │        0 │             89 │          -8639 │   101.03 │   1.249 │
+│ expand     │      200 │      201 │        0 │        0 │             89 │          -8639 │   101.03 │ 125.410 │
+│ progress   │      202 │      182 │        0 │      106 │             89 │          -6383 │   101.39 │ 228.233 │
+│ incumbent  │      282 │      102 │        0 │      186 │             81 │          -6383 │   101.27 │ 232.741 │
+│ incumbent  │      307 │       77 │        0 │      211 │             65 │          -6383 │   101.02 │ 234.342 │
+│ final      │      384 │        0 │        0 │      384 │             65 │             65 │     0.00 │ 246.853 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 384 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=246.853s, threads=96, explored=384, pruned=0, best_bound=65
+[INFO] lifted solution: obj = 65, best_bound = 65, solution = +-+-+-+--+-++----+++++++++--++--++
+[INFO] solution written to ./02-labs-golay/results/hues_sg//solutions/labs_L034.sol
+[INFO] kernelized BnB solved reduced problem with 2 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : 65
+  best bound : 65
+  time       : 246.853 s
+  tts        : 0.500 s
+  explored   : 384
+  unexplored : 0
+  pruned     : 0
+  solution   : +-+-+-+--+-++----+++++++++--++--++
+══════════════════════════════════════

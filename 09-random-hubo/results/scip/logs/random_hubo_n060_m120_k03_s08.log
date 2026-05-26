@@ -1,0 +1,84 @@
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 0.000000e+00
+presolving:
+(round 1, fast)       0 del vars, 0 del conss, 0 add conss, 2 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 2, fast)       0 del vars, 0 del conss, 0 add conss, 3 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 3, exhaustive) 0 del vars, 0 del conss, 120 add conss, 3 chg bounds, 0 chg sides, 0 chg coeffs, 1 upgd conss, 0 impls, 0 clqs, 120 implints
+(round 4, fast)       2 del vars, 1 del conss, 122 add conss, 3 chg bounds, 0 chg sides, 1 chg coeffs, 1 upgd conss, 0 impls, 61 clqs, 119 implints
+(round 5, fast)       2 del vars, 1 del conss, 122 add conss, 3 chg bounds, 1 chg sides, 1 chg coeffs, 1 upgd conss, 0 impls, 61 clqs, 119 implints
+(round 6, exhaustive) 2 del vars, 1 del conss, 122 add conss, 3 chg bounds, 1 chg sides, 1 chg coeffs, 3 upgd conss, 0 impls, 61 clqs, 119 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) no symmetry present (symcode time: 0.00)
+presolving (7 rounds: 7 fast, 3 medium, 3 exhaustive):
+ 2 deleted vars, 1 deleted constraints, 122 added constraints, 3 tightened bounds, 0 added holes, 1 changed sides, 1 changed coefficients
+ 0 implications, 61 cliques, 119 implied integral variables (0 bin, 0 int, 119 cont)
+presolved problem has 179 variables (60 bin, 0 int, 119 cont) and 122 constraints
+      2 constraints of type <setppc>
+    119 constraints of type <and>
+      1 constraints of type <linear>
+Presolving Time: 0.03
+transformed 1/1 original solutions to the transformed problem space
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+  0.0s|     1 |     0 |   204 |     - |  3390k |   0 | 179 | 122 | 240 |   0 |  0 |   1 |   0 |-1.995467e+02 | 0.000000e+00 |    Inf | unknown
+L 0.1s|     1 |     0 |   204 |     - |undercov|   0 | 179 | 122 | 240 |   0 |  0 |   1 |   0 |-1.995467e+02 |-1.395028e+02 |  43.04%| unknown
+  0.1s|     1 |     0 |   280 |     - |  3455k |   0 | 179 | 122 | 258 |  18 |  1 |   1 |   0 |-1.850549e+02 |-1.395028e+02 |  32.65%| unknown
+  0.1s|     1 |     0 |   339 |     - |  3722k |   0 | 179 | 122 | 287 |  47 |  2 |   1 |   0 |-1.760120e+02 |-1.395028e+02 |  26.17%| unknown
+  0.1s|     1 |     0 |   418 |     - |  4103k |   0 | 179 | 122 | 312 |  72 |  3 |   1 |   0 |-1.665647e+02 |-1.395028e+02 |  19.40%| unknown
+  0.1s|     1 |     0 |   498 |     - |  4253k |   0 | 179 | 122 | 333 |  93 |  4 |   1 |   0 |-1.589748e+02 |-1.395028e+02 |  13.96%| unknown
+  0.1s|     1 |     0 |   508 |     - |  4558k |   0 | 179 | 122 | 338 |  98 |  5 |   1 |   0 |-1.586918e+02 |-1.395028e+02 |  13.76%| unknown
+  0.1s|     1 |     0 |   531 |     - |  4595k |   0 | 179 | 122 | 341 | 101 |  6 |   1 |   0 |-1.577338e+02 |-1.395028e+02 |  13.07%| unknown
+  0.1s|     1 |     0 |   549 |     - |  4648k |   0 | 179 | 122 | 348 | 108 |  7 |   1 |   0 |-1.569935e+02 |-1.395028e+02 |  12.54%| unknown
+d 0.1s|     1 |     0 |   549 |     - |conflict|   0 | 179 | 122 | 348 |   0 |  8 |   1 |   0 |-1.569935e+02 |-1.569935e+02 |   0.00%| unknown
+  0.1s|     1 |     0 |   549 |     - |  4662k |   0 | 179 | 122 | 348 | 108 |  8 |   1 |   0 |-1.569935e+02 |-1.569935e+02 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.11
+Solving Nodes      : 1
+Primal Bound       : -1.56993489903309e+02 (3 solutions)
+Dual Bound         : -1.56993489903309e+02
+Gap                : 0.00 %
+objective value:                    -156.993489903309
+x2                                                  1 	(obj:0)
+x3                                                  1 	(obj:0)
+x4                                                  1 	(obj:0)
+x5                                  0.999999999999999 	(obj:0)
+x6                                                  1 	(obj:0)
+x7                                                  1 	(obj:0)
+x9                                                  1 	(obj:0)
+x10                                                 1 	(obj:0)
+x12                                                 1 	(obj:0)
+x13                                                 1 	(obj:0)
+x15                                                 1 	(obj:0)
+x16                                                 1 	(obj:0)
+x17                                                 1 	(obj:0)
+x18                                 0.999999999999999 	(obj:0)
+x19                                                 1 	(obj:0)
+x20                                 0.999999999999999 	(obj:0)
+x21                                                 1 	(obj:0)
+x23                                                 1 	(obj:0)
+x26                                                 1 	(obj:0)
+x27                                                 1 	(obj:0)
+x28                                 0.999999999999999 	(obj:0)
+x29                                                 1 	(obj:0)
+x30                                 0.999999999999999 	(obj:0)
+x31                                                 1 	(obj:0)
+x32                                 0.999999999999999 	(obj:0)
+x33                                                 1 	(obj:0)
+x35                                                 1 	(obj:0)
+x36                                                 1 	(obj:0)
+x37                                                 1 	(obj:0)
+x42                                                 1 	(obj:0)
+x43                                 0.999999999999999 	(obj:0)
+x45                                                 1 	(obj:0)
+x48                                 0.999999999999999 	(obj:0)
+x49                                                 1 	(obj:0)
+x50                                                 1 	(obj:0)
+x51                                                 1 	(obj:0)
+x53                                                 1 	(obj:0)
+x54                                                 1 	(obj:0)
+x55                                                 1 	(obj:0)
+x56                                 0.999999999999999 	(obj:0)
+x57                                                 1 	(obj:0)
+x58                                 0.999999999999999 	(obj:0)
+z                                   -156.993489903309 	(obj:1)

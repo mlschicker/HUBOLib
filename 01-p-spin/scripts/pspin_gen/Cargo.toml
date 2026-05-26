@@ -1,0 +1,11 @@
+[package]
+name = "pspin_gen"
+version = "0.1.0"
+edition = "2024"
+
+# Raw p-spin instance generator. Samples i.i.d. Gaussian couplings J ∼ N(0,1)
+# for a random set of p-tuples and writes a plain-text `.pspin` file.
+
+[dependencies]
+rand = "0.10.1"
+rand_distr = "0.6.0"

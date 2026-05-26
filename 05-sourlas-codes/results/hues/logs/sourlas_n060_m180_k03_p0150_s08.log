@@ -1,0 +1,57 @@
+[INFO] date/time : 2026-05-23 14:54:12 +02:00
+[INFO] hardware  : host=htc-cmp530, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./05-sourlas-codes/results/hues//logs/sourlas_n060_m180_k03_p0150_s08.log -s ./05-sourlas-codes/results/hues//solutions/sourlas_n060_m180_k03_p0150_s08.sol ./05-sourlas-codes/models/spin/instances/sourlas_n060_m180_k03_p0150_s08.hubo
+[INFO] 
+[INFO] reading ./05-sourlas-codes/models/spin/instances/sourlas_n060_m180_k03_p0150_s08.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=60  n_terms=180  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=60, terms=180
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 60 -> 60, terms 180 -> 180
+[INFO] objective granularity: grid spacing = 2, base = 0 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=60, n_terms=180
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=60, n_terms=180, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-106, iters=455880, time=0.016s, tts=0.002s
+[INFO] Tabu: n_vars=60, n_terms=180, restarts=1, tenure=8, max_iter=120000
+[INFO] Tabu finished: status=completed, obj=-106, iters=120000, time=0.058s, tts=0.000s
+[INFO] PT: n_vars=60, n_terms=180, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=-146, iters=57600000, time=0.453s, swap_rate=0.678
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -164 │      n/a │   0.002 │
+│ ws-sa      │        0 │        1 │        0 │        0 │           -106 │           -164 │    35.37 │   0.018 │
+│ ws-pt      │        0 │        1 │        0 │        0 │           -146 │           -164 │    10.98 │   0.529 │
+│ expand     │      200 │      147 │       27 │        0 │           -146 │           -164 │    10.98 │   0.950 │
+│ expand     │      400 │      239 │       81 │        0 │           -146 │           -164 │    10.98 │   1.190 │
+│ expand     │      600 │      373 │      114 │        0 │           -146 │           -164 │    10.98 │   1.499 │
+│ progress   │     3720 │      303 │     2742 │        0 │           -146 │           -164 │    10.98 │   1.710 │
+│ progress   │     7836 │      160 │     6002 │        0 │           -146 │           -160 │     8.75 │   1.813 │
+│ progress   │    11719 │      130 │     9012 │        0 │           -146 │           -158 │     7.59 │   1.913 │
+│ progress   │    15803 │        3 │    12245 │        1 │           -146 │           -158 │     7.59 │   2.013 │
+│ final      │    17181 │        0 │    13442 │        1 │           -146 │           -146 │     0.00 │   2.118 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 1 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=2.118s, threads=96, explored=17181, pruned=13442, best_bound=-146
+[INFO] lifted solution: obj = -146, best_bound = -146, solution = +--+-+-++-+++++++++------+--+++-++++---+--+++++-++++--++-+-+
+[INFO] solution written to ./05-sourlas-codes/results/hues//solutions/sourlas_n060_m180_k03_p0150_s08.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -146
+  best bound : -146
+  time       : 2.118 s
+  tts        : 0.453 s
+  explored   : 17181
+  unexplored : 0
+  pruned     : 13442
+  solution   : +--+-+-++-+++++++++------+--+++-++++---+--+++++-++++--++-+-+
+══════════════════════════════════════

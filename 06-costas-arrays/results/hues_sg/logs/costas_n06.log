@@ -1,0 +1,51 @@
+[INFO] date/time : 2026-05-25 19:21:06 +02:00
+[INFO] hardware  : host=htc-cmp514, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./06-costas-arrays/results/hues_sg//logs/costas_n06.log -s ./06-costas-arrays/results/hues_sg//solutions/costas_n06.sol ./06-costas-arrays/models/hubo/instances/costas_n06.hubo
+[INFO] 
+[INFO] reading ./06-costas-arrays/models/hubo/instances/costas_n06.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Bin  n_vars=36  n_terms=2252  offset=504  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Bin, vars=36, terms=2252
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 36 -> 36, terms 2252 -> 2252
+[INFO] objective granularity: grid spacing = 2, base = 504 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.002s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Bin, n_vars=36, n_terms=2252
+[INFO] Detecting symmetry...
+[INFO] Added 7 lex-order symmetry-breaking constraints
+[INFO] SA: n_vars=36, n_terms=2252, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=4, iters=273528, time=0.004s, tts=0.001s
+[INFO] Tabu: n_vars=36, n_terms=2252, restarts=1, tenure=6, max_iter=72000
+[INFO] Tabu finished: status=time limit, obj=0, iters=47950, time=0.500s, tts=0.000s
+[INFO] PT: n_vars=36, n_terms=2252, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=0, iters=34560000, time=0.120s, swap_rate=0.912
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │          -2520 │      n/a │   0.148 │
+│ ws-sa      │        0 │        1 │        0 │        0 │              4 │          -2520 │   100.16 │   0.152 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │              0 │          -2520 │   100.00 │   0.652 │
+│ expand     │      200 │      201 │        0 │        0 │              0 │           -920 │   100.00 │   1.608 │
+│ final      │      384 │        0 │      279 │      105 │              0 │              0 │     0.00 │  12.855 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 105 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=12.855s, threads=96, explored=384, pruned=279, best_bound=0
+[INFO] lifted solution: obj = 0, best_bound = 0, solution = 010000000010100000000001000100001000
+[INFO] solution written to ./06-costas-arrays/results/hues_sg//solutions/costas_n06.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : 0
+  best bound : 0
+  time       : 12.855 s
+  tts        : 0.500 s
+  explored   : 384
+  unexplored : 0
+  pruned     : 279
+  solution   : 010000000010100000000001000100001000
+══════════════════════════════════════

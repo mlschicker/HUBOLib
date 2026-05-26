@@ -1,0 +1,10 @@
+[package]
+name = "labs_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Reads a `.labs` parameter file and emits the corresponding LABS
+# HUSO encoding (degree-4 autocorrelation polynomial) via hues.
+
+[dependencies]
+hues = { path = "../../../../../hues" }

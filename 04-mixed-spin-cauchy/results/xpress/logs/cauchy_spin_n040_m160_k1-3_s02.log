@@ -1,0 +1,136 @@
+OUTPUTLOG = 1
+THREADS = 96
+INPUTTOL = 0
+TIMELIMIT = 1800
+NLPPOSTSOLVE = 1
+XSLP_DELETIONCONTROL = 0
+XSLP_OBJSENSE = 1
+User solution (initial point) stored.
+ ------------------- Calling global solver ----------------- 
+FICO Xpress v9.8.1, Hyper, solve started 0:57:35, May 24, 2026
+Heap usage: 178KB (peak 178KB, 179KB system)
+Minimizing MINLP cauchy_spin_n040_m160_k1-3_s02 using up to 96 threads and up to 503GB memory
+Original problem has:
+         1 rows           42 cols            1 elements        40 entities
+Presolved problem has:
+       303 rows          522 cols          732 elements        40 entities
+Presolve finished in 0 seconds
+Heap usage: 1888KB (peak 1913KB, 179KB system)
+
+Coefficient range                    original                 solved        
+  Coefficients   [min,max] : [ 1.00e+00,  1.00e+00] / [ 7.81e-03,  2.00e+00]
+  RHS and bounds [min,max] : [ 1.00e+00,  1.00e+00] / [ 7.48e-02,  2.96e+02]
+  Objective      [min,max] : [ 1.00e+00,  1.00e+00] / [ 6.92e-02,  1.78e+02]
+Autoscaling applied standard scaling
+
+Will try to keep branch and bound tree memory usage below 478.1GB
+ *** Solution found:   156.068873   Time:   0.01    Heuristic: U ***
+User solution (initial point) accepted: Feasible solution.
+Starting concurrent solve with dual (1 thread)
+
+ Concurrent-Solve,   0s
+            Dual        
+    objective   dual inf
+ D -1404.2549   .0000000
+                        
+------- optimal --------
+Concurrent statistics:
+           Dual: 497 simplex iterations, 0.01s
+Optimal solution found
+ 
+   Its         Obj Value      S   Ninf  Nneg   Sum Dual Inf  Time
+   497      -1404.254859      D      0     0        .000000     0
+Dual solved problem
+  497 simplex iterations in 0.01 seconds at time 0
+
+Final objective                       : -1.404254859207590e+03
+  Max primal violation      (abs/rel) : 3.331e-16 / 3.331e-16
+  Max dual violation        (abs/rel) :       0.0 /       0.0
+  Max complementarity viol. (abs/rel) :       0.0 /       0.0
+
+Starting root cutting & heuristics
+Deterministic mode with up to 9 additional threads
+ 
+ Its Type    BestSoln    BestBound   Sols    Add    Del     Gap     GInf   Time
+c          -58.625712 -1404.254859      2                 95.83%       0      0
+d         -384.401273 -1404.254859      3                 72.63%       0      0
+   1  K   -384.401273 -1184.511559      3    321    468   67.55%      36      0
+   2  K   -384.401273 -1153.928861      3    704    313   66.69%      35      0
+   3  K   -384.401273 -1144.703467      3    354    689   66.42%      39      0
+   4  K   -384.401273 -1130.827177      3    401    347   66.01%      41      0
+   5  K   -384.401273 -1123.559563      3    513    396   65.79%      41      0
+   6  K   -384.401273 -1111.124606      3    513    501   65.40%      41      0
+   7  K   -384.401273 -1095.860974      3    724    516   64.92%      41      0
+   8  K   -384.401273 -1073.602305      3    488    718   64.20%      41      0
+   9  K   -384.401273 -1047.668404      3    739    485   63.31%      41      0
+  10  K   -384.401273 -1041.862677      3    678    742   63.10%      41      0
+  11  K   -384.401273 -1036.506392      3    670    675   62.91%      41      0
+  12  K   -384.401273 -1033.057572      3    505    661   62.79%      41      0
+  13  K   -384.401273 -1031.764624      3    324    502   62.74%      41      0
+  14  K   -384.401273 -1029.921574      3    300    324   62.68%      41      0
+  15  K   -384.401273 -1028.467231      3    321    298   62.62%      41      0
+  16  K   -384.401273 -1027.987867      3    375    328   62.61%      41      0
+  17  K   -384.401273 -1026.608039      3    249    368   62.56%      41      0
+  18  K   -384.401273 -1025.064958      3    393    247   62.50%      41      0
+  19  K   -384.401273 -1023.172133      3    733    397   62.43%      41      0
+  20  K   -384.401273 -1021.363625      3    268    997   62.36%      41      0
+  21  G   -384.401273 -1004.488089      3    255      1   61.73%      41      0
+  22  G   -384.401273  -995.831846      3    511    739   61.40%      38      0
+Heuristic search 'R' started
+Heuristic search 'R' stopped
+ 
+Cuts in the matrix         : 231
+Cut elements in the matrix : 1028
+
+Starting tree search.
+Deterministic mode with up to 96 running threads and up to 128 tasks.
+Heap usage: 8686KB (peak 9685KB, 188KB system)
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+       1  -384.401273  -993.216043      3      2      1   61.30%      38      0
+       2  -384.401273  -993.101160      3      2      3   61.29%      35      0
+       3  -384.401273  -993.101160      3      3      3   61.29%      36      0
+       4  -384.401273  -886.570055      3      4      4   56.64%      38      0
+       5  -384.401273  -886.570055      3      5      4   56.64%      37      0
+       6  -384.401273  -876.524641      3      6      4   56.14%      36      1
+       7  -384.401273  -872.521200      3      7      5   55.94%      34      1
+       8  -384.401273  -872.521200      3      8      5   55.94%      34      1
+       9  -384.401273  -872.521200      3      9      4   55.94%      36      1
+      10  -384.401273  -854.301167      3     10      5   55.00%      32      1
+      20  -384.401273  -827.039636      3     20      6   53.52%      31      1
+      31  -384.401273  -820.727664      3     29      8   53.16%      28      1
+      41  -384.401273  -817.554133      3     36      7   52.98%      33      1
+      52  -384.401273  -816.795212      3     43      8   52.94%      29      1
+      62  -384.401273  -816.795212      3     51      8   52.94%      23      1
+      72  -384.401273  -816.795212      3     57      9   52.94%      29      1
+      83  -384.401273  -812.344556      3     65      9   52.68%      29      1
+      93  -384.401273  -812.344556      3     72      9   52.68%      29      1
+     103  -384.401273  -812.344556      3     80      7   52.68%      25      1
+Elapsed time (sec): 1, estimated tree completion: 0.00000
+Heap usage: 279MB (peak 279MB, 2946KB system)
+B&B tree size: 0.9MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+N    124  -445.932153  -803.970695      4     99     11   44.53%       0      1
+N    203  -457.020915  -803.970695      5    130      8   43.15%       0      1
+     204  -457.020915  -803.970695      5    130     11   43.15%      24      1
+     304  -457.733285  -803.970695      6    101     11   43.07%      21      2
+N    305  -467.221163  -803.970695      7     99      9   41.89%       0      2
+     405  -467.221163  -779.496297      7     91     15   40.06%       6      2
+N    485  -472.563507  -779.496297      8     84     10   39.38%       0      2
+     505  -472.563507  -779.496297      8     83     11   39.38%      19      2
+     605  -472.563507  -762.130290      8     81     13   37.99%       7      2
+     706  -472.563507  -728.570498      8     74     14   35.14%      17      2
+     806  -472.563507  -719.069295      8     53     13   34.28%      10      2
+     906  -472.563507  -719.069295      8     49     13   34.28%      19      2
+    1006  -472.563507  -681.965757      8     31     15   30.71%       2      3
+    1107  -472.563507  -662.720316      8     20     16   28.69%       7      3
+ *** Search completed ***
+Uncrunching matrix
+Heap usage: 7386KB (peak 851MB, 553KB system)
+Final MINLP bound                     : -4.725639797812278e+02
+  Max primal violation      (abs/rel) : 2.274e-13 / 4.811e-16
+  Max integer violation     (abs    ) : 1.887e-15
+  Number of solutions found / nodes   :         8 /      1191
+  Solution time / primaldual integral :      3.39s/ 47.741698%
+  Work / work units per second        :      1.04 /      0.31

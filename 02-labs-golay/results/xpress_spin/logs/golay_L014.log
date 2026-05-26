@@ -1,0 +1,444 @@
+OUTPUTLOG = 1
+THREADS = 96
+INPUTTOL = 0
+TIMELIMIT = 1800
+NLPPOSTSOLVE = 1
+XSLP_DELETIONCONTROL = 0
+XSLP_OBJSENSE = 1
+User solution (initial point) stored.
+ ------------------- Calling global solver ----------------- 
+FICO Xpress v9.8.1, Hyper, solve started 3:02:27, May 24, 2026
+Heap usage: 201KB (peak 201KB, 196KB system)
+Minimizing MINLP golay_L014 using up to 96 threads and up to 503GB memory
+Original problem has:
+        29 rows           30 cols            1 elements        28 entities
+Presolved problem has:
+       192 rows         2655 cols          354 elements        28 entities
+Presolve finished in 0 seconds
+Heap usage: 3399KB (peak 3456KB, 196KB system)
+
+Coefficient range                    original                 solved        
+  Coefficients   [min,max] : [ 1.00e+00,  1.00e+00] / [ 2.50e-01,  1.00e+00]
+  RHS and bounds [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  4.00e+00]
+  Objective      [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  2.00e+00]
+Autoscaling applied standard scaling
+
+Will try to keep branch and bound tree memory usage below 478.1GB
+ *** Solution found:  3276.000000   Time:   0.01    Heuristic: U ***
+User solution (initial point) accepted: Feasible solution.
+Starting concurrent solve with dual (1 thread) and barrier (95 threads)
+
+              Concurrent-Solve,   0s
+            Dual                      Barrier      
+                               objective   sum inf 
+                         |  P -3276.0000   .0000000
+----- interrupted ------ | ------- optimal --------
+Concurrent statistics:
+           Dual: 1815 simplex iterations, 0.17s
+        Barrier: 5 barrier and 0 simplex iterations, 0.26s
+            Barrier used 95 threads 48 cores
+            Barrier used AVX2 support, crossover used 8 threads
+Optimal solution found
+ 
+   Its         Obj Value      S   Ninf  Nneg        Sum Inf  Time
+     0      -3276.000000      P      0     0        .000000     0
+Barrier solved problem
+  5 barrier iterations in 0.27 seconds at time 0
+
+Final objective                       : -3.276000000000000e+03
+  Max primal violation      (abs/rel) :       0.0 /       0.0
+  Max dual violation        (abs/rel) :       0.0 /       0.0
+  Max complementarity viol. (abs/rel) :       0.0 /       0.0
+
+Starting root cutting & heuristics
+Deterministic mode with up to 9 additional threads
+ 
+ Its Type    BestSoln    BestBound   Sols    Add    Del     Gap     GInf   Time
+   1      3276.000000 -3168.518924      1    870   8687 6444.52       14      0
+   2  K   3276.000000 -3168.518924      1   3524    586 6444.52       22      0
+   3      3276.000000 -3159.381521      1   3428   2868 6435.38        8      1
+   4  K   3276.000000 -3156.327519      1   3560   3380 6432.33       49      1
+   5  K   3276.000000 -3153.055350      1   3393   3524 6429.06       38      2
+   6  K   3276.000000 -3151.075431      1   3406   3045 6427.08       55      2
+   7  K   3276.000000 -3150.139877      1   3232   1519 6426.14       42      2
+   8  K   3276.000000 -3149.529966      1   3336   2695 6425.53       53      3
+   9  K   3276.000000 -3148.948995      1   3157   2503 6424.95       50      3
+  10  K   3276.000000 -3148.662367      1   3098   2998 6424.66       55      4
+  11  K   3276.000000 -3148.617738      1   3061   2461 6424.62       52      4
+  12  K   3276.000000 -3148.480934      1   2961   1310 6424.48       51      4
+  13  K   3276.000000 -3148.164217      1   3106   2696 6424.16       56      5
+  14  K   3276.000000 -3147.888392      1   3062   4958 6423.89       53      5
+  15  K   3276.000000 -3147.743684      1   3106   1848 6423.74       47      6
+  16  K   3276.000000 -3147.537490      1   2987   1007 6423.54       47      6
+  17  K   3276.000000 -3147.348035      1   3130   1788 6423.35       40      6
+  18  K   3276.000000 -3147.234523      1   3074   1651 6423.23       39      7
+  19  K   3276.000000 -3147.072944      1   2952   3072 6423.07       49      7
+  20  K   3276.000000 -3146.861847      1   2985  17103 6422.86       43      8
+  21  G   3276.000000 -3146.768209      1   2891      0 6422.77       42      8
+  22  G   3276.000000 -3146.735842      1   2947   5971 6422.74       52      8
+Heuristic search 'R' started
+Heuristic search 'R' stopped
+ 
+Cuts in the matrix         : 1452
+Cut elements in the matrix : 6307
+
+Starting tree search.
+Deterministic mode with up to 96 running threads and up to 128 tasks.
+Heap usage: 29MB (peak 79MB, 205KB system)
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+       1  3276.000000 -3146.735842      1      2      1 6422.74       48      9
+       2  3276.000000 -3146.735842      1      2      3 6422.74       47      9
+       3  3276.000000 -3146.082936      1      3      3 6422.08       53      9
+       4  3276.000000 -3146.082936      1      4      4 6422.08       39     10
+       5  3276.000000 -3145.754180      1      5      4 6421.75       51     10
+       6  3276.000000 -3143.264077      1      6      4 6419.26       46     10
+       7  3276.000000 -3143.260885      1      7      4 6419.26       44     10
+       8  3276.000000 -3143.260885      1      8      5 6419.26       39     11
+       9  3276.000000 -3143.260885      1      9      5 6419.26       42     11
+      10  3276.000000 -3143.260885      1     10      5 6419.26       47     11
+      20  3276.000000 -3130.776496      1     20      6 6406.78       45     13
+      30  3276.000000 -3119.640026      1     30      7 6395.64       33     15
+      40  3276.000000 -3119.640026      1     35      8 6395.64       28     16
+      50  3276.000000 -3119.640026      1     39      8 6395.64       39     16
+      60  3276.000000 -3119.640026      1     44      7 6395.64       47     17
+      70  3276.000000 -3117.344927      1     50      8 6393.34       36     17
+      80  3276.000000 -3117.344927      1     59      7 6393.34       29     18
+      90  3276.000000 -3107.077690      1     66      8 6383.08       47     18
+     100  3276.000000 -3107.077690      1     73     10 6383.08       43     18
+Elapsed time (sec): 20, estimated tree completion: 0.00000
+Heap usage: 1010MB (peak 1010MB, 2893KB system)
+B&B tree size: 5.5MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+     200  3276.000000 -3039.614877      1    166     11 6315.61       21     20
+     301   120.000000 -3039.614877      2    263     13 3159.61       22     21
+     401   120.000000 -3039.614877      2    358     17 3159.61       23     22
+     501   104.000000 -3039.614877      3    453     18 3143.61       20     23
+     601    48.000000 -3039.614877      4    543     26 3087.61        2     24
+     703    40.000000 -3039.614877      5    635     30 3079.61        2     24
+     804    36.000000 -3039.614877      6    709     28 3075.61        3     25
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+     904    32.000000 -3039.614877      7    783     29 3071.61        1     27
+?262 Warning: Unable to remove shift infeasibilities of 6.60583e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.17129e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.385e-14
+    1004    32.000000 -3039.614877      7    839     23 3071.61        4     28
+?262 Warning: Unable to remove shift infeasibilities of 1.16573e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.41314e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.17663e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.65517e-13
+    1105    32.000000 -3039.614877      7    885     11 3071.61       30     31
+?262 Warning: Unable to remove shift infeasibilities of 7.50511e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.5743e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.06581e-13
+    1207    32.000000 -3039.614877      7    900     31 3071.61        4     34
+    1308    32.000000 -3039.614877      7    904     13 3071.61       16     37
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.30695e-12
+?262 Warning: Unable to remove shift infeasibilities of 9.74776e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-15
+    1410    32.000000 -3039.614877      7    885     25 3071.61       11     38
+?262 Warning: Unable to remove shift infeasibilities of 6.4071e-13
+    1510    32.000000 -3039.614877      7    882     11 3071.61       31     38
+?262 Warning: Unable to remove shift infeasibilities of 1.88391e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.38298e-15
+    1618    32.000000 -3039.614877      7    882     31 3071.61        0     38
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+    1721    32.000000 -3039.614877      7    898     26 3071.61        2     38
+?262 Warning: Unable to remove shift infeasibilities of 7.19536e-13
+    1822    32.000000 -3039.614877      7    921     26 3071.61        7     38
+    1927    32.000000 -3039.614877      7    915     31 3071.61        0     38
+    2038    32.000000 -3039.614877      7    954     30 3071.61        3     38
+?262 Warning: Unable to remove shift infeasibilities of 5.60508e-11
+    2138    32.000000 -3039.614877      7    971     12 3071.61       19     38
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.16414e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.55271e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.49241e-15
+Elapsed time (sec): 39, estimated tree completion: 0.29053
+Heap usage: 3617MB (peak 3617MB, 11MB system)
+B&B tree size: 54MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+    2239    32.000000 -3039.614877      7    996     25 3071.61        2     39
+    2339    32.000000 -3039.614877      7    999     26 3071.61        6     39
+?262 Warning: Unable to remove shift infeasibilities of 1.95399e-14
+    2439    32.000000 -3039.614877      7    994     25 3071.61       11     39
+    2539    32.000000 -3039.614877      7   1001     20 3071.61       12     39
+?262 Warning: Unable to remove shift infeasibilities of 5.10703e-15
+    2640    32.000000 -3039.614877      7    989     29 3071.61        0     40
+?262 Warning: Unable to remove shift infeasibilities of 2.66454e-15
+    2740    32.000000 -3039.614877      7    991     22 3071.61       10     40
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.16573e-15
+    2844    32.000000 -3039.614877      7    988     31 3071.61        0     40
+    2948    32.000000 -3039.614877      7    993     30 3071.61        2     40
+    3055    32.000000 -3039.614877      7   1017     29 3071.61        1     41
+?262 Warning: Unable to remove shift infeasibilities of 1.42109e-13
+    3155    32.000000 -3039.614877      7    994     21 3071.61        5     41
+    3257    32.000000 -3039.614877      7    989     29 3071.61        0     41
+?262 Warning: Unable to remove shift infeasibilities of 3.30402e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.55271e-15
+    3359    32.000000 -3039.614877      7    982     22 3071.61        3     42
+    3460    32.000000 -3039.614877      7   1002     28 3071.61        2     42
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.20099e-12
+    3564    32.000000 -3039.614877      7   1015     23 3071.61        7     43
+    3664    32.000000 -3039.614877      7   1001     29 3071.61        5     43
+    3768    32.000000 -3039.614877      7    977     30 3071.61        0     43
+?262 Warning: Unable to remove shift infeasibilities of 9.4369e-16
+    3868    32.000000 -3039.614877      7   1011     25 3071.61        8     44
+?262 Warning: Unable to remove shift infeasibilities of 3.03403e-15
+    3968    32.000000 -3039.614877      7   1020     19 3071.61       13     44
+?262 Warning: Unable to remove shift infeasibilities of 5.55112e-17
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+    4069    32.000000 -3039.614877      7   1060     26 3071.61        6     45
+?262 Warning: Unable to remove shift infeasibilities of 2.71727e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.39888e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.15432e-11
+    4172    32.000000 -3039.614877      7   1045     26 3071.61        6     45
+Elapsed time (sec): 46, estimated tree completion: 0.32550
+Heap usage: 3587MB (peak 3617MB, 11MB system)
+B&B tree size: 65MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+    4277    32.000000 -3039.614877      7   1048     30 3071.61        0     46
+    4380    28.000000 -3039.614877      8   1062     26 3067.61        7     46
+    4483    28.000000 -3039.614877      8   1082     29 3067.61        0     46
+?262 Warning: Unable to remove shift infeasibilities of 2.68119e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.52496e-15
+    4586    28.000000 -3039.614877      8   1080     29 3067.61        2     47
+?262 Warning: Unable to remove shift infeasibilities of 7.41629e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+?262 Warning: Unable to remove shift infeasibilities of 7.49401e-16
+    4686    28.000000 -3028.075018      8   1102     18 3056.08       13     48
+?262 Warning: Unable to remove shift infeasibilities of 1.9007e-13
+    4788    28.000000 -3028.075018      8   1119     25 3056.08       11     48
+?262 Warning: Unable to remove shift infeasibilities of 1.56319e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.60982e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.04912e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.96954e-12
+    4888    28.000000 -3028.075018      8   1166     19 3056.08       13     49
+?262 Warning: Unable to remove shift infeasibilities of 1.96718e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.54685e-14
+    4988    28.000000 -3028.075018      8   1153     17 3056.08        5     49
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 8.43769e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.10196e-12
+    5088    28.000000 -3028.075018      8   1154     30 3056.08        0     49
+?262 Warning: Unable to remove shift infeasibilities of 3.80251e-15
+    5195    28.000000 -3028.075018      8   1142     26 3056.08        3     50
+?262 Warning: Unable to remove shift infeasibilities of 1.94671e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.10862e-15
+    5296    28.000000 -3028.075018      8   1162     29 3056.08        4     50
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.88578e-15
+    5396    28.000000 -3028.075018      8   1177     22 3056.08       10     51
+?262 Warning: Unable to remove shift infeasibilities of 1.44329e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.634e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.10463e-15
+    5500    28.000000 -3028.075018      8   1188     23 3056.08        8     51
+?262 Warning: Unable to remove shift infeasibilities of 2.92703e-11
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.08941e-15
+    5600    28.000000 -3028.075018      8   1192     27 3056.08        3     52
+?262 Warning: Unable to remove shift infeasibilities of 2.03322e-11
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+    5700    28.000000 -3024.629494      8   1211     22 3052.63       10     52
+?262 Warning: Unable to remove shift infeasibilities of 4.66294e-14
+    5801    28.000000 -3024.629494      8   1197     24 3052.63        2     52
+?262 Warning: Unable to remove shift infeasibilities of 7.54952e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.76168e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.83107e-14
+    5901    28.000000 -3024.629494      8   1234     18 3052.63       14     53
+?262 Warning: Unable to remove shift infeasibilities of 1.54321e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.40963e-12
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.94289e-15
+    6001    28.000000 -3024.629494      8   1219     31 3052.63        0     53
+?262 Warning: Unable to remove shift infeasibilities of 3.17524e-14
+    6104    28.000000 -3024.629494      8   1227     20 3052.63       12     54
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+    6204    28.000000 -3024.629494      8   1251     21 3052.63        9     54
+?262 Warning: Unable to remove shift infeasibilities of 1.31783e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.44169e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.58824e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.61537e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+Elapsed time (sec): 55, estimated tree completion: 0.45488
+Heap usage: 3692MB (peak 3710MB, 11MB system)
+B&B tree size: 73MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+    6305    28.000000 -3024.629494      8   1248     30 3052.63        0     55
+?262 Warning: Unable to remove shift infeasibilities of 1.249e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.29341e-14
+    6405    28.000000 -3024.629494      8   1244     31 3052.63        0     55
+?262 Warning: Unable to remove shift infeasibilities of 7.10543e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.88418e-14
+    6507    28.000000 -3024.629494      8   1226     29 3052.63        0     55
+?262 Warning: Unable to remove shift infeasibilities of 4.88498e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+    6609    28.000000 -3024.629494      8   1213     28 3052.63        3     55
+    6709    28.000000 -3024.629494      8   1197      9 3052.63       29     55
+?262 Warning: Unable to remove shift infeasibilities of 1.94289e-14
+    6810    28.000000 -3024.629494      8   1176     18 3052.63        8     56
+?262 Warning: Unable to remove shift infeasibilities of 1.55986e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.75693e-14
+    6911    28.000000 -3024.629494      8   1181     18 3052.63       16     56
+?262 Warning: Unable to remove shift infeasibilities of 5.85887e-12
+    7012    28.000000 -3024.629494      8   1164     32 3052.63        0     56
+    7112    28.000000 -3024.629494      8   1127     24 3052.63       10     56
+?262 Warning: Unable to remove shift infeasibilities of 5.55112e-17
+    7214    28.000000 -3024.629494      8   1098     30 3052.63        0     56
+?262 Warning: Unable to remove shift infeasibilities of 5.77316e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.30291e-14
+    7314    28.000000 -3024.629494      8   1086     18 3052.63       14     57
+    7415    28.000000 -3024.629494      8   1071     30 3052.63        0     57
+?262 Warning: Unable to remove shift infeasibilities of 1.27509e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.16573e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.36141e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+    7515    28.000000 -3024.629494      8   1050     31 3052.63        2     57
+?262 Warning: Unable to remove shift infeasibilities of 2.1374e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.68754e-14
+    7621    28.000000 -3024.629494      8   1041     30 3052.63        0     57
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+    7721    28.000000 -3024.629494      8   1036     20 3052.63       10     57
+?262 Warning: Unable to remove shift infeasibilities of 1.96509e-14
+    7821    28.000000 -3024.205313      8    999     30 3052.21        0     57
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 8.85403e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-15
+    7926    28.000000 -3024.205313      8    993     26 3052.21        2     57
+?262 Warning: Unable to remove shift infeasibilities of 6.62526e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.98929e-11
+?262 Warning: Unable to remove shift infeasibilities of 4.17444e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.68434e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.99063e-13
+    8027    28.000000 -3024.205313      8    963     21 3052.21       12     58
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+    8136    28.000000 -3024.205313      8    949     31 3052.21        0     58
+?262 Warning: Unable to remove shift infeasibilities of 3.55271e-15
+    8236    28.000000 -3024.205313      8    947     12 3052.21       38     58
+?262 Warning: Unable to remove shift infeasibilities of 1.28231e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.32667e-16
+?262 Warning: Unable to remove shift infeasibilities of 7.68841e-12
+Elapsed time (sec): 58, estimated tree completion: 0.66334
+Heap usage: 3706MB (peak 3710MB, 11MB system)
+B&B tree size: 68MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+    8336    16.000000 -3024.205313      9    948     19 3040.21        0     58
+    8439    16.000000 -3024.205313      9    915     29 3040.21        0     58
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+    8539    16.000000 -3024.205313      9    877     30 3040.21        0     59
+    8639    16.000000 -3024.205313      9    849     26 3040.21        7     59
+    8741    16.000000 -3024.205313      9    814     29 3040.21        0     59
+?262 Warning: Unable to remove shift infeasibilities of 1.4122e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+    8843    16.000000 -2985.202254      9    780     30  3001.2        0     59
+    8943    16.000000 -2985.202254      9    736     11  3001.2       22     59
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+    9043    16.000000 -2985.202254      9    687     30  3001.2        0     60
+    9143    16.000000 -2985.202254      9    656     29  3001.2        0     60
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+    9244    16.000000 -2985.202254      9    628     31  3001.2        0     60
+?262 Warning: Unable to remove shift infeasibilities of 1.25622e-13
+    9345    16.000000 -2985.202254      9    585     30  3001.2        0     60
+?262 Warning: Unable to remove shift infeasibilities of 7.7216e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.39888e-14
+    9455    16.000000 -2985.202254      9    537     29  3001.2        0     60
+    9555    16.000000 -2985.202254      9    495     31  3001.2        2     60
+?262 Warning: Unable to remove shift infeasibilities of 5.81757e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.4639e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.39444e-13
+    9661    16.000000 -2985.202254      9    451     28  3001.2        2     60
+?262 Warning: Unable to remove shift infeasibilities of 5.77316e-15
+    9761    16.000000 -2985.202254      9    423     32  3001.2        2     61
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.85914e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+    9861    16.000000 -2985.202254      9    425     22  3001.2        5     61
+?262 Warning: Unable to remove shift infeasibilities of 3.46945e-17
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.84217e-14
+    9962    16.000000 -2985.202254      9    409     24  3001.2        5     61
+?262 Warning: Unable to remove shift infeasibilities of 5.88418e-15
+   10062    16.000000 -2985.202254      9    379     16  3001.2       12     61
+?262 Warning: Unable to remove shift infeasibilities of 1.03251e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.2585e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.53964e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 6.32827e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.45717e-12
+?262 Warning: Unable to remove shift infeasibilities of 5.74193e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.00177e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.57097e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.66533e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.21965e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.27471e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.30451e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+?262 Warning: Unable to remove shift infeasibilities of 5.4956e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.21902e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.6865e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.40571e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.33147e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.59872e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+   11067    16.000000 -2985.202254      9    168     28  3001.2        0     64
+?262 Warning: Unable to remove shift infeasibilities of 4.66294e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.42997e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.55112e-17
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.33067e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.75397e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.37265e-9
+?262 Warning: Unable to remove shift infeasibilities of 3.96128e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.17684e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.30052e-15
+?262 Warning: Unable to remove shift infeasibilities of 7.26766e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 5.55112e-17
+?262 Warning: Unable to remove shift infeasibilities of 8.26006e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.02696e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.13163e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.66454e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.10467e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.46913e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.36995e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.53766e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.55431e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.26485e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.02807e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.42473e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.18367e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.00118e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.80869e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.21805e-15
+ *** Search completed ***
+Uncrunching matrix
+Heap usage: 20MB (peak 3710MB, 1038KB system)
+Final MINLP bound                     : 1.599998400000000e+01
+  Max primal violation      (abs/rel) :       0.0 /       0.0
+  Max integer violation     (abs    ) :       0.0
+  Number of solutions found / nodes   :         9 /     11683
+  Solution time / primaldual integral :     75.01s/ 99.820727%
+  Work / work units per second        :     21.26 /      0.28

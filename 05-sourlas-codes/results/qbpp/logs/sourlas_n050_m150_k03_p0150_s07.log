@@ -1,0 +1,79 @@
+=== Run environment ===
+Date:        2026-05-15 23:31:32 +0200
+Host:        htc-gpu115.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      39%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k03_p0150_s07.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./05-sourlas-codes/results/qbpp//logs/sourlas_n050_m150_k03_p0150_s07.log
+Sol file:    ./05-sourlas-codes/results/qbpp//solutions/sourlas_n050_m150_k03_p0150_s07.sol
+
+Variables:   50
+Terms:       147
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      0
+  META problem=SourlasCode
+  META n_vars=50
+  META n_checks=150
+  META check_width=3
+  META alpha=3.000
+  META rate=0.3333
+  META p_noise=0.1500
+  META n_flips=24
+  META planted=+++-+-+++--+++------+++-++--+-++-+-+--+++-+-+-++++
+  META seed=7
+
+Warning: exhaustive solver is O(2^n) — 50 variables may take very long
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.005s Energy = -20
+TTS = 0.005s Energy = -22
+TTS = 0.005s Energy = -24
+TTS = 0.005s Energy = -26
+TTS = 0.005s Energy = -28
+TTS = 0.005s Energy = -30
+TTS = 0.005s Energy = -32
+TTS = 0.005s Energy = -34
+TTS = 0.005s Energy = -36
+TTS = 0.007s Energy = -40
+TTS = 0.011s Energy = -42
+TTS = 0.012s Energy = -44
+TTS = 0.018s Energy = -46
+TTS = 0.018s Energy = -48
+TTS = 0.026s Energy = -50
+TTS = 0.037s Energy = -52
+TTS = 0.066s Energy = -54
+TTS = 0.417s Energy = -56
+TTS = 0.688s Energy = -58
+TTS = 0.702s Energy = -60
+TTS = 0.747s Energy = -62
+TTS = 0.751s Energy = -66
+TTS = 18.616s Energy = -68
+TTS = 20.355s Energy = -70
+TTS = 23.294s Energy = -72
+TTS = 42.682s Energy = -74
+TTS = 49.074s Energy = -76
+TTS = 505.782s Energy = -78
+TTS = 1635.095s Energy = -80
+TTS = 2217.646s Energy = -82

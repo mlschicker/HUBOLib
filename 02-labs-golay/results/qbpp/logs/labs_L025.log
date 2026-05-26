@@ -1,0 +1,81 @@
+=== Run environment ===
+Date:        2026-05-15 09:21:23 +0200
+Host:        htc-gpu112.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      38%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./02-labs-golay/models/spin/instances/labs_L025.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./02-labs-golay/results/qbpp//logs/labs_L025.log
+Sol file:    ./02-labs-golay/results/qbpp//solutions/labs_L025.sol
+
+Variables:   25
+Terms:       1222
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      300
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.005s Energy = 2356
+TTS = 0.005s Energy = 1732
+TTS = 0.005s Energy = 1292
+TTS = 0.005s Energy = 1200
+TTS = 0.005s Energy = 952
+TTS = 0.005s Energy = 916
+TTS = 0.005s Energy = 764
+TTS = 0.005s Energy = 648
+TTS = 0.005s Energy = 620
+TTS = 0.005s Energy = 616
+TTS = 0.005s Energy = 560
+TTS = 0.005s Energy = 556
+TTS = 0.005s Energy = 552
+TTS = 0.005s Energy = 416
+TTS = 0.005s Energy = 404
+TTS = 0.005s Energy = 368
+TTS = 0.005s Energy = 352
+TTS = 0.005s Energy = 312
+TTS = 0.005s Energy = 296
+TTS = 0.005s Energy = 280
+TTS = 0.005s Energy = 248
+TTS = 0.006s Energy = 228
+TTS = 0.006s Energy = 196
+TTS = 0.006s Energy = 184
+TTS = 0.006s Energy = 168
+TTS = 0.006s Energy = 160
+TTS = 0.007s Energy = 152
+TTS = 0.007s Energy = 148
+TTS = 0.007s Energy = 136
+TTS = 0.007s Energy = 120
+TTS = 0.007s Energy = 112
+TTS = 0.007s Energy = 108
+TTS = 0.008s Energy = 88
+TTS = 0.008s Energy = 76
+TTS = 0.009s Energy = 68
+TTS = 0.010s Energy = 60
+TTS = 0.011s Energy = 52
+TTS = 0.027s Energy = 36
+
+=== Result ===
+Incumbent:   36.000000
+Wall time:   3.481s
+TTS:         0.027s
+Solution:    [-1 -1 -1 1 1 1 -1 -1 -1 -1 -1 -1 -1 1 -1 1 -1 1 1 -1 1 1 -1 -1 1]

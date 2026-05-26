@@ -1,0 +1,11 @@
+[package]
+name = "densest_gen"
+version = "0.1.0"
+edition = "2024"
+
+# Generates a random k-uniform hypergraph as a `.hgr` file.
+# The downstream target-size t is encoded in the output filename
+# (densest_n<N>_m<M>_k<K>_t<T>.hgr) — see scripts/generate.sh.
+
+[dependencies]
+rand = "0.10.1"

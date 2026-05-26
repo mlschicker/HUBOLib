@@ -1,0 +1,11 @@
+[package]
+name = "costas_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Reads a `.costas` parameter file and emits the binary HUBO encoding of the
+# Costas-array feasibility problem (row/column permutation penalty plus the
+# distinct-displacement c² − c penalty).
+
+[dependencies]
+hues = { path = "../../../../../hues" }

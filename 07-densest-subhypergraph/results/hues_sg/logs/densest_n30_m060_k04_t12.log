@@ -1,0 +1,49 @@
+[INFO] date/time : 2026-05-25 19:22:05 +02:00
+[INFO] hardware  : host=htc-cmp516, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./07-densest-subhypergraph/results/hues_sg//logs/densest_n30_m060_k04_t12.log -s ./07-densest-subhypergraph/results/hues_sg//solutions/densest_n30_m060_k04_t12.sol ./07-densest-subhypergraph/models/hubo/instances/densest_n30_m060_k04_t12.hubo
+[INFO] 
+[INFO] reading ./07-densest-subhypergraph/models/hubo/instances/densest_n30_m060_k04_t12.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Bin  n_vars=30  n_terms=525  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Bin, vars=30, terms=525
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 30 -> 30, terms 525 -> 525
+[INFO] objective granularity: grid spacing = 1, base = 0 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.000s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Bin, n_vars=30, n_terms=525
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=30, n_terms=525, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-8785, iters=227940, time=0.005s, tts=0.000s
+[INFO] Tabu: n_vars=30, n_terms=525, restarts=1, tenure=6, max_iter=60000
+[INFO] Tabu finished: status=completed, obj=-8794, iters=60000, time=0.165s, tts=0.000s
+[INFO] PT: n_vars=30, n_terms=525, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=-8794, iters=28800000, time=0.097s, swap_rate=0.737
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │         -36326 │      n/a │   0.027 │
+│ ws-sa      │        0 │        1 │        0 │        0 │          -8785 │         -36326 │    75.82 │   0.033 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │          -8794 │         -36326 │    75.79 │   0.197 │
+│ enum-par   │        0 │        0 │        0 │        1 │          -8794 │          -8794 │     0.00 │   4.939 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] parallel gray-code enumeration: 30 vars, k=5 (32 tasks, 96 threads)
+[INFO] lifted solution: obj = -8794, best_bound = -8794, solution = 011010100001111001010010010000
+[INFO] solution written to ./07-densest-subhypergraph/results/hues_sg//solutions/densest_n30_m060_k04_t12.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -8794
+  best bound : -8794
+  time       : 4.939 s
+  tts        : 0.165 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : 011010100001111001010010010000
+══════════════════════════════════════

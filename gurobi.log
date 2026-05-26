@@ -1,0 +1,6 @@
+
+Gurobi 13.0.1 (linux64, gurobi_cl) logging started Mon May 18 17:13:15 2026
+
+Set parameter TokenServer to value "solice01.zib.de"
+Set parameter LogFile to value "gurobi.log"
+Using license file /software/Gurobi/gurobi1300/gurobi.lic

@@ -1,0 +1,10 @@
+[package]
+name = "random_hubo_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Converter: reads a `.rhubo` raw description and writes a binary-HUBO `.hubo`
+# encoding using hues's HuboModel API.
+
+[dependencies]
+hues = { path = "../../../../../hues" }

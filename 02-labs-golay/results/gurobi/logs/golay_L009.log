@@ -1,0 +1,88 @@
+
+Gurobi 13.0.2 (linux64) logging started Fri May 15 10:10:10 2026
+
+Set parameter LogFile to value "./02-labs-golay/results/gurobi//logs/golay_L009.log"
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 96 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  96
+
+Optimize a model with 0 rows, 19 columns and 0 nonzeros (Min)
+Model fingerprint: 0xe378681c
+Model has 1 linear objective coefficients
+Model has 1 general nonlinear constraint (848 nonlinear terms)
+Variable types: 1 continuous, 18 integer (18 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+  NLCon coe range  [1e+00, 7e+01]
+
+Added 484 variables to disaggregate expressions
+Presolve time: 0.01s
+Presolved: 1673 rows, 612 columns, 4039 nonzeros
+Presolved model has 320 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 322 continuous, 290 integer (138 binary)
+
+Root relaxation: objective -6.720000e+02, 293 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 -672.00000    0   72          - -672.00000      -     -    0s
+H    0     0                     816.0000000 -672.00000   182%     -    0s
+H    0     0                     464.0000000 -672.00000   245%     -    0s
+H    0     0                     368.0000000 -628.80000   271%     -    0s
+H    0     0                     176.0000000 -628.80000   457%     -    0s
+     0     0 -628.80000    0  466  176.00000 -628.80000   457%     -    0s
+     0     0 -628.80000    0  460  176.00000 -628.80000   457%     -    0s
+H    0     0                      48.0000000 -628.80000  1410%     -    0s
+     0     0 -623.22667    0  407   48.00000 -623.22667  1398%     -    0s
+H    0     0                      32.0000000 -623.22667  2048%     -    0s
+     0     0 -623.22667    0  426   32.00000 -623.22667  2048%     -    0s
+     0     0 -608.00000    0  390   32.00000 -608.00000  2000%     -    0s
+     0     0 -600.00000    0  401   32.00000 -600.00000  1975%     -    0s
+     0     0 -596.00000    0  415   32.00000 -596.00000  1962%     -    0s
+     0     0 -596.00000    0  415   32.00000 -596.00000  1962%     -    0s
+     0     0 -572.00000    0  420   32.00000 -572.00000  1888%     -    0s
+     0     0 -572.00000    0  449   32.00000 -572.00000  1888%     -    0s
+H    0     0                      16.0000000 -572.00000  3675%     -    0s
+     0     0 -572.00000    0  415   16.00000 -572.00000  3675%     -    0s
+     0     0 -572.00000    0  411   16.00000 -572.00000  3675%     -    0s
+     0     0 -556.00000    0  411   16.00000 -556.00000  3575%     -    0s
+     0     0 -556.00000    0  411   16.00000 -556.00000  3575%     -    0s
+     0     0 -556.00000    0  407   16.00000 -556.00000  3575%     -    0s
+     0     0 -552.00000    0  403   16.00000 -552.00000  3550%     -    0s
+     0     0 -552.00000    0  382   16.00000 -552.00000  3550%     -    0s
+     0     0 -552.00000    0  402   16.00000 -552.00000  3550%     -    0s
+     0     0 -548.00000    0  412   16.00000 -548.00000  3525%     -    0s
+     0     0 -548.00000    0  403   16.00000 -548.00000  3525%     -    0s
+     0     0 -548.00000    0  403   16.00000 -548.00000  3525%     -    0s
+     0     0 -548.00000    0  403   16.00000 -548.00000  3525%     -    0s
+     0     2 -548.00000    0  403   16.00000 -548.00000  3525%     -    0s
+
+Cutting planes:
+  Gomory: 12
+  Cover: 1
+  Implied bound: 35
+  MIR: 2
+  Zero half: 7
+  RLT: 34
+  BQP: 110
+  PSD: 4
+
+Explored 45784 nodes (1862450 simplex iterations) in 2.65 seconds (1.73 work units)
+Thread count was 96 (of 96 available processors)
+
+Solution count 7: 16 32 48 ... 816
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.600000000000e+01, best bound 1.600000000000e+01, gap 0.0000%

@@ -1,0 +1,10 @@
+[package]
+name = "max_xor_sat_gen"
+version = "0.1.0"
+edition = "2024"
+
+# Raw Max-XOR-k-SAT instance generator. Samples m random k-clauses with
+# uniform ±1 parities and writes a plain-text `.xorsat` file.
+
+[dependencies]
+rand = "0.10.1"

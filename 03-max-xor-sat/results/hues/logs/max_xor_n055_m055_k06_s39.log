@@ -1,0 +1,102 @@
+[INFO] date/time : 2026-05-23 14:12:27 +02:00
+[INFO] hardware  : host=htc-cmp524, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./03-max-xor-sat/results/hues//logs/max_xor_n055_m055_k06_s39.log -s ./03-max-xor-sat/results/hues//solutions/max_xor_n055_m055_k06_s39.sol ./03-max-xor-sat/models/spin/instances/max_xor_n055_m055_k06_s39.hubo
+[INFO] 
+[INFO] reading ./03-max-xor-sat/models/spin/instances/max_xor_n055_m055_k06_s39.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=55  n_terms=55  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=55, terms=55
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 55 -> 53, terms 55 -> 55
+[INFO] objective granularity: grid spacing = 2, base = 5 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.002s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=53, n_terms=55
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=53, n_terms=55, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-45, iters=402694, time=0.017s, tts=0.001s
+[INFO] Tabu: n_vars=53, n_terms=55, restarts=1, tenure=8, max_iter=106000
+[INFO] Tabu finished: status=completed, obj=-49, iters=106000, time=0.050s, tts=0.008s
+[INFO] PT: n_vars=53, n_terms=55, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-53, iters=50880000, time=0.500s, swap_rate=0.583
+[INFO] root-level cut generation: added 55 global cuts
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │            -55 │      n/a │   0.003 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -45 │            -55 │    18.18 │   0.021 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -49 │            -55 │    10.91 │   0.071 │
+│ ws-pt      │        0 │        1 │        0 │        0 │            -53 │            -55 │     3.64 │   0.571 │
+│ expand     │      200 │       51 │       75 │        0 │            -53 │            -55 │     3.64 │   0.842 │
+│ expand     │      400 │       37 │      182 │        0 │            -53 │            -55 │     3.64 │   1.066 │
+│ expand     │      600 │       37 │      282 │        0 │            -53 │            -55 │     3.64 │   1.299 │
+│ expand     │      800 │       37 │      382 │        0 │            -53 │            -55 │     3.64 │   1.532 │
+│ expand     │     1000 │       43 │      479 │        0 │            -53 │            -55 │     3.64 │   1.771 │
+│ expand     │     1200 │       49 │      576 │        0 │            -53 │            -55 │     3.64 │   2.010 │
+│ expand     │     1400 │       43 │      679 │        0 │            -53 │            -55 │     3.64 │   2.240 │
+│ expand     │     1600 │       53 │      774 │        0 │            -53 │            -55 │     3.64 │   2.473 │
+│ expand     │     1800 │       39 │      881 │        0 │            -53 │            -55 │     3.64 │   2.697 │
+│ expand     │     2000 │       37 │      982 │        0 │            -53 │            -55 │     3.64 │   2.930 │
+│ expand     │     2200 │       33 │     1084 │        0 │            -53 │            -55 │     3.64 │   3.164 │
+│ expand     │     2400 │       33 │     1184 │        0 │            -53 │            -55 │     3.64 │   3.390 │
+│ expand     │     2600 │       39 │     1281 │        0 │            -53 │            -55 │     3.64 │   3.616 │
+│ expand     │     2800 │       35 │     1383 │        0 │            -53 │            -55 │     3.64 │   3.845 │
+│ expand     │     3000 │       23 │     1489 │        0 │            -53 │            -55 │     3.64 │   4.064 │
+│ expand     │     3200 │       29 │     1586 │        0 │            -53 │            -55 │     3.64 │   4.293 │
+│ expand     │     3400 │       25 │     1688 │        0 │            -53 │            -55 │     3.64 │   4.517 │
+│ expand     │     3600 │       41 │     1780 │        0 │            -53 │            -55 │     3.64 │   4.755 │
+│ expand     │     3800 │       25 │     1888 │        0 │            -53 │            -55 │     3.64 │   4.972 │
+│ expand     │     4000 │       23 │     1989 │        0 │            -53 │            -55 │     3.64 │   5.194 │
+│ expand     │     4200 │       35 │     2083 │        0 │            -53 │            -55 │     3.64 │   5.423 │
+│ expand     │     4400 │       43 │     2179 │        0 │            -53 │            -55 │     3.64 │   5.657 │
+│ expand     │     4600 │       27 │     2287 │        0 │            -53 │            -55 │     3.64 │   5.872 │
+│ expand     │     4800 │       23 │     2389 │        0 │            -53 │            -55 │     3.64 │   6.099 │
+│ expand     │     5000 │       31 │     2485 │        0 │            -53 │            -55 │     3.64 │   6.325 │
+│ expand     │     5200 │       29 │     2586 │        0 │            -53 │            -55 │     3.64 │   6.553 │
+│ expand     │     5400 │       21 │     2690 │        0 │            -53 │            -55 │     3.64 │   6.776 │
+│ expand     │     5600 │       21 │     2790 │        0 │            -53 │            -55 │     3.64 │   7.003 │
+│ expand     │     5800 │       19 │     2891 │        0 │            -53 │            -55 │     3.64 │   7.227 │
+│ expand     │     6000 │       25 │     2988 │        0 │            -53 │            -55 │     3.64 │   7.460 │
+│ expand     │     6200 │       35 │     3083 │        0 │            -53 │            -55 │     3.64 │   7.686 │
+│ expand     │     6400 │       33 │     3184 │        0 │            -53 │            -55 │     3.64 │   7.913 │
+│ expand     │     6600 │       31 │     3285 │        0 │            -53 │            -55 │     3.64 │   8.136 │
+│ expand     │     6800 │       27 │     3387 │        0 │            -53 │            -55 │     3.64 │   8.361 │
+│ expand     │     7000 │       27 │     3487 │        0 │            -53 │            -55 │     3.64 │   8.586 │
+│ expand     │     7200 │       37 │     3582 │        0 │            -53 │            -55 │     3.64 │   8.817 │
+│ expand     │     7400 │       23 │     3689 │        0 │            -53 │            -55 │     3.64 │   9.035 │
+│ expand     │     7600 │       33 │     3784 │        0 │            -53 │            -55 │     3.64 │   9.269 │
+│ expand     │     7800 │       29 │     3886 │        0 │            -53 │            -55 │     3.64 │   9.509 │
+│ expand     │     8000 │       31 │     3985 │        0 │            -53 │            -55 │     3.64 │   9.738 │
+│ expand     │     8200 │        9 │     4096 │        0 │            -53 │            -55 │     3.64 │   9.951 │
+│ expand     │     8400 │       33 │     4184 │        0 │            -53 │            -55 │     3.64 │  10.179 │
+│ expand     │     8600 │       33 │     4284 │        0 │            -53 │            -55 │     3.64 │  10.405 │
+│ expand     │     8800 │       25 │     4388 │        0 │            -53 │            -55 │     3.64 │  10.634 │
+│ expand     │     9000 │       39 │     4481 │        0 │            -53 │            -55 │     3.64 │  10.871 │
+│ expand     │     9200 │       21 │     4590 │        0 │            -53 │            -55 │     3.64 │  11.086 │
+│ expand     │     9400 │       31 │     4685 │        0 │            -53 │            -55 │     3.64 │  11.319 │
+│ expand     │     9600 │       27 │     4787 │        0 │            -53 │            -55 │     3.64 │  11.540 │
+│ expand     │     9800 │       23 │     4889 │        0 │            -53 │            -55 │     3.64 │  11.766 │
+│ expand     │    10000 │       39 │     4981 │        0 │            -53 │            -55 │     3.64 │  12.005 │
+│ expand-inc │    10140 │       24 │     5058 │        1 │            -55 │            -55 │     0.00 │  12.150 │
+│ final      │        0 │        0 │        0 │        0 │            -55 │            -55 │     0.00 │  12.150 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] lifted solution: obj = -55, best_bound = -55, solution = +-+--+++-++-+---+-+++------+++++-++-+++++-++-+++-++--++
+[INFO] solution written to ./03-max-xor-sat/results/hues//solutions/max_xor_n055_m055_k06_s39.sol
+[INFO] kernelized BnB solved reduced problem with 2 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -55
+  best bound : -55
+  time       : 12.150 s
+  tts        : 12.150 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : +-+--+++-++-+---+-+++------+++++-++-+++++-++-+++-++--++
+══════════════════════════════════════

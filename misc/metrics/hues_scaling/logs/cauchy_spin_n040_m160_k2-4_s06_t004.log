@@ -1,0 +1,73 @@
+[INFO] date/time : 2026-05-23 18:04:01 +02:00
+[INFO] hardware  : host=htc-cmp126, os=linux, arch=x86_64, logical_cpus=128, cpu_model=Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 4 -l /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/logs/cauchy_spin_n040_m160_k2-4_s06_t004.log -s /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/cauchy_spin_n040_m160_k2-4_s06_t004.sol /scratch/htc/mschicker/projects/HUBOLib/04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n040_m160_k2-4_s06.hubo
+[INFO] 
+[INFO] reading /scratch/htc/mschicker/projects/HUBOLib/04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n040_m160_k2-4_s06.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Spin  n_vars=40  n_terms=160  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=40, terms=160
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 40 -> 40, terms 160 -> 160
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.000s
+[INFO] 
+[INFO] starting branch-and-bound (4 threads): var_type=Spin, n_vars=40, n_terms=160
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=40, n_terms=160, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-430.0816095814698, iters=303920, time=0.010s, tts=0.000s
+[INFO] Tabu: n_vars=40, n_terms=160, restarts=1, tenure=7, max_iter=80000
+[INFO] Tabu finished: status=completed, obj=-430.08160958146993, iters=80000, time=0.077s, tts=0.000s
+[INFO] PT: n_vars=40, n_terms=160, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-472.283753954026, iters=38400000, time=0.500s, swap_rate=0.441
+[INFO] root-level cut generation: added 3 global cuts
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │    -516.159348 │      n/a │   0.004 │
+│ ws-sa      │        0 │        1 │        0 │        0 │     -430.08161 │    -516.159348 │    16.68 │   0.015 │
+│ ws-pt      │        0 │        1 │        0 │        0 │    -472.283754 │    -516.159348 │     8.50 │   0.592 │
+│ progress   │      206 │      136 │       12 │       33 │    -472.283754 │     -513.31137 │     7.99 │   7.242 │
+│ progress   │      410 │      222 │       30 │       83 │    -472.283754 │    -510.530101 │     7.49 │  15.750 │
+│ progress   │      611 │      299 │       49 │      135 │    -472.283754 │    -510.530101 │     7.49 │  23.558 │
+│ progress   │      811 │      355 │       71 │      196 │    -472.283754 │    -509.282885 │     7.26 │  33.567 │
+│ progress   │     1012 │      394 │      109 │      257 │    -472.283754 │    -508.646235 │     7.15 │  43.277 │
+│ progress   │     1214 │      439 │      142 │      316 │    -472.283754 │     -508.49982 │     7.12 │  52.786 │
+│ progress   │     1414 │      471 │      173 │      383 │    -472.283754 │    -508.163688 │     7.06 │  62.395 │
+│ progress   │     1617 │      476 │      201 │      467 │    -472.283754 │    -508.163688 │     7.06 │  76.008 │
+│ progress   │     1818 │      499 │      233 │      537 │    -472.283754 │    -507.627883 │     6.96 │  87.519 │
+│ progress   │     2023 │      505 │      274 │      611 │    -472.283754 │    -506.183931 │     6.70 │  98.329 │
+│ progress   │     2224 │      497 │      322 │      686 │    -472.283754 │    -506.183931 │     6.70 │ 110.841 │
+│ progress   │     2427 │      492 │      364 │      764 │    -472.283754 │    -506.183931 │     6.70 │ 122.652 │
+│ progress   │     2631 │      479 │      408 │      848 │    -472.283754 │    -506.183931 │     6.70 │ 136.365 │
+│ progress   │     2832 │      474 │      448 │      926 │    -472.283754 │    -506.183931 │     6.70 │ 148.177 │
+│ progress   │     3036 │      457 │      495 │     1005 │    -472.283754 │    -502.928575 │     6.09 │ 160.589 │
+│ progress   │     3236 │      415 │      552 │     1091 │    -472.283754 │    -502.928575 │     6.09 │ 173.501 │
+│ progress   │     3439 │      382 │      608 │     1174 │    -472.283754 │    -502.928575 │     6.09 │ 185.813 │
+│ progress   │     3641 │      324 │      657 │     1275 │    -472.283754 │    -502.928575 │     6.09 │ 201.228 │
+│ progress   │     3843 │      286 │      714 │     1359 │    -472.283754 │    -502.928575 │     6.09 │ 214.140 │
+│ progress   │     4046 │      229 │      782 │     1445 │    -472.283754 │    -497.023472 │     4.98 │ 226.852 │
+│ progress   │     4247 │      163 │      843 │     1539 │    -472.283754 │    -497.023472 │     4.98 │ 239.765 │
+│ progress   │     4449 │       82 │      929 │     1625 │    -472.283754 │    -493.285736 │     4.26 │ 252.377 │
+│ final      │     4629 │        0 │     1010 │     1706 │    -472.283754 │    -472.283754 │     0.00 │ 263.188 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 1706 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=263.188s, threads=4, explored=4629, pruned=1010, best_bound=-472.283753954026
+[INFO] lifted solution: obj = -472.283753954026, best_bound = -472.283753954026, solution = ++++++++++-+-+++--+++-+-+++-+-+++-+++-++
+[INFO] solution written to /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/cauchy_spin_n040_m160_k2-4_s06_t004.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -472.283753954026
+  best bound : -472.283753954026
+  time       : 263.188 s
+  tts        : 0.500 s
+  explored   : 4629
+  unexplored : 0
+  pruned     : 1010
+  solution   : ++++++++++-+-+++--+++-+-+++-+-+++-+++-++
+══════════════════════════════════════

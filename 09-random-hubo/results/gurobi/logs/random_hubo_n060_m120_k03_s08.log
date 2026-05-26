@@ -1,0 +1,58 @@
+
+Gurobi 13.0.2 (linux64) logging started Fri May 15 12:00:05 2026
+
+Set parameter LogFile to value "./09-random-hubo/results/gurobi//logs/random_hubo_n060_m120_k03_s08.log"
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 96 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  96
+
+Optimize a model with 0 rows, 61 columns and 0 nonzeros (Min)
+Model fingerprint: 0x7ea0cb0f
+Model has 1 linear objective coefficients
+Model has 1 general nonlinear constraint (240 nonlinear terms)
+Variable types: 1 continuous, 60 integer (60 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+  NLCon coe range  [0e+00, 1e+01]
+
+Found heuristic solution: objective 0.0000000
+Added 240 variables to disaggregate expressions
+Presolve time: 0.00s
+Presolved: 865 rows, 853 columns, 2065 nonzeros
+Presolved model has 240 SOS constraint(s)
+Variable types: 481 continuous, 372 integer (372 binary)
+
+Root relaxation: objective -1.600099e+02, 344 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 -160.00992    0  103    0.00000 -160.00992      -     -    0s
+H    0     0                     -67.9620046 -160.00992   135%     -    0s
+H    0     0                    -125.1526445 -160.00992  27.9%     -    0s
+H    0     0                    -136.3866670 -160.00992  17.3%     -    0s
+H    0     0                    -156.9934899 -156.99349  0.00%     -    0s
+     0     0          -    0      -156.99349 -156.99349  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 6
+  Zero half: 10
+  RLT: 10
+  BQP: 20
+
+Explored 1 nodes (417 simplex iterations) in 0.10 seconds (0.02 work units)
+Thread count was 96 (of 96 available processors)
+
+Solution count 6: -156.993 -136.387 -125.153 ... 0
+No other solutions better than -156.993
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -1.569934899033e+02, best bound -1.569934899033e+02, gap 0.0000%

@@ -1,0 +1,51 @@
+[INFO] date/time : 2026-05-23 20:38:01 +02:00
+[INFO] hardware  : host=htc-cmp509, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./02-labs-golay/results/hues_sg//logs/labs_L025.log -s ./02-labs-golay/results/hues_sg//solutions/labs_L025.sol ./02-labs-golay/models/spin/instances/labs_L025.hubo
+[INFO] 
+[INFO] reading ./02-labs-golay/models/spin/instances/labs_L025.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=25  n_terms=1222  offset=300  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=25, terms=1222
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 25 -> 23, terms 1222 -> 1222
+[INFO] objective granularity: grid spacing = 4, base = 2960 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.006s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=23, n_terms=1222
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=23, n_terms=1222, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=60, iters=174754, time=0.003s, tts=0.000s
+[INFO] Tabu: n_vars=23, n_terms=1222, restarts=1, tenure=5, max_iter=46000
+[INFO] Tabu finished: status=completed, obj=48, iters=46000, time=0.266s, tts=0.003s
+[INFO] PT: n_vars=23, n_terms=1222, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=36, iters=22080000, time=0.382s, swap_rate=0.643
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │          -2948 │      n/a │   0.089 │
+│ ws-sa      │        0 │        1 │        0 │        0 │             60 │          -2948 │   102.04 │   0.092 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │             48 │          -2948 │   101.63 │   0.357 │
+│ ws-pt      │        0 │        1 │        0 │        0 │             36 │          -2948 │   101.22 │   0.739 │
+│ enum-serial │        0 │        0 │        0 │        1 │             36 │             36 │     0.00 │   1.795 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] serial gray-code enumeration: 23 vars (8388608 assignments)
+[INFO] lifted solution: obj = 36, best_bound = 36, solution = -+--+--+-+-+------+++--++
+[INFO] solution written to ./02-labs-golay/results/hues_sg//solutions/labs_L025.sol
+[INFO] kernelized BnB solved reduced problem with 2 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : 36
+  best bound : 36
+  time       : 1.795 s
+  tts        : 0.382 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : -+--+--+-+-+------+++--++
+══════════════════════════════════════

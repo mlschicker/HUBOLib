@@ -1,0 +1,59 @@
+[INFO] date/time : 2026-05-23 18:08:06 +02:00
+[INFO] hardware  : host=htc-cmp144, os=linux, arch=x86_64, logical_cpus=128, cpu_model=Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 32 -l /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/logs/cauchy_spin_n060_m240_k1-3_s04_t032.log -s /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/cauchy_spin_n060_m240_k1-3_s04_t032.sol /scratch/htc/mschicker/projects/HUBOLib/04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n060_m240_k1-3_s04.hubo
+[INFO] 
+[INFO] reading /scratch/htc/mschicker/projects/HUBOLib/04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n060_m240_k1-3_s04.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Spin  n_vars=60  n_terms=240  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=60, terms=240
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 60 -> 58, terms 240 -> 235
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (32 threads): var_type=Spin, n_vars=58, n_terms=235
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=58, n_terms=235, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-498.20103121990866, iters=440684, time=0.016s, tts=0.003s
+[INFO] Tabu: n_vars=58, n_terms=235, restarts=1, tenure=8, max_iter=116000
+[INFO] Tabu finished: status=completed, obj=-502.6596838906286, iters=116000, time=0.075s, tts=0.075s
+[INFO] PT: n_vars=58, n_terms=235, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-621.4181592704904, iters=55680000, time=0.500s, swap_rate=0.349
+[INFO] root-level cut generation: added 1 global cut
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │    -687.500177 │      n/a │   0.007 │
+│ ws-sa      │        0 │        1 │        0 │        0 │    -498.201031 │    -687.500177 │    27.53 │   0.023 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │    -502.659684 │    -687.500177 │    26.89 │   0.098 │
+│ ws-pt      │        0 │        1 │        0 │        0 │    -621.418159 │    -687.500177 │     9.61 │   0.599 │
+│ expand     │      200 │       49 │       76 │        0 │    -621.418159 │    -687.500177 │     9.61 │   3.178 │
+│ expand     │      400 │       75 │      163 │        0 │    -621.418159 │    -687.500177 │     9.61 │   4.975 │
+│ expand     │      600 │       97 │      252 │        0 │    -621.418159 │    -687.500177 │     9.61 │   6.571 │
+│ progress   │      211 │        0 │      177 │        1 │    -621.418159 │    -664.391331 │     6.47 │   8.373 │
+│ progress   │      419 │        1 │      336 │        2 │    -621.418159 │    -655.864642 │     5.25 │   8.473 │
+│ incumbent  │      488 │        8 │      380 │        7 │    -625.119218 │    -643.281844 │     2.82 │   8.574 │
+│ final      │      547 │        0 │      438 │       35 │    -625.119218 │    -625.119218 │     0.00 │   9.175 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 35 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=9.175s, threads=32, explored=547, pruned=438, best_bound=-625.1192176978926
+[INFO] lifted solution: obj = -625.1192176978927, best_bound = -625.1192176978926, solution = -++--+-+---+---+-++++-------++-+++++-+-++++-++++++-+--+--++-
+[INFO] solution written to /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/cauchy_spin_n060_m240_k1-3_s04_t032.sol
+[INFO] kernelized BnB solved reduced problem with 2 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -625.1192176978927
+  best bound : -625.1192176978926
+  time       : 9.175 s
+  tts        : 0.500 s
+  explored   : 547
+  unexplored : 0
+  pruned     : 438
+  solution   : -++--+-+---+---+-++++-------++-+++++-+-++++-++++++-+--+--++-
+══════════════════════════════════════

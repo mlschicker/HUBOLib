@@ -1,0 +1,10 @@
+[package]
+name = "max_xor_sat_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Reads a .xorsat raw description and writes the spin HUSO encoding
+# H(s) = −Σ_c b_c · Π_{j∈c} s_j   (coefficient −b per clause; duplicates aggregate).
+
+[dependencies]
+hues = { path = "../../../../../hues" }

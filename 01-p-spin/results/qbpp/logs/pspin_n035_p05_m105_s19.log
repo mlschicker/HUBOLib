@@ -1,0 +1,75 @@
+=== Run environment ===
+Date:        2026-05-15 01:28:13 +0200
+Host:        htc-gpu115.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      38%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./01-p-spin/models/spin/instances/pspin_n035_p05_m105_s19.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./01-p-spin/results/qbpp//logs/pspin_n035_p05_m105_s19.log
+Sol file:    ./01-p-spin/results/qbpp//solutions/pspin_n035_p05_m105_s19.sol
+
+Variables:   35
+Terms:       105
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      0
+
+Warning: exhaustive solver is O(2^n) — 35 variables may take very long
+
+Scaling coefficients by 10000000 for integer arithmetic
+  (solver 'Energy' output is scaled — divide by 10000000 for true value)
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.004s Energy = -143362516
+TTS = 0.004s Energy = -149921472
+TTS = 0.004s Energy = -177640974
+TTS = 0.004s Energy = -189438442
+TTS = 0.004s Energy = -195122408
+TTS = 0.005s Energy = -200925508
+TTS = 0.005s Energy = -212269384
+TTS = 0.005s Energy = -228868714
+TTS = 0.005s Energy = -257944238
+TTS = 0.005s Energy = -264844008
+TTS = 0.005s Energy = -281162144
+TTS = 0.006s Energy = -281715128
+TTS = 0.006s Energy = -305540392
+TTS = 0.006s Energy = -320354978
+TTS = 0.007s Energy = -323628414
+TTS = 0.007s Energy = -350432146
+TTS = 0.007s Energy = -394078904
+TTS = 0.007s Energy = -442933582
+TTS = 0.008s Energy = -452407760
+TTS = 0.053s Energy = -457682856
+TTS = 0.054s Energy = -468268128
+TTS = 0.106s Energy = -479011236
+TTS = 1.576s Energy = -482518512
+TTS = 3.583s Energy = -497417964
+TTS = 3.765s Energy = -502973766
+TTS = 6.041s Energy = -510606026
+TTS = 9.759s Energy = -553335580
+
+=== Result ===
+Incumbent:   -55.333558
+Wall time:   39.464s
+TTS:         9.759s
+Solution:    [1 -1 -1 -1 -1 1 -1 -1 -1 -1 1 -1 -1 -1 -1 -1 1 -1 1 1 1 1 1 1 -1 -1 -1 -1 1 1 1 -1 1 -1 1]

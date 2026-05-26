@@ -1,0 +1,61 @@
+[INFO] date/time : 2026-05-23 17:56:48 +02:00
+[INFO] hardware  : host=htc-cmp147, os=linux, arch=x86_64, logical_cpus=128, cpu_model=Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 32 -l /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/logs/max_xor_n035_m140_k05_s18_t032.log -s /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/max_xor_n035_m140_k05_s18_t032.sol /scratch/htc/mschicker/projects/HUBOLib/03-max-xor-sat/models/spin/instances/max_xor_n035_m140_k05_s18.hubo
+[INFO] 
+[INFO] reading /scratch/htc/mschicker/projects/HUBOLib/03-max-xor-sat/models/spin/instances/max_xor_n035_m140_k05_s18.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=35  n_terms=140  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=35, terms=140
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 35 -> 35, terms 140 -> 140
+[INFO] objective granularity: grid spacing = 2, base = -14 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.007s
+[INFO] 
+[INFO] starting branch-and-bound (32 threads): var_type=Spin, n_vars=35, n_terms=140
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=35, n_terms=140, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-64, iters=265930, time=0.032s, tts=0.006s
+[INFO] Tabu: n_vars=35, n_terms=140, restarts=1, tenure=6, max_iter=70000
+[INFO] Tabu finished: status=completed, obj=-68, iters=70000, time=0.271s, tts=0.002s
+[INFO] PT: n_vars=35, n_terms=140, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-74, iters=33600000, time=0.501s, swap_rate=0.563
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -128 │      n/a │   0.010 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -64 │           -128 │    50.00 │   0.042 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -68 │           -128 │    46.88 │   0.313 │
+│ ws-pt      │        0 │        1 │        0 │        0 │            -74 │           -128 │    42.19 │   0.814 │
+│ progress   │      202 │      112 │        0 │       77 │            -74 │           -128 │    42.19 │   4.171 │
+│ progress   │      402 │       48 │        0 │      209 │            -74 │           -128 │    42.19 │  11.681 │
+│ progress   │      602 │       48 │        0 │      309 │            -74 │           -128 │    42.19 │  17.488 │
+│ progress   │      812 │       86 │        0 │      395 │            -74 │           -128 │    42.19 │  22.911 │
+│ progress   │     1014 │       90 │        0 │      494 │            -74 │           -128 │    42.19 │  28.728 │
+│ progress   │     1214 │       80 │        0 │      599 │            -74 │           -128 │    42.19 │  34.836 │
+│ progress   │     1416 │       78 │        0 │      701 │            -74 │           -128 │    42.19 │  41.344 │
+│ progress   │     1617 │       63 │        0 │      809 │            -74 │           -128 │    42.19 │  47.668 │
+│ progress   │     1818 │       54 │        0 │      914 │            -74 │           -126 │    41.27 │  54.076 │
+│ progress   │     2021 │       13 │        0 │     1036 │            -74 │           -126 │    41.27 │  61.085 │
+│ final      │     2046 │        0 │        0 │     1087 │            -74 │            -74 │     0.00 │  64.503 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 1087 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=64.503s, threads=32, explored=2046, pruned=0, best_bound=-74
+[INFO] lifted solution: obj = -74, best_bound = -74, solution = -+---+++--+++--+-+---++++---++--+--
+[INFO] solution written to /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/max_xor_n035_m140_k05_s18_t032.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -74
+  best bound : -74
+  time       : 64.504 s
+  tts        : 0.501 s
+  explored   : 2046
+  unexplored : 0
+  pruned     : 0
+  solution   : -+---+++--+++--+-+---++++---++--+--
+══════════════════════════════════════

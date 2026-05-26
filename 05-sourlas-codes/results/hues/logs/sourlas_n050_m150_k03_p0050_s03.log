@@ -1,0 +1,47 @@
+[INFO] date/time : 2026-05-23 14:50:26 +02:00
+[INFO] hardware  : host=htc-cmp530, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./05-sourlas-codes/results/hues//logs/sourlas_n050_m150_k03_p0050_s03.log -s ./05-sourlas-codes/results/hues//solutions/sourlas_n050_m150_k03_p0050_s03.sol ./05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k03_p0050_s03.hubo
+[INFO] 
+[INFO] reading ./05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k03_p0050_s03.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=50  n_terms=148  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=50, terms=148
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 50 -> 50, terms 148 -> 148
+[INFO] objective granularity: grid spacing = 2, base = -6 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=50, n_terms=148
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=50, n_terms=148, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-140, iters=379900, time=0.010s, tts=0.002s
+[INFO] Tabu: n_vars=50, n_terms=148, restarts=1, tenure=8, max_iter=100000
+[INFO] Tabu finished: status=completed, obj=-140, iters=100000, time=0.042s, tts=0.000s
+[INFO] PT: n_vars=50, n_terms=148, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=-140, iters=48000000, time=0.374s, swap_rate=0.769
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -140 │      n/a │   0.001 │
+│ ws-sa      │        0 │        1 │        0 │        0 │           -140 │           -140 │     0.00 │   0.012 │
+│ final      │        0 │        0 │        0 │        0 │           -140 │           -140 │     0.00 │   0.429 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] lifted solution: obj = -140, best_bound = -140, solution = +++++++-+-----+----+--++----++--+--+--+-+-----+---
+[INFO] solution written to ./05-sourlas-codes/results/hues//solutions/sourlas_n050_m150_k03_p0050_s03.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -140
+  best bound : -140
+  time       : 0.429 s
+  tts        : 0.010 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : +++++++-+-----+----+--++----++--+--+--+-+-----+---
+══════════════════════════════════════

@@ -1,0 +1,50 @@
+[INFO] date/time : 2026-05-23 20:46:03 +02:00
+[INFO] hardware  : host=htc-cmp521, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./03-max-xor-sat/results/hues_sg//logs/max_xor_n030_m120_k05_s16.log -s ./03-max-xor-sat/results/hues_sg//solutions/max_xor_n030_m120_k05_s16.sol ./03-max-xor-sat/models/spin/instances/max_xor_n030_m120_k05_s16.hubo
+[INFO] 
+[INFO] reading ./03-max-xor-sat/models/spin/instances/max_xor_n030_m120_k05_s16.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=30  n_terms=120  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=30, terms=120
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 30 -> 30, terms 120 -> 120
+[INFO] objective granularity: grid spacing = 2, base = -2 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.002s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=30, n_terms=120
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=30, n_terms=120, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-56, iters=227940, time=0.006s, tts=0.001s
+[INFO] Tabu: n_vars=30, n_terms=120, restarts=1, tenure=6, max_iter=60000
+[INFO] Tabu finished: status=completed, obj=-64, iters=60000, time=0.068s, tts=0.004s
+[INFO] PT: n_vars=30, n_terms=120, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-66, iters=28800000, time=0.500s, swap_rate=0.540
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -106 │      n/a │   0.012 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -56 │           -106 │    47.17 │   0.018 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -64 │           -106 │    39.62 │   0.087 │
+│ ws-pt      │        0 │        1 │        0 │        0 │            -66 │           -106 │    37.74 │   0.587 │
+│ enum-par   │        0 │        0 │        0 │        1 │            -66 │            -66 │     0.00 │   1.682 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] parallel gray-code enumeration: 30 vars, k=5 (32 tasks, 96 threads)
+[INFO] lifted solution: obj = -66, best_bound = -66, solution = +-+-+--+--+-+----+++-++++-++-+
+[INFO] solution written to ./03-max-xor-sat/results/hues_sg//solutions/max_xor_n030_m120_k05_s16.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -66
+  best bound : -66
+  time       : 1.682 s
+  tts        : 0.500 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : +-+-+--+--+-+----+++-++++-++-+
+══════════════════════════════════════

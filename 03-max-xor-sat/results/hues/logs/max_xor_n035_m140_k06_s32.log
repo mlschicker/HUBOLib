@@ -1,0 +1,57 @@
+[INFO] date/time : 2026-05-23 13:39:03 +02:00
+[INFO] hardware  : host=htc-cmp532, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./03-max-xor-sat/results/hues//logs/max_xor_n035_m140_k06_s32.log -s ./03-max-xor-sat/results/hues//solutions/max_xor_n035_m140_k06_s32.sol ./03-max-xor-sat/models/spin/instances/max_xor_n035_m140_k06_s32.hubo
+[INFO] 
+[INFO] reading ./03-max-xor-sat/models/spin/instances/max_xor_n035_m140_k06_s32.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=35  n_terms=140  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=35, terms=140
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 35 -> 34, terms 140 -> 140
+[INFO] objective granularity: grid spacing = 2, base = -8 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.003s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=34, n_terms=140
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=34, n_terms=140, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-60, iters=258332, time=0.007s, tts=0.001s
+[INFO] Tabu: n_vars=34, n_terms=140, restarts=1, tenure=6, max_iter=68000
+[INFO] Tabu finished: status=completed, obj=-72, iters=68000, time=0.086s, tts=0.006s
+[INFO] PT: n_vars=34, n_terms=140, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-76, iters=32640000, time=0.500s, swap_rate=0.501
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -128 │      n/a │   0.004 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -60 │           -128 │    53.12 │   0.011 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -72 │           -128 │    43.75 │   0.097 │
+│ ws-pt      │        0 │        1 │        0 │        0 │            -76 │           -128 │    40.62 │   0.598 │
+│ expand     │      200 │      201 │        0 │        0 │            -76 │           -128 │    40.62 │   1.078 │
+│ progress   │      410 │      124 │        0 │      239 │            -76 │           -128 │    40.62 │   1.654 │
+│ progress   │      702 │       98 │        0 │      398 │            -76 │           -128 │    40.62 │   2.954 │
+│ progress   │      904 │       92 │        0 │      502 │            -76 │           -128 │    40.62 │   4.255 │
+│ progress   │     1113 │       39 │        0 │      633 │            -76 │           -128 │    40.62 │   6.456 │
+│ final      │     1292 │        0 │        0 │      838 │            -76 │            -76 │     0.00 │   8.761 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 838 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=8.761s, threads=96, explored=1292, pruned=0, best_bound=-76
+[INFO] lifted solution: obj = -76, best_bound = -76, solution = --+-++---+--+-+-+--+++--+--+----+-+
+[INFO] solution written to ./03-max-xor-sat/results/hues//solutions/max_xor_n035_m140_k06_s32.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -76
+  best bound : -76
+  time       : 8.762 s
+  tts        : 0.500 s
+  explored   : 1292
+  unexplored : 0
+  pruned     : 0
+  solution   : --+-++---+--+-+-+--+++--+--+----+-+
+══════════════════════════════════════

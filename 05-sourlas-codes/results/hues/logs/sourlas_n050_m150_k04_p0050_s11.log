@@ -1,0 +1,65 @@
+[INFO] date/time : 2026-05-23 14:50:40 +02:00
+[INFO] hardware  : host=htc-cmp530, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./05-sourlas-codes/results/hues//logs/sourlas_n050_m150_k04_p0050_s11.log -s ./05-sourlas-codes/results/hues//solutions/sourlas_n050_m150_k04_p0050_s11.sol ./05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k04_p0050_s11.hubo
+[INFO] 
+[INFO] reading ./05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k04_p0050_s11.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=50  n_terms=150  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=50, terms=150
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 50 -> 49, terms 150 -> 150
+[INFO] objective granularity: grid spacing = 2, base = -6 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.002s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=49, n_terms=150
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=49, n_terms=150, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-86, iters=372302, time=0.012s, tts=0.002s
+[INFO] Tabu: n_vars=49, n_terms=150, restarts=1, tenure=7, max_iter=98000
+[INFO] Tabu finished: status=completed, obj=-88, iters=98000, time=0.065s, tts=0.001s
+[INFO] PT: n_vars=49, n_terms=150, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-134, iters=47040000, time=0.500s, swap_rate=0.644
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -140 │      n/a │   0.003 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -86 │           -140 │    38.57 │   0.014 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -88 │           -140 │    37.14 │   0.080 │
+│ ws-pt      │        0 │        1 │        0 │        0 │           -134 │           -140 │     4.29 │   0.580 │
+│ expand     │      200 │       29 │       86 │        0 │           -134 │           -140 │     4.29 │   0.747 │
+│ expand     │      400 │       17 │      192 │        0 │           -134 │           -140 │     4.29 │   0.847 │
+│ expand     │      600 │       21 │      290 │        0 │           -134 │           -140 │     4.29 │   0.951 │
+│ expand     │      800 │       23 │      389 │        0 │           -134 │           -140 │     4.29 │   1.073 │
+│ expand     │     1000 │       23 │      489 │        0 │           -134 │           -140 │     4.29 │   1.197 │
+│ expand     │     1200 │       17 │      592 │        0 │           -134 │           -140 │     4.29 │   1.285 │
+│ expand     │     1400 │       19 │      691 │        0 │           -134 │           -140 │     4.29 │   1.421 │
+│ expand     │     1600 │       19 │      791 │        0 │           -134 │           -140 │     4.29 │   1.527 │
+│ expand     │     1800 │       13 │      894 │        0 │           -134 │           -140 │     4.29 │   1.632 │
+│ expand     │     2000 │       21 │      990 │        0 │           -134 │           -140 │     4.29 │   1.772 │
+│ expand     │     2200 │       31 │     1085 │        0 │           -134 │           -140 │     4.29 │   1.882 │
+│ expand     │     2400 │       23 │     1189 │        0 │           -134 │           -140 │     4.29 │   1.993 │
+│ expand     │     2600 │       21 │     1290 │        0 │           -134 │           -140 │     4.29 │   2.087 │
+│ expand     │     2800 │       11 │     1395 │        0 │           -134 │           -140 │     4.29 │   2.186 │
+│ expand     │     3001 │        8 │     1497 │        0 │           -134 │           -140 │     4.29 │   2.292 │
+│ final      │        0 │        0 │        0 │        0 │           -134 │           -134 │     0.00 │   2.299 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] lifted solution: obj = -134, best_bound = -134, solution = -++--+++++-+-++++++--+-+-+--+-++-+++-++--+--++-+-+
+[INFO] solution written to ./05-sourlas-codes/results/hues//solutions/sourlas_n050_m150_k04_p0050_s11.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -134
+  best bound : -134
+  time       : 2.299 s
+  tts        : 0.500 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : -++--+++++-+-++++++--+-+-+--+-++-+++-++--+--++-+-+
+══════════════════════════════════════

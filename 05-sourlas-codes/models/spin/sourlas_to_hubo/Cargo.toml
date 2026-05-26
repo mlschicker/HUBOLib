@@ -1,0 +1,11 @@
+[package]
+name = "sourlas_to_hubo"
+version = "0.1.0"
+edition = "2024"
+
+# Converter: reads a `.sourlas` raw description and writes the spin HUSO
+# encoding H(s) = −Σ_a J_a · Π_{i∈I_a} s_i, with planted metadata
+# preserved in the HUBO META block.
+
+[dependencies]
+hues = { path = "../../../../../hues" }

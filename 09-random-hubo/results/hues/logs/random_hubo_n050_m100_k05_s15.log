@@ -1,0 +1,66 @@
+[INFO] date/time : 2026-05-23 16:05:28 +02:00
+[INFO] hardware  : host=htc-cmp515, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./09-random-hubo/results/hues//logs/random_hubo_n050_m100_k05_s15.log -s ./09-random-hubo/results/hues//solutions/random_hubo_n050_m100_k05_s15.sol ./09-random-hubo/models/hubo/instances/random_hubo_n050_m100_k05_s15.hubo
+[INFO] 
+[INFO] reading ./09-random-hubo/models/hubo/instances/random_hubo_n050_m100_k05_s15.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Bin  n_vars=50  n_terms=100  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Bin, vars=50, terms=100
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 50 -> 50, terms 100 -> 100
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.000s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Bin, n_vars=50, n_terms=100
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=50, n_terms=100, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-148.84335278313267, iters=379900, time=0.012s, tts=0.001s
+[INFO] Tabu: n_vars=50, n_terms=100, restarts=1, tenure=8, max_iter=100000
+[INFO] Tabu finished: status=completed, obj=-149.87178101737643, iters=100000, time=0.067s, tts=0.000s
+[INFO] PT: n_vars=50, n_terms=100, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-149.87178101737643, iters=48000000, time=0.500s, swap_rate=0.599
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │    -273.303941 │      n/a │   0.001 │
+│ ws-sa      │        0 │        1 │        0 │        0 │    -148.843353 │    -273.303941 │    45.54 │   0.013 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │    -149.871781 │    -273.303941 │    45.16 │   0.080 │
+│ bound      │       35 │       36 │        0 │        0 │    -149.871781 │    -267.469641 │    43.97 │   0.595 │
+│ bound      │       41 │       42 │        0 │        0 │    -149.871781 │    -256.553406 │    41.58 │   0.598 │
+│ bound      │       43 │       44 │        0 │        0 │    -149.871781 │    -245.109487 │    38.86 │   0.599 │
+│ bound      │       73 │       74 │        0 │        0 │    -149.871781 │    -241.071816 │    37.83 │   0.617 │
+│ bound      │      103 │      104 │        0 │        0 │    -149.871781 │    -237.179228 │    36.81 │   0.630 │
+│ bound      │      147 │      148 │        0 │        0 │    -149.871781 │    -232.871237 │    35.64 │   0.646 │
+│ bound      │      215 │      216 │        0 │        0 │    -149.871781 │    -228.831019 │    34.51 │   0.671 │
+│ bound      │      287 │      288 │        0 │        0 │    -149.871781 │    -225.199626 │    33.45 │   0.697 │
+│ bound      │      383 │      384 │        0 │        0 │    -149.871781 │    -221.773505 │    32.42 │   0.731 │
+│ progress   │     1569 │      156 │      773 │       32 │    -149.871781 │      -217.1446 │    30.98 │   0.853 │
+│ progress   │     1960 │      137 │      947 │       61 │    -149.871781 │      -217.1446 │    30.98 │   1.053 │
+│ progress   │     2166 │      141 │     1021 │       88 │    -149.871781 │    -216.278697 │    30.70 │   1.253 │
+│ progress   │     2534 │      125 │     1162 │      139 │    -149.871781 │    -216.278697 │    30.70 │   1.454 │
+│ progress   │     2777 │      136 │     1242 │      175 │    -149.871781 │    -216.177637 │    30.67 │   1.554 │
+│ progress   │     3045 │      114 │     1343 │      219 │    -149.871781 │    -214.988224 │    30.29 │   1.754 │
+│ progress   │     3273 │       82 │     1425 │      267 │    -149.871781 │    -212.037982 │    29.32 │   1.954 │
+│ final      │     3443 │        0 │     1528 │      386 │    -149.871781 │    -149.871781 │     0.00 │   2.660 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 386 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=2.660s, threads=96, explored=3443, pruned=1528, best_bound=-149.87178101737643
+[INFO] lifted solution: obj = -149.87178101737643, best_bound = -149.87178101737643, solution = 01110111111111111111111111111011110110101111100110
+[INFO] solution written to ./09-random-hubo/results/hues//solutions/random_hubo_n050_m100_k05_s15.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -149.87178101737643
+  best bound : -149.87178101737643
+  time       : 2.661 s
+  tts        : 0.067 s
+  explored   : 3443
+  unexplored : 0
+  pruned     : 1528
+  solution   : 01110111111111111111111111111011110110101111100110
+══════════════════════════════════════

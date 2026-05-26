@@ -1,0 +1,90 @@
+OUTPUTLOG = 1
+THREADS = 96
+INPUTTOL = 0
+TIMELIMIT = 1800
+NLPPOSTSOLVE = 1
+XSLP_DELETIONCONTROL = 0
+XSLP_OBJSENSE = 1
+User solution (initial point) stored.
+ ------------------- Calling global solver ----------------- 
+FICO Xpress v9.8.1, Hyper, solve started 2:25:35, May 24, 2026
+Heap usage: 178KB (peak 178KB, 179KB system)
+Minimizing MINLP random_hubo_n050_m100_k03_s07 using up to 96 threads and up to 503GB memory
+Original problem has:
+         1 rows           51 cols            1 elements        49 entities
+Presolved problem has:
+       101 rows          344 cols          200 elements        49 entities
+Presolve finished in 0 seconds
+Heap usage: 1575KB (peak 1583KB, 179KB system)
+
+Coefficient range                    original                 solved        
+  Coefficients   [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.05e-01,  1.98e+00]
+  RHS and bounds [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.05e-01,  9.99e+00]
+  Objective      [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  1.00e+00]
+Autoscaling applied standard scaling
+
+Will try to keep branch and bound tree memory usage below 478.1GB
+ *** Solution found:    47.854326   Time:   0.01    Heuristic: U ***
+User solution (initial point) accepted: Feasible solution.
+ *** Solution found:      .000000   Time:   0.01    Heuristic: T ***
+Starting concurrent solve with dual (1 thread)
+
+ Concurrent-Solve,   0s
+            Dual        
+    objective   dual inf
+ D -161.80962   .0000000
+                        
+------- optimal --------
+Concurrent statistics:
+           Dual: 291 simplex iterations, 0.00s
+Optimal solution found
+ 
+   Its         Obj Value      S   Ninf  Nneg   Sum Dual Inf  Time
+   291       -161.809624      D      0     0        .000000     0
+Dual solved problem
+  291 simplex iterations in 0.00 seconds at time 0
+
+Final objective                       : -1.618096240204831e+02
+  Max primal violation      (abs/rel) : 8.882e-16 / 8.882e-16
+  Max dual violation        (abs/rel) :       0.0 /       0.0
+  Max complementarity viol. (abs/rel) :       0.0 /       0.0
+
+Starting root cutting & heuristics
+Deterministic mode with up to 9 additional threads
+ 
+ Its Type    BestSoln    BestBound   Sols    Add    Del     Gap     GInf   Time
+k         -105.117329  -161.809624      3                 35.04%       0      0
+r         -108.918881  -161.809624      4                 32.69%       0      0
+r         -114.686360  -159.615490      5                 28.15%       0      0
+   1  K   -114.686360  -159.615490      5     36    386   28.15%      42      0
+   2  K   -114.686360  -157.495932      5     48     37   27.18%      15      0
+   3  K   -114.686360  -156.271730      5    210     48   26.61%      35      0
+r         -128.994598  -156.210177      6                 17.42%       0      0
+   4  K   -128.994598  -156.210177      6     25    206   17.42%      24      0
+   5  K   -128.994598  -155.351790      6     41     29   16.97%      22      0
+r         -149.840202  -155.231903      7                  3.47%       0      0
+   6  K   -149.840202  -155.231903      7     90     40    3.47%       1      0
+   7      -149.840202  -155.220138      7      6     90    3.47%       1      0
+   8  K   -149.840202  -155.038902      7     49      6    3.35%      43      0
+   9  K   -149.840202  -154.803729      7     73     47    3.21%      42      0
+  10  K   -149.840202  -154.785920      7     20     75    3.20%      42      0
+  11  K   -149.840202  -154.785920      7      0     19    3.20%      42      0
+  12  G   -149.840202  -154.707820      7     18      0    3.15%      42      0
+  13  G   -149.840202  -154.613972      7     24     17    3.09%       4      0
+r         -150.052326  -154.571868      8                  2.92%       0      0
+  14  G   -150.052326  -154.571868      8     75     93    2.92%       1      0
+Heuristic search 'R' started
+Heuristic search 'R' stopped
+ 
+Cuts in the matrix         : 207
+Cut elements in the matrix : 742
+*         -154.257964  -154.257964      9                 -0.00%       0      0
+ *** Search completed ***
+Uncrunching matrix
+Heap usage: 4832KB (peak 13MB, 88KB system)
+Final MINLP bound                     : -1.542579636925315e+02
+  Max primal violation      (abs/rel) : 1.705e-13 / 1.998e-15
+  Max integer violation     (abs    ) : 1.998e-15
+  Number of solutions found / nodes   :         9 /         1
+  Solution time / primaldual integral :      0.17s/ 24.169793%
+  Work / work units per second        :      0.13 /      0.75

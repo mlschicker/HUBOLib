@@ -1,0 +1,8 @@
+# Plotting suite dependencies for misc/scripts/plot_instances.py
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+umap-learn>=0.5          # UMAP solution landscape
+scikit-learn>=1.4        # required by umap-learn
+gurobi-logtools>=1.3     # parse Gurobi .log files

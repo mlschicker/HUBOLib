@@ -1,0 +1,52 @@
+=== Run environment ===
+Date:        2026-05-15 09:17:51 +0200
+Host:        htc-gpu112.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      38%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./02-labs-golay/models/spin/instances/golay_L009.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./02-labs-golay/results/qbpp//logs/golay_L009.log
+Sol file:    ./02-labs-golay/results/qbpp//solutions/golay_L009.sol
+
+Variables:   18
+Terms:       304
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      72
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.004s Energy = 560
+TTS = 0.005s Energy = 368
+TTS = 0.005s Energy = 224
+TTS = 0.005s Energy = 144
+TTS = 0.005s Energy = 96
+TTS = 0.005s Energy = 64
+TTS = 0.005s Energy = 48
+TTS = 0.005s Energy = 32
+TTS = 0.005s Energy = 16
+
+=== Result ===
+Incumbent:   16.000000
+Wall time:   3.368s
+TTS:         0.005s
+Solution:    [-1 1 -1 -1 1 -1 -1 -1 1 1 -1 -1 -1 -1 -1 1 -1 1]

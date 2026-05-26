@@ -1,0 +1,59 @@
+[INFO] date/time : 2026-05-23 18:20:14 +02:00
+[INFO] hardware  : host=htc-cmp143, os=linux, arch=x86_64, logical_cpus=128, cpu_model=Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/logs/costas_n08_t096.log -s /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/costas_n08_t096.sol /scratch/htc/mschicker/projects/HUBOLib/06-costas-arrays/models/hubo/instances/costas_n08.hubo
+[INFO] 
+[INFO] reading /scratch/htc/mschicker/projects/HUBOLib/06-costas-arrays/models/hubo/instances/costas_n08.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Bin  n_vars=64  n_terms=13200  offset=1152  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Bin, vars=64, terms=13200
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 64 -> 64, terms 13200 -> 13200
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.006s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Bin, n_vars=64, n_terms=13200
+[INFO] Detecting symmetry...
+[INFO] Added 7 lex-order symmetry-breaking constraints
+[INFO] SA: n_vars=64, n_terms=13200, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=12, iters=486272, time=0.033s, tts=0.020s
+[INFO] Tabu: n_vars=64, n_terms=13200, restarts=1, tenure=8, max_iter=128000
+[INFO] Tabu finished: status=time limit, obj=0, iters=7254, time=0.500s, tts=0.002s
+[INFO] PT: n_vars=64, n_terms=13200, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=0, iters=61440000, time=0.202s, swap_rate=0.734
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │          -8064 │      n/a │   1.870 │
+│ ws-sa      │        0 │        1 │        0 │        0 │             12 │          -8064 │   100.15 │   1.903 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │              0 │          -8064 │   100.00 │   2.403 │
+│ expand     │      200 │      201 │        0 │        0 │              0 │          -4608 │   100.00 │   9.540 │
+│ progress   │      228 │      238 │        4 │       87 │              0 │          -3888 │   100.00 │  14.257 │
+│ progress   │      429 │      135 │       17 │      226 │              0 │          -3888 │   100.00 │  17.565 │
+│ progress   │      630 │       98 │       28 │      334 │              0 │          -3888 │   100.00 │  19.867 │
+│ progress   │      852 │       72 │       36 │      450 │              0 │          -3888 │   100.00 │  22.368 │
+│ progress   │     1054 │       60 │       48 │      545 │              0 │          -3888 │   100.00 │  23.469 │
+│ progress   │     1258 │       66 │       56 │      636 │              0 │          -3888 │   100.00 │  24.469 │
+│ progress   │     1461 │       43 │       63 │      742 │              0 │          -3888 │   100.00 │  25.570 │
+│ progress   │     1663 │       47 │       69 │      835 │              0 │          -3888 │   100.00 │  26.571 │
+│ final      │     1842 │        0 │       79 │     1034 │              0 │              0 │     0.00 │  32.278 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 1034 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=32.278s, threads=96, explored=1842, pruned=79, best_bound=0
+[INFO] lifted solution: obj = 0, best_bound = 0, solution = 0000000100000010000100000100000000100000000010001000000000000100
+[INFO] solution written to /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/costas_n08_t096.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : 0
+  best bound : 0
+  time       : 32.279 s
+  tts        : 0.500 s
+  explored   : 1842
+  unexplored : 0
+  pruned     : 79
+  solution   : 0000000100000010000100000100000000100000000010001000000000000100
+══════════════════════════════════════

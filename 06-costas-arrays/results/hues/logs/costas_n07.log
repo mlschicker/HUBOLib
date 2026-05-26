@@ -1,0 +1,52 @@
+[INFO] date/time : 2026-05-25 19:14:22 +02:00
+[INFO] hardware  : host=htc-cmp509, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./06-costas-arrays/results/hues//logs/costas_n07.log -s ./06-costas-arrays/results/hues//solutions/costas_n07.sol ./06-costas-arrays/models/hubo/instances/costas_n07.hubo
+[INFO] 
+[INFO] reading ./06-costas-arrays/models/hubo/instances/costas_n07.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Bin  n_vars=49  n_terms=5814  offset=784  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Bin, vars=49, terms=5814
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 49 -> 49, terms 5814 -> 5814
+[INFO] objective granularity: grid spacing = 2, base = 784 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.004s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Bin, n_vars=49, n_terms=5814
+[INFO] Detecting symmetry...
+[INFO] Added 7 lex-order symmetry-breaking constraints
+[INFO] SA: n_vars=49, n_terms=5814, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=10, iters=372302, time=0.007s, tts=0.002s
+[INFO] Tabu: n_vars=49, n_terms=5814, restarts=1, tenure=7, max_iter=98000
+[INFO] Tabu finished: status=time limit, obj=0, iters=18211, time=0.500s, tts=0.001s
+[INFO] PT: n_vars=49, n_terms=5814, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=0, iters=47040000, time=0.135s, swap_rate=0.802
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │          -4704 │      n/a │   0.346 │
+│ ws-sa      │        0 │        1 │        0 │        0 │             10 │          -4704 │   100.21 │   0.353 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │              0 │          -4704 │   100.00 │   0.853 │
+│ expand     │      200 │      201 │        0 │        0 │              0 │          -2240 │   100.00 │   3.296 │
+│ progress   │      384 │        0 │       25 │      310 │              0 │          -1792 │   100.00 │   5.288 │
+│ final      │      384 │        0 │       25 │      359 │              0 │              0 │     0.00 │   5.692 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 359 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=5.692s, threads=96, explored=384, pruned=25, best_bound=0
+[INFO] lifted solution: obj = 0, best_bound = 0, solution = 0000001000010010000000100000000100000100000000010
+[INFO] solution written to ./06-costas-arrays/results/hues//solutions/costas_n07.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : 0
+  best bound : 0
+  time       : 5.692 s
+  tts        : 0.500 s
+  explored   : 384
+  unexplored : 0
+  pruned     : 25
+  solution   : 0000001000010010000000100000000100000100000000010
+══════════════════════════════════════

@@ -1,0 +1,46 @@
+
+Gurobi 13.0.2 (linux64) logging started Fri May 15 12:00:05 2026
+
+Set parameter LogFile to value "./09-random-hubo/results/gurobi//logs/random_hubo_n060_m120_k02_s04.log"
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 96 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  96
+
+Optimize a model with 0 rows, 61 columns and 0 nonzeros (Min)
+Model fingerprint: 0xbdb9400b
+Model has 1 linear objective coefficients
+Model has 1 general nonlinear constraint (120 nonlinear terms)
+Variable types: 1 continuous, 60 integer (60 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+  NLCon coe range  [1e-02, 1e+01]
+
+Found heuristic solution: objective 0.0000000
+Presolve removed 0 rows and 2 columns
+Presolve time: 0.01s
+Presolved: 120 rows, 179 columns, 360 nonzeros
+Variable types: 0 continuous, 179 integer (179 binary)
+
+Root relaxation: objective -2.064771e+02, 54 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    -206.4770505 -206.47705  0.00%     -    0s
+
+Explored 1 nodes (54 simplex iterations) in 0.02 seconds (0.00 work units)
+Thread count was 96 (of 96 available processors)
+
+Solution count 2: -206.477 0 
+No other solutions better than -206.477
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -2.064770504713e+02, best bound -2.064770504713e+02, gap 0.0000%

@@ -1,0 +1,65 @@
+=== Run environment ===
+Date:        2026-05-15 15:52:58 +0200
+Host:        htc-gpu115.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      39%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./03-max-xor-sat/models/spin/instances/max_xor_n055_m220_k05_s26.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./03-max-xor-sat/results/qbpp//logs/max_xor_n055_m220_k05_s26.log
+Sol file:    ./03-max-xor-sat/results/qbpp//solutions/max_xor_n055_m220_k05_s26.sol
+
+Variables:   55
+Terms:       220
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      0
+
+Warning: exhaustive solver is O(2^n) — 55 variables may take very long
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.004s Energy = -22
+TTS = 0.004s Energy = -34
+TTS = 0.005s Energy = -36
+TTS = 0.005s Energy = -38
+TTS = 0.005s Energy = -40
+TTS = 0.006s Energy = -42
+TTS = 0.006s Energy = -46
+TTS = 0.006s Energy = -48
+TTS = 0.007s Energy = -52
+TTS = 0.007s Energy = -56
+TTS = 0.007s Energy = -58
+TTS = 0.008s Energy = -62
+TTS = 0.008s Energy = -64
+TTS = 0.010s Energy = -70
+TTS = 0.038s Energy = -72
+TTS = 0.098s Energy = -78
+TTS = 0.245s Energy = -80
+TTS = 0.906s Energy = -82
+TTS = 8.447s Energy = -84
+TTS = 14.413s Energy = -86
+TTS = 33.568s Energy = -88
+TTS = 133.357s Energy = -90
+TTS = 139.706s Energy = -92
+TTS = 270.262s Energy = -94
+TTS = 292.007s Energy = -98
+TTS = 772.314s Energy = -102

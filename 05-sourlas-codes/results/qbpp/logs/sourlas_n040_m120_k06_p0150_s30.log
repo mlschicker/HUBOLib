@@ -1,0 +1,64 @@
+=== Run environment ===
+Date:        2026-05-15 22:51:05 +0200
+Host:        htc-gpu115.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      39%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./05-sourlas-codes/models/spin/instances/sourlas_n040_m120_k06_p0150_s30.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./05-sourlas-codes/results/qbpp//logs/sourlas_n040_m120_k06_p0150_s30.log
+Sol file:    ./05-sourlas-codes/results/qbpp//solutions/sourlas_n040_m120_k06_p0150_s30.sol
+
+Variables:   40
+Terms:       120
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      0
+  META problem=SourlasCode
+  META n_vars=40
+  META n_checks=120
+  META check_width=6
+  META alpha=3.000
+  META rate=0.3333
+  META p_noise=0.1500
+  META n_flips=17
+  META planted=-+++++-++++-+---++----+-+-++++-++-----+-
+  META seed=30
+
+Warning: exhaustive solver is O(2^n) — 40 variables may take very long
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.005s Energy = -18
+TTS = 0.006s Energy = -26
+TTS = 0.006s Energy = -30
+TTS = 0.006s Energy = -38
+TTS = 0.006s Energy = -40
+TTS = 0.010s Energy = -48
+TTS = 0.010s Energy = -50
+TTS = 0.035s Energy = -54
+TTS = 0.199s Energy = -58
+TTS = 0.199s Energy = -60
+TTS = 0.629s Energy = -62
+TTS = 0.636s Energy = -66
+TTS = 47.109s Energy = -70
+TTS = 425.754s Energy = -76
+TTS = 425.755s Energy = -86

@@ -1,0 +1,170 @@
+OUTPUTLOG = 1
+THREADS = 96
+INPUTTOL = 0
+TIMELIMIT = 1800
+NLPPOSTSOLVE = 1
+XSLP_DELETIONCONTROL = 0
+XSLP_OBJSENSE = 1
+User solution (initial point) stored.
+ ------------------- Calling global solver ----------------- 
+FICO Xpress v9.8.1, Hyper, solve started 3:01:26, May 24, 2026
+Heap usage: 182KB (peak 182KB, 196KB system)
+Minimizing MINLP golay_L007 using up to 96 threads and up to 503GB memory
+Original problem has:
+        15 rows           16 cols            1 elements        14 entities
+Presolved problem has:
+        48 rows          329 cols           80 elements        14 entities
+Presolve finished in 0 seconds
+Heap usage: 1544KB (peak 1552KB, 196KB system)
+
+Coefficient range                    original                 solved        
+  Coefficients   [min,max] : [ 1.00e+00,  1.00e+00] / [ 2.50e-01,  1.00e+00]
+  RHS and bounds [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  4.00e+00]
+  Objective      [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  2.00e+00]
+Autoscaling applied standard scaling
+
+Will try to keep branch and bound tree memory usage below 478.1GB
+ *** Solution found:   364.000000   Time:   0.00    Heuristic: U ***
+User solution (initial point) accepted: Feasible solution.
+Starting concurrent solve with dual (1 thread)
+
+ Concurrent-Solve,   0s
+            Dual        
+    objective   sum inf 
+ P -364.00000   .0000000
+                        
+------- optimal --------
+Concurrent statistics:
+           Dual: 208 simplex iterations, 0.00s
+Optimal solution found
+ 
+   Its         Obj Value      S   Ninf  Nneg        Sum Inf  Time
+   208       -364.000000      P      0     0        .000000     0
+Dual solved problem
+  208 simplex iterations in 0.00 seconds at time 0
+
+Final objective                       : -3.640000000000000e+02
+  Max primal violation      (abs/rel) :       0.0 /       0.0
+  Max dual violation        (abs/rel) :       0.0 /       0.0
+  Max complementarity viol. (abs/rel) :       0.0 /       0.0
+
+Starting root cutting & heuristics
+Deterministic mode with up to 9 additional threads
+ 
+ Its Type    BestSoln    BestBound   Sols    Add    Del     Gap     GInf   Time
+   1       364.000000  -338.343189      1    349    992 702.343       15      0
+   2  K    364.000000  -337.500000      1    379    317   701.5       23      0
+   3  K    364.000000  -337.428571      1    398    344 701.429       15      0
+   4  K    364.000000  -337.416667      1    368    271 701.417        8      0
+   5       364.000000  -337.416667      1    376    275 701.417       14      0
+   6  K    364.000000  -337.416667      1    356    340 701.417       17      0
+   7  K    364.000000  -337.416667      1    338    144 701.417       17      0
+   8  K    364.000000  -337.416667      1    358    345 701.417       18      0
+   9  K    364.000000  -337.416667      1    370    362 701.417       15      0
+  10  K    364.000000  -337.416667      1    292    213 701.417       15      0
+  11  K    364.000000  -337.416667      1    342     74 701.417       14      0
+  12  K    364.000000  -337.416667      1    344    463 701.417       17      0
+  13  K    364.000000  -337.416667      1    344    588 701.417       15      0
+  14  K    364.000000  -337.416667      1    358    319 701.417       15      0
+  15  K    364.000000  -337.416667      1    338     65 701.417       14      0
+  16  K    364.000000  -337.416667      1    310    271 701.417       17      0
+  17  K    364.000000  -337.416667      1    337    240 701.417       17      0
+  18  K    364.000000  -337.416667      1    350    697 701.417       20      0
+  19  K    364.000000  -337.416667      1    320    229 701.417       20      0
+  20  K    364.000000  -337.416667      1    325   1358 701.417       17      0
+  21  G    364.000000  -337.416667      1    310      0 701.417       16      0
+  22  G    364.000000  -337.416667      1    366    645 701.417       13      0
+Heuristic search 'R' started
+Heuristic search 'R' stopped
+ 
+Cuts in the matrix         : 204
+Cut elements in the matrix : 996
+
+Starting tree search.
+Deterministic mode with up to 96 running threads and up to 128 tasks.
+Heap usage: 5737KB (peak 7168KB, 203KB system)
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+       1   364.000000  -337.416667      1      2      1 701.417       10      0
+       2   364.000000  -337.416667      1      2      3 701.417       15      0
+       3   364.000000  -337.416667      1      2      3 701.417       17      0
+       4   364.000000  -337.416667      1      2      4 701.417        9      0
+       5   364.000000  -337.416667      1      2      4 701.417       17      0
+       6   364.000000  -337.416667      1      2      5 701.417       14      0
+       7   364.000000  -337.416667      1      5      4 701.417       19      0
+       8   364.000000  -334.666667      1      8      5 698.667       13      0
+       9    28.000000  -334.666667      2      8      6 362.667        1      0
+      10    28.000000  -334.666667      2      8      5 362.667       13      0
+      21    28.000000  -334.666667      2     11      6 362.667       16      1
+      31    12.000000  -332.333333      3     26      6 344.333        9      1
+?262 Warning: Unable to remove shift infeasibilities of 7.19425e-14
+      52    12.000000  -322.577778      3     36     14 334.578        0      1
+      63    12.000000  -322.577778      3     40     14 334.578        0      1
+      74    12.000000  -322.577778      3     43     14 334.578        0      1
+      86    12.000000  -322.577778      3     48     15 334.578        0      1
+?262 Warning: Unable to remove shift infeasibilities of 1.00475e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.32667e-17
+?262 Warning: Unable to remove shift infeasibilities of 9.9365e-15
+     104    12.000000  -322.577778      3     46     16 334.578        0      1
+?262 Warning: Unable to remove shift infeasibilities of 1.16573e-14
+     215    12.000000  -322.577778      3     62     15 334.578        0      1
+?262 Warning: Unable to remove shift infeasibilities of 3.34288e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.13083e-14
+     319    12.000000  -322.577778      3     66     16 334.578        0      2
+?262 Warning: Unable to remove shift infeasibilities of 5.55112e-16
+?262 Warning: Unable to remove shift infeasibilities of 5.77316e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.64757e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-16
+Elapsed time (sec): 2, estimated tree completion: 0.19128
+Heap usage: 538MB (peak 538MB, 7023KB system)
+B&B tree size: 2.6MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+     419    12.000000  -322.577778      3     68     14 334.578        0      2
+     520    12.000000  -322.577778      3     51     16 334.578        0      2
+?262 Warning: Unable to remove shift infeasibilities of 2.10942e-15
+     620    12.000000  -322.577778      3     43     14 334.578        0      2
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.16334e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.95399e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.82077e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.06581e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.66454e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.43163e-13
+     732    12.000000  -322.577778      3     32     17 334.578        0      2
+?262 Warning: Unable to remove shift infeasibilities of 1.38245e-12
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.63851e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.16493e-15
+     832    12.000000  -322.577778      3     53     16 334.578        4      2
+?262 Warning: Unable to remove shift infeasibilities of 1.59761e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.70419e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.52496e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.996e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.19632e-11
+     932    12.000000  -322.577778      3     52     12 334.578        0      3
+?262 Warning: Unable to remove shift infeasibilities of 6.99441e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.60902e-15
+    1043    12.000000  -322.577778      3     29     15 334.578        0      3
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.16334e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.59706e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.38552e-15
+    1152    12.000000  -321.225151      3     23     15 333.225        3      3
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.58682e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.42109e-14
+    1252    12.000000  -255.142857      3      2     11 267.143        2      3
+ *** Search completed ***
+Uncrunching matrix
+Heap usage: 5435KB (peak 543MB, 408KB system)
+Final MINLP bound                     : 1.199998800000004e+01
+  Max primal violation      (abs/rel) : 5.329e-15 / 2.442e-15
+  Max integer violation     (abs    ) : 1.221e-15
+  Number of solutions found / nodes   :         3 /      1253
+  Solution time / primaldual integral :      3.45s/ 98.772734%
+  Work / work units per second        :      0.66 /      0.19

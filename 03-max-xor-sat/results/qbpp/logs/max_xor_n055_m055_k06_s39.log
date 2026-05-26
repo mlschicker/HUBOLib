@@ -1,0 +1,65 @@
+=== Run environment ===
+Date:        2026-05-15 15:12:05 +0200
+Host:        htc-gpu115.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      38%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./03-max-xor-sat/models/spin/instances/max_xor_n055_m055_k06_s39.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./03-max-xor-sat/results/qbpp//logs/max_xor_n055_m055_k06_s39.log
+Sol file:    ./03-max-xor-sat/results/qbpp//solutions/max_xor_n055_m055_k06_s39.sol
+
+Variables:   55
+Terms:       55
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      0
+
+Warning: exhaustive solver is O(2^n) — 55 variables may take very long
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.004s Energy = 5
+TTS = 0.004s Energy = 3
+TTS = 0.005s Energy = 1
+TTS = 0.005s Energy = -1
+TTS = 0.005s Energy = -3
+TTS = 0.005s Energy = -5
+TTS = 0.005s Energy = -7
+TTS = 0.005s Energy = -9
+TTS = 0.005s Energy = -11
+TTS = 0.005s Energy = -13
+TTS = 0.005s Energy = -15
+TTS = 0.005s Energy = -17
+TTS = 0.006s Energy = -19
+TTS = 0.007s Energy = -21
+TTS = 0.007s Energy = -23
+TTS = 0.007s Energy = -25
+TTS = 0.007s Energy = -27
+TTS = 0.010s Energy = -31
+TTS = 0.010s Energy = -33
+TTS = 0.012s Energy = -35
+TTS = 0.012s Energy = -37
+TTS = 0.160s Energy = -39
+TTS = 8.064s Energy = -41
+TTS = 47.939s Energy = -43
+TTS = 166.449s Energy = -45
+TTS = 226.142s Energy = -47

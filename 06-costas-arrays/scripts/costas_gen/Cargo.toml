@@ -1,0 +1,9 @@
+[package]
+name = "costas_gen"
+version = "0.1.0"
+edition = "2024"
+
+# Costas-array instances are fully specified by the order n; the raw format
+# is therefore a trivial `.costas` parameter file.
+
+[dependencies]

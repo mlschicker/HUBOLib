@@ -1,0 +1,9 @@
+[package]
+name = "labs_gen"
+version = "0.1.0"
+edition = "2024"
+
+# LABS instances are fully specified by the sequence length L. The "raw"
+# format is therefore a trivial `.labs` parameter file.
+
+[dependencies]

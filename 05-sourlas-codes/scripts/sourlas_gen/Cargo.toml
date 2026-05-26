@@ -1,0 +1,11 @@
+[package]
+name = "sourlas_gen"
+version = "0.1.0"
+edition = "2024"
+
+# Raw Sourlas (planted K-spin glass) instance generator. Samples a planted
+# codeword σ*, m random K-parity checks, and a BSC noise pattern; writes a
+# plain-text `.sourlas` file with the observed ±1 couplings.
+
+[dependencies]
+rand = "0.10.1"

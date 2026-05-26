@@ -1,0 +1,78 @@
+
+Gurobi 13.0.2 (linux64) logging started Fri May 15 11:16:02 2026
+
+Set parameter LogFile to value "./05-sourlas-codes/results/gurobi//logs/sourlas_n050_m150_k04_p0050_s11.log"
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 96 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  96
+
+Optimize a model with 0 rows, 51 columns and 0 nonzeros (Min)
+Model fingerprint: 0xcdac6ded
+Model has 1 linear objective coefficients
+Model has 1 general nonlinear constraint (450 nonlinear terms)
+Variable types: 1 continuous, 50 integer (50 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+  NLCon coe range  [0e+00, 4e+00]
+
+Added 605 variables to disaggregate expressions
+Presolve time: 0.01s
+Presolved: 1957 rows, 915 columns, 4986 nonzeros
+Presolved model has 277 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 279 continuous, 636 integer (312 binary)
+
+Root relaxation: objective -1.500000e+02, 630 iterations, 0.03 seconds (0.03 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 -150.00000    0  367          - -150.00000      -     -    0s
+H    0     0                      -4.0000000 -150.00000  3650%     -    0s
+H    0     0                      -6.0000000 -150.00000  2400%     -    0s
+     0     0 -150.00000    0  549   -6.00000 -150.00000  2400%     -    0s
+     0     0 -150.00000    0  544   -6.00000 -150.00000  2400%     -    0s
+     0     0 -150.00000    0  543   -6.00000 -150.00000  2400%     -    0s
+     0     0 -150.00000    0  543   -6.00000 -150.00000  2400%     -    0s
+     0     0 -150.00000    0  533   -6.00000 -150.00000  2400%     -    0s
+H    0     0                     -20.0000000 -150.00000   650%     -    0s
+     0     0 -150.00000    0  529  -20.00000 -150.00000   650%     -    0s
+     0     0 -150.00000    0  529  -20.00000 -150.00000   650%     -    0s
+     0     0 -150.00000    0  529  -20.00000 -150.00000   650%     -    0s
+     0     0 -150.00000    0  529  -20.00000 -150.00000   650%     -    0s
+     0     0 -150.00000    0  235  -20.00000 -150.00000   650%     -    0s
+H    0     0                     -24.0000000 -150.00000   525%     -    0s
+     0     2 -150.00000    0  235  -24.00000 -150.00000   525%     -    0s
+H   16    32                     -42.0000000 -150.00000   257%   208    0s
+H  127   224                     -46.0000000 -150.00000   226%   304    0s
+H  135   224                     -48.0000000 -150.00000   212%   301    0s
+H  241   448                     -50.0000000 -150.00000   200%   324    1s
+H  431   448                     -52.0000000 -150.00000   188%   287    1s
+H 1370  1643                     -60.0000000 -150.00000   150%   206    1s
+H 1409  1643                     -68.0000000 -150.00000   121%   205    1s
+H 2016  2094                     -70.0000000 -150.00000   114%   173    1s
+H 2277  2094                     -72.0000000 -150.00000   108%   163    1s
+H 3554  3031                     -74.0000000 -149.50000   102%   148    1s
+H 4052  3265                     -80.0000000 -149.00000  86.2%   144    1s
+H 4238  3430                     -84.0000000 -149.00000  77.4%   142    1s
+H11308  6312                    -134.0000000 -147.00000  9.70%   135    4s
+ 13328  5626 -143.00000   21  223 -134.00000 -147.00000  9.70%   137    5s
+
+Explored 43619 nodes (7381066 simplex iterations) in 9.76 seconds (11.71 work units)
+Thread count was 96 (of 96 available processors)
+
+Solution count 10: -134 -84 -80 ... -50
+No other solutions better than -134
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -1.340000000000e+02, best bound -1.340000000000e+02, gap 0.0000%

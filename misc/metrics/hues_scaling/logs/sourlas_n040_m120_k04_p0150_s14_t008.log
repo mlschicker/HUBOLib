@@ -1,0 +1,86 @@
+[INFO] date/time : 2026-05-23 18:09:07 +02:00
+[INFO] hardware  : host=htc-cmp136, os=linux, arch=x86_64, logical_cpus=128, cpu_model=Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 8 -l /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/logs/sourlas_n040_m120_k04_p0150_s14_t008.log -s /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/sourlas_n040_m120_k04_p0150_s14_t008.sol /scratch/htc/mschicker/projects/HUBOLib/05-sourlas-codes/models/spin/instances/sourlas_n040_m120_k04_p0150_s14.hubo
+[INFO] 
+[INFO] reading /scratch/htc/mschicker/projects/HUBOLib/05-sourlas-codes/models/spin/instances/sourlas_n040_m120_k04_p0150_s14.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=40  n_terms=120  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=40, terms=120
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 40 -> 39, terms 120 -> 120
+[INFO] objective granularity: grid spacing = 2, base = -10 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (8 threads): var_type=Spin, n_vars=39, n_terms=120
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=39, n_terms=120, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-66, iters=296322, time=0.018s, tts=0.001s
+[INFO] Tabu: n_vars=39, n_terms=120, restarts=1, tenure=7, max_iter=78000
+[INFO] Tabu finished: status=completed, obj=-84, iters=78000, time=0.087s, tts=0.000s
+[INFO] PT: n_vars=39, n_terms=120, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-98, iters=37440000, time=0.501s, swap_rate=0.686
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -108 │      n/a │   0.002 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -66 │           -108 │    38.89 │   0.020 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -84 │           -108 │    22.22 │   0.108 │
+│ ws-pt      │        0 │        1 │        0 │        0 │            -98 │           -108 │     9.26 │   0.608 │
+│ progress   │      230 │      133 │       71 │       16 │            -98 │           -108 │     9.26 │   1.403 │
+│ progress   │      453 │      193 │      160 │       48 │            -98 │           -108 │     9.26 │   2.605 │
+│ progress   │      667 │      262 │      237 │       77 │            -98 │           -108 │     9.26 │   3.706 │
+│ progress   │      902 │      316 │      334 │      112 │            -98 │           -108 │     9.26 │   4.907 │
+│ progress   │     1111 │      355 │      416 │      150 │            -98 │           -108 │     9.26 │   6.309 │
+│ progress   │     1317 │      405 │      502 │      180 │            -98 │           -108 │     9.26 │   7.510 │
+│ progress   │     1523 │      434 │      598 │      213 │            -98 │           -108 │     9.26 │   8.711 │
+│ progress   │     1723 │      483 │      689 │      238 │            -98 │           -106 │     7.55 │   9.612 │
+│ progress   │     1941 │      509 │      796 │      272 │            -98 │           -106 │     7.55 │  10.813 │
+│ progress   │     2143 │      516 │      895 │      314 │            -98 │           -106 │     7.55 │  12.315 │
+│ progress   │     2353 │      529 │      990 │      359 │            -98 │           -106 │     7.55 │  13.917 │
+│ progress   │     2576 │      541 │     1112 │      392 │            -98 │           -106 │     7.55 │  15.118 │
+│ progress   │     2789 │      559 │     1225 │      423 │            -98 │           -106 │     7.55 │  16.219 │
+│ progress   │     2990 │      567 │     1328 │      459 │            -98 │           -106 │     7.55 │  17.520 │
+│ progress   │     3190 │      569 │     1437 │      496 │            -98 │           -106 │     7.55 │  18.822 │
+│ progress   │     3408 │      565 │     1559 │      535 │            -98 │           -106 │     7.55 │  20.223 │
+│ progress   │     3611 │      568 │     1672 │      568 │            -98 │           -106 │     7.55 │  21.424 │
+│ progress   │     3819 │      559 │     1790 │      606 │            -98 │           -106 │     7.55 │  22.726 │
+│ progress   │     4040 │      518 │     1932 │      654 │            -98 │           -106 │     7.55 │  24.427 │
+│ progress   │     4242 │      524 │     2030 │      692 │            -98 │           -106 │     7.55 │  25.829 │
+│ progress   │     4453 │      523 │     2136 │      737 │            -98 │           -106 │     7.55 │  27.430 │
+│ progress   │     4656 │      509 │     2248 │      781 │            -98 │           -106 │     7.55 │  29.032 │
+│ progress   │     4862 │      491 │     2362 │      825 │            -98 │           -106 │     7.55 │  30.534 │
+│ progress   │     5078 │      484 │     2488 │      863 │            -98 │           -106 │     7.55 │  31.835 │
+│ progress   │     5289 │      453 │     2620 │      905 │            -98 │           -106 │     7.55 │  33.336 │
+│ progress   │     5490 │      439 │     2743 │      939 │            -98 │           -104 │     5.77 │  34.638 │
+│ progress   │     5696 │      396 │     2869 │      989 │            -98 │           -104 │     5.77 │  36.340 │
+│ progress   │     5898 │      349 │     3006 │     1036 │            -98 │           -104 │     5.77 │  38.041 │
+│ progress   │     6102 │      298 │     3149 │     1075 │            -98 │           -104 │     5.77 │  39.343 │
+│ progress   │     6309 │      254 │     3297 │     1112 │            -98 │           -104 │     5.77 │  40.644 │
+│ progress   │     6516 │      199 │     3429 │     1165 │            -98 │           -104 │     5.77 │  42.646 │
+│ progress   │     6724 │      149 │     3575 │     1206 │            -98 │           -104 │     5.77 │  44.148 │
+│ progress   │     6935 │       87 │     3733 │     1245 │            -98 │           -104 │     5.77 │  45.549 │
+│ progress   │     7145 │       26 │     3892 │     1285 │            -98 │           -102 │     3.92 │  46.951 │
+│ final      │     7216 │        0 │     3941 │     1311 │            -98 │            -98 │     0.00 │  47.852 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 1311 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=47.852s, threads=8, explored=7216, pruned=3941, best_bound=-98
+[INFO] lifted solution: obj = -98, best_bound = -98, solution = ---+-++-++-+-+++-+-+-----++--+++--++++++
+[INFO] solution written to /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/sourlas_n040_m120_k04_p0150_s14_t008.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -98
+  best bound : -98
+  time       : 47.852 s
+  tts        : 0.501 s
+  explored   : 7216
+  unexplored : 0
+  pruned     : 3941
+  solution   : ---+-++-++-+-+++-+-+-----++--+++--++++++
+══════════════════════════════════════

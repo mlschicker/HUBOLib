@@ -1,0 +1,85 @@
+
+Gurobi 13.0.2 (linux64) logging started Sat May 16 02:55:09 2026
+
+Set parameter LogFile to value "./01-p-spin/results/gurobi_spin//logs/pspin_n035_p04_m105_s11.log"
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Debian GNU/Linux 13 (trixie)")
+
+CPU model: Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 96 threads
+
+Non-default parameters:
+TimeLimit  1800
+NonConvex  2
+Threads  96
+
+Optimize a model with 0 rows, 36 columns and 0 nonzeros (Min)
+Model fingerprint: 0x5f48d9f0
+Model has 1 linear objective coefficients
+Model has 35 quadratic constraints
+Model has 1 general nonlinear constraint (315 nonlinear terms)
+Variable types: 1 continuous, 35 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  QMatrix range    [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+  QRHS range       [1e+00, 1e+00]
+  NLCon coe range  [0e+00, 2e+00]
+
+Added 210 variables to disaggregate expressions
+Presolve added 35 rows and 35 columns
+Presolve time: 0.00s
+Presolved: 1113 rows, 420 columns, 2882 nonzeros
+Presolved model has 243 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 350 continuous, 70 integer (35 binary)
+Found heuristic solution: objective 6.8225854
+
+Root relaxation: objective -7.310257e+01, 275 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -73.10257    0  140    6.82259  -73.10257  1171%     -    0s
+     0     0  -73.10257    0  140    6.82259  -73.10257  1171%     -    0s
+H    0     0                       5.2960823  -73.10257  1480%     -    0s
+     0     0  -73.10257    0  140    5.29608  -73.10257  1480%     -    0s
+     0     0  -73.10257    0  139    5.29608  -73.10257  1480%     -    0s
+     0     0  -73.10257    0  139    5.29608  -73.10257  1480%     -    0s
+     0     0  -73.10257    0  139    5.29608  -73.10257  1480%     -    0s
+     0     0  -73.10257    0  140    5.29608  -73.10257  1480%     -    0s
+     0     0  -73.10257    0  140    5.29608  -73.10257  1480%     -    0s
+H    0     0                       4.3981313  -73.10257  1762%     -    0s
+H    0     0                     -30.5465503  -73.10257   139%     -    0s
+     0     0  -73.10257    0  140  -30.54655  -73.10257   139%     -    0s
+     0     0  -73.10257    0  139  -30.54655  -73.10257   139%     -    0s
+     0     2  -73.10257    0  139  -30.54655  -73.10257   139%     -    0s
+H   55    64                     -32.3747342  -72.58886   124%   132    0s
+H   78   128                     -32.9881195  -72.37273   119%   127    0s
+H   78   128                     -33.1798898  -72.37273   118%   127    0s
+H  136   224                     -36.1106400  -72.01658  99.4%   128    0s
+H  306   691                     -42.5668687  -70.42136  65.4%   110    0s
+* 1268  1256              21     -46.0216469  -70.40216  53.0%  89.5    0s
+H 1662  1407                     -46.3834391  -70.40216  51.8%  84.2    0s
+* 2140  1699              22     -47.4749406  -70.37628  48.2%  82.8    0s
+* 2623  1743              18     -50.8356201  -69.88986  37.5%  84.0    0s
+H 3785  1986                     -51.4158282  -68.75473  33.7%  84.3    0s
+H11600  2680                     -52.4507971  -64.03915  22.1%  96.2    1s
+*22860  1420              18     -53.6139084  -59.43442  10.9%   101    2s
+
+Cutting planes:
+  MIR: 3
+  Inf proof: 2
+  RLT: 10
+
+Explored 25662 nodes (2556340 simplex iterations) in 2.65 seconds (1.81 work units)
+Thread count was 96 (of 96 available processors)
+
+Solution count 10: -53.6139 -52.4508 -51.4158 ... -33.1799
+No other solutions better than -53.6139
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -5.361390835130e+01, best bound -5.361390835130e+01, gap 0.0000%

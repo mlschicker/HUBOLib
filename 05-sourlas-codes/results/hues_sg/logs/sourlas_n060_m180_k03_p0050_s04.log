@@ -1,0 +1,73 @@
+[INFO] date/time : 2026-05-23 21:47:44 +02:00
+[INFO] hardware  : host=htc-cmp509, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./05-sourlas-codes/results/hues_sg//logs/sourlas_n060_m180_k03_p0050_s04.log -s ./05-sourlas-codes/results/hues_sg//solutions/sourlas_n060_m180_k03_p0050_s04.sol ./05-sourlas-codes/models/spin/instances/sourlas_n060_m180_k03_p0050_s04.hubo
+[INFO] 
+[INFO] reading ./05-sourlas-codes/models/spin/instances/sourlas_n060_m180_k03_p0050_s04.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=60  n_terms=179  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=60, terms=179
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 60 -> 60, terms 179 -> 179
+[INFO] objective granularity: grid spacing = 2, base = 2 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=60, n_terms=179
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=60, n_terms=179, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-106, iters=455880, time=0.013s, tts=0.002s
+[INFO] Tabu: n_vars=60, n_terms=179, restarts=1, tenure=8, max_iter=120000
+[INFO] Tabu finished: status=completed, obj=-108, iters=120000, time=0.054s, tts=0.000s
+[INFO] PT: n_vars=60, n_terms=179, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=-158, iters=57600000, time=0.495s, swap_rate=0.725
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -166 │      n/a │   0.015 │
+│ ws-sa      │        0 │        1 │        0 │        0 │           -106 │           -166 │    36.14 │   0.028 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │           -108 │           -166 │    34.94 │   0.082 │
+│ ws-pt      │        0 │        1 │        0 │        0 │           -158 │           -166 │     4.82 │   0.577 │
+│ expand     │      200 │       29 │       86 │        0 │           -158 │           -166 │     4.82 │   0.780 │
+│ expand     │      400 │       19 │      191 │        0 │           -158 │           -166 │     4.82 │   0.896 │
+│ expand     │      600 │       27 │      287 │        0 │           -158 │           -166 │     4.82 │   1.034 │
+│ expand     │      800 │       13 │      394 │        0 │           -158 │           -166 │     4.82 │   1.137 │
+│ expand     │     1000 │       23 │      489 │        0 │           -158 │           -166 │     4.82 │   1.276 │
+│ expand     │     1200 │       27 │      587 │        0 │           -158 │           -166 │     4.82 │   1.419 │
+│ expand     │     1400 │       25 │      688 │        0 │           -158 │           -166 │     4.82 │   1.545 │
+│ expand     │     1600 │       23 │      789 │        0 │           -158 │           -166 │     4.82 │   1.657 │
+│ expand     │     1800 │       25 │      888 │        0 │           -158 │           -166 │     4.82 │   1.794 │
+│ expand     │     2000 │       17 │      992 │        0 │           -158 │           -166 │     4.82 │   1.911 │
+│ expand     │     2200 │       11 │     1095 │        0 │           -158 │           -166 │     4.82 │   2.027 │
+│ expand     │     2400 │       33 │     1184 │        0 │           -158 │           -166 │     4.82 │   2.173 │
+│ expand     │     2600 │       21 │     1290 │        0 │           -158 │           -166 │     4.82 │   2.269 │
+│ expand     │     2800 │       23 │     1389 │        0 │           -158 │           -166 │     4.82 │   2.397 │
+│ expand     │     3000 │       25 │     1488 │        0 │           -158 │           -166 │     4.82 │   2.507 │
+│ expand     │     3200 │       23 │     1589 │        0 │           -158 │           -166 │     4.82 │   2.625 │
+│ expand     │     3400 │       21 │     1690 │        0 │           -158 │           -166 │     4.82 │   2.749 │
+│ expand     │     3600 │       13 │     1794 │        0 │           -158 │           -166 │     4.82 │   2.861 │
+│ expand     │     3800 │       21 │     1890 │        0 │           -158 │           -166 │     4.82 │   3.001 │
+│ expand     │     4000 │       11 │     1995 │        0 │           -158 │           -166 │     4.82 │   3.099 │
+│ expand     │     4200 │       17 │     2092 │        0 │           -158 │           -166 │     4.82 │   3.218 │
+│ expand     │     4400 │       15 │     2193 │        0 │           -158 │           -166 │     4.82 │   3.346 │
+│ expand     │     4600 │        9 │     2296 │        0 │           -158 │           -166 │     4.82 │   3.469 │
+│ expand     │     4800 │        3 │     2399 │        0 │           -158 │           -166 │     4.82 │   3.587 │
+│ final      │        0 │        0 │        0 │        0 │           -158 │           -158 │     0.00 │   3.672 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] lifted solution: obj = -158, best_bound = -158, solution = -------++++-+--+-++-------++++-+-++++--++-++---++----+-+-+--
+[INFO] solution written to ./05-sourlas-codes/results/hues_sg//solutions/sourlas_n060_m180_k03_p0050_s04.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -158
+  best bound : -158
+  time       : 3.672 s
+  tts        : 0.495 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : -------++++-+--+-++-------++++-+-++++--++-++---++----+-+-+--
+══════════════════════════════════════

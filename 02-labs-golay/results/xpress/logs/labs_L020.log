@@ -1,0 +1,1086 @@
+OUTPUTLOG = 1
+THREADS = 96
+INPUTTOL = 0
+TIMELIMIT = 1800
+NLPPOSTSOLVE = 1
+XSLP_DELETIONCONTROL = 0
+XSLP_OBJSENSE = 1
+User solution (initial point) stored.
+ ------------------- Calling global solver ----------------- 
+FICO Xpress v9.8.1, Hyper, solve started 23:41:50, May 23, 2026
+Heap usage: 172KB (peak 172KB, 178KB system)
+Minimizing MINLP labs_L020 using up to 96 threads and up to 503GB memory
+Original problem has:
+         1 rows           22 cols            1 elements        20 entities
+Presolved problem has:
+       217 rows         1421 cols          594 elements        20 entities
+Presolve finished in 0 seconds
+Heap usage: 2477KB (peak 2504KB, 178KB system)
+
+Coefficient range                    original                 solved        
+  Coefficients   [min,max] : [ 1.00e+00,  1.00e+00] / [ 6.25e-02,  1.00e+00]
+  RHS and bounds [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  2.00e+01]
+  Objective      [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  3.60e+01]
+Autoscaling applied standard scaling
+
+Will try to keep branch and bound tree memory usage below 478.1GB
+ *** Solution found:  2470.000000   Time:   0.01    Heuristic: U ***
+User solution (initial point) accepted: Feasible solution.
+Starting concurrent solve with dual (1 thread) and barrier (95 threads)
+
+              Concurrent-Solve,   0s
+            Dual                      Barrier      
+    objective   sum inf                            
+ P -11230.000   .0000000 |                         
+                         |                         
+------- optimal -------- | ----- interrupted ------
+Concurrent statistics:
+           Dual: 901 simplex iterations, 0.03s
+        Barrier: 0 barrier and 0 simplex iterations, 0.04s
+            Barrier used 95 threads 48 cores
+            Barrier used AVX2 support
+Optimal solution found
+ 
+   Its         Obj Value      S   Ninf  Nneg        Sum Inf  Time
+   901      -11230.00000      P      0     0        .000000     0
+Dual solved problem
+  901 simplex iterations in 0.05 seconds at time 0
+
+Final objective                       : -1.123000000000000e+04
+  Max primal violation      (abs/rel) :       0.0 /       0.0
+  Max dual violation        (abs/rel) :       0.0 /       0.0
+  Max complementarity viol. (abs/rel) :       0.0 /       0.0
+
+Starting root cutting & heuristics
+Deterministic mode with up to 9 additional threads
+ 
+ Its Type    BestSoln    BestBound   Sols    Add    Del     Gap     GInf   Time
+   1  K   2470.000000 -10926.00000      1   1556   3424   13396       21      0
+   2  K   2470.000000 -10926.00000      1    773    181   13396       21      0
+   3  K   2470.000000 -10926.00000      1      0    208   13396       21      0
+   4  G   2470.000000 -10906.00000      1     13      0   13376       21      0
+   5  G   2470.000000 -10894.00000      1     17   2041   13364       21      0
+Heuristic search 'R' started
+Heuristic search 'R' stopped
+ 
+Cuts in the matrix         : 1110
+Cut elements in the matrix : 4212
+
+Starting tree search.
+Deterministic mode with up to 96 running threads and up to 128 tasks.
+Heap usage: 27MB (peak 32MB, 188KB system)
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+       1  2470.000000 -10642.66667      1      2      1 13112.7       21      0
+       2  2470.000000 -10240.00000      1      2      3   12710       18      0
+       3  2470.000000 -10240.00000      1      3      3   12710       18      0
+       4  2470.000000 -9544.857143      1      4      4 12014.9       18      1
+       5  2470.000000 -9544.857143      1      5      4 12014.9       18      1
+       6  2470.000000 -9544.857143      1      6      4 12014.9       16      1
+       7  2470.000000 -8908.000000      1      7      4   11378       18      1
+       8  2470.000000 -8713.271111      1      8      5 11183.3       15      1
+       9  2470.000000 -8713.271111      1      9      5 11183.3       16      1
+      10  2470.000000 -8713.271111      1     10      5 11183.3       13      1
+      20  2470.000000 -7942.476515      1     20      6 10412.5       13      3
+      30  2470.000000 -7942.476515      1     30      6 10412.5       16      4
+      40  2470.000000 -7942.476515      1     33      7 10412.5       15      4
+      50  2470.000000 -7942.476515      1     39      7 10412.5       16      4
+      61  2470.000000 -7942.476515      1     46      9 10412.5       14      5
+      71  2470.000000 -7942.476515      1     53      8 10412.5       14      5
+      81  2470.000000 -7942.476515      1     59      9 10412.5       13      5
+      91  2470.000000 -6688.467836      1     67      9 9158.47       14      5
+     101  2470.000000 -6688.467836      1     76      9 9158.47       14      5
+Elapsed time (sec): 6, estimated tree completion: 0.00000
+Heap usage: 873MB (peak 873MB, 3147KB system)
+B&B tree size: 15MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+     201  2470.000000 -6606.217284      1    169     12 9076.22       10      6
+N    263   150.000000 -6606.217284      2    232     16 6756.22        0      6
+N    275   126.000000 -6606.217284      3    244     17 6732.22        0      6
+     301    78.000000 -6606.217284      4    269     14 6684.22        9      6
+?262 Warning: Unable to remove shift infeasibilities of 8.17124e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.32907e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.79297e-14
+     401    78.000000 -6606.217284      4    343     18 6684.22        4      7
+?262 Warning: Unable to remove shift infeasibilities of 9.59233e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.57572e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.01303e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.12506e-11
+     501    62.000000 -6606.217284      6    393     21 6668.22        2      8
+?262 Warning: Unable to remove shift infeasibilities of 2.57683e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.81208e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.06022e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.75964e-11
+?262 Warning: Unable to remove shift infeasibilities of 4.92939e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.98084e-14
+     601    62.000000 -6606.217284      6    403     10 6668.22       11     10
+?262 Warning: Unable to remove shift infeasibilities of 5.16766e-12
+?262 Warning: Unable to remove shift infeasibilities of 9.68114e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.32241e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.07039e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.68754e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.46549e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.23266e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.92983e-11
+?262 Warning: Unable to remove shift infeasibilities of 6.31328e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.89321e-13
+     702    62.000000 -6259.400000      6    434     15  6321.4        8     10
+?262 Warning: Unable to remove shift infeasibilities of 1.61294e-12
+?262 Warning: Unable to remove shift infeasibilities of 7.95475e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.19726e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.08309e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.45199e-14
+     805    62.000000 -6259.400000      6    480     19  6321.4        2     11
+?262 Warning: Unable to remove shift infeasibilities of 1.32752e-11
+?262 Warning: Unable to remove shift infeasibilities of 4.19664e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.84495e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.65343e-14
+     905    62.000000 -6259.400000      6    536     20  6321.4        1     12
+?262 Warning: Unable to remove shift infeasibilities of 9.69447e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.06037e-12
+N   1005    54.000000 -6259.400000      7    605     17  6313.4        0     12
+    1006    54.000000 -6259.400000      7    605     14  6313.4        7     12
+?262 Warning: Unable to remove shift infeasibilities of 5.18104e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.02881e-13
+    1109    54.000000 -6259.400000      7    691     17  6313.4        5     13
+?262 Warning: Unable to remove shift infeasibilities of 1.69642e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.02655e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.4924e-12
+?262 Warning: Unable to remove shift infeasibilities of 4.87388e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.85882e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.35352e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.09641e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.38209e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.74145e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.99201e-16
+    1211    54.000000 -6259.400000      7    729     23  6313.4        2     13
+?262 Warning: Unable to remove shift infeasibilities of 7.63833e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.11153e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.63962e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.54321e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.07292e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.95399e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.9762e-14
+    1312    54.000000 -6259.400000      7    786     16  6313.4        3     14
+?262 Warning: Unable to remove shift infeasibilities of 4.37146e-11
+?262 Warning: Unable to remove shift infeasibilities of 5.87974e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.76996e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.04028e-12
+    1412    54.000000 -6259.400000      7    788     11  6313.4       11     14
+?262 Warning: Unable to remove shift infeasibilities of 1.17573e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.86038e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.27596e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.34616e-11
+?262 Warning: Unable to remove shift infeasibilities of 5.79758e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.23075e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.66454e-15
+    1512    54.000000 -6259.400000      7    754     16  6313.4        7     14
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.23408e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.61797e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.77316e-15
+    1613    54.000000 -6259.400000      7    743     21  6313.4        0     14
+?262 Warning: Unable to remove shift infeasibilities of 7.87148e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.06501e-14
+    1713    54.000000 -6259.400000      7    711     21  6313.4        0     14
+?262 Warning: Unable to remove shift infeasibilities of 2.54241e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.29927e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.97842e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.02851e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.33147e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.28582e-12
+    1813    54.000000 -6259.400000      7    648     18  6313.4        0     15
+?262 Warning: Unable to remove shift infeasibilities of 3.55271e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.05724e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.31735e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.76525e-14
+Elapsed time (sec): 15, estimated tree completion: 0.14235
+Heap usage: 3321MB (peak 3340MB, 11MB system)
+B&B tree size: 49MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+    1913    54.000000 -6259.400000      7    594     18  6313.4        5     15
+?262 Warning: Unable to remove shift infeasibilities of 1.51879e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.22125e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.27565e-13
+    2013    54.000000 -6259.400000      7    536     19  6313.4        2     15
+?262 Warning: Unable to remove shift infeasibilities of 3.14193e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.21401e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.91128e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.23901e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.80211e-12
+?262 Warning: Unable to remove shift infeasibilities of 7.83842e-10
+    2116    54.000000 -6259.400000      7    541     19  6313.4        2     15
+?262 Warning: Unable to remove shift infeasibilities of 7.57949e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.30322e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.01501e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.90878e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.24882e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.18572e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.8896e-13
+    2216    54.000000 -6259.400000      7    564     15  6313.4        8     15
+?262 Warning: Unable to remove shift infeasibilities of 3.09386e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.02068e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.35447e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.04121e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.88658e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.9204e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.71845e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.5191e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.08371e-13
+    2316    54.000000 -6199.957778      7    581     20 6253.96        2     16
+?262 Warning: Unable to remove shift infeasibilities of 3.9866e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.4214e-5
+?262 Warning: Unable to remove shift infeasibilities of 2.45914e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.63345e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.74318e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.21885e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.13976e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.29687e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.92069e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.53841e-14
+    2417    54.000000 -6199.957778      7    614     14 6253.96        8     16
+?262 Warning: Unable to remove shift infeasibilities of 2.31704e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.9754e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.72893e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.06937e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.55875e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.71224e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.13035e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.94209e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.66055e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.00886e-12
+    2517    54.000000 -6199.957778      7    628     16 6253.96        7     17
+?262 Warning: Unable to remove shift infeasibilities of 2.90037e-11
+?262 Warning: Unable to remove shift infeasibilities of 9.75884e-11
+?262 Warning: Unable to remove shift infeasibilities of 4.63184e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.46723e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.21965e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.84692e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.47302e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.89941e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.00648e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.27454e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.00704e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.49828e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.37761e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.84852e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.79872e-11
+?262 Warning: Unable to remove shift infeasibilities of 6.16507e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.17524e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.30751e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.32268e-11
+?262 Warning: Unable to remove shift infeasibilities of 3.87912e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.95319e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.23994e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.92544e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.28786e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.31006e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+?262 Warning: Unable to remove shift infeasibilities of 6.01923e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.43672e-12
+?262 Warning: Unable to remove shift infeasibilities of 9.9476e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.12763e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.475e-14
+    2617    54.000000 -6199.957778      7    580     14 6253.96        3     17
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 9.70335e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.64739e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.21019e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.4607e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.16129e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.01963e-12
+?262 Warning: Unable to remove shift infeasibilities of 6.42167e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.05619e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.68354e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.77969e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.9984e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.47882e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.25728e-16
+    2717    54.000000 -6199.957778      7    528     19 6253.96        1     18
+?262 Warning: Unable to remove shift infeasibilities of 9.39249e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.48255e-12
+?262 Warning: Unable to remove shift infeasibilities of 6.11733e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.53848e-12
+?262 Warning: Unable to remove shift infeasibilities of 6.21014e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.73035e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.10942e-14
+    2817    54.000000 -6199.957778      7    451     20 6253.96        3     18
+?262 Warning: Unable to remove shift infeasibilities of 1.44329e-15
+?262 Warning: Unable to remove shift infeasibilities of 7.76046e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.60153e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.61693e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.02696e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.88658e-15
+?262 Warning: Unable to remove shift infeasibilities of 5.30753e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.87437e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.43929e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.88658e-15
+?262 Warning: Unable to remove shift infeasibilities of 7.66054e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.59903e-13
+    2917    54.000000 -6199.957778      7    416     20 6253.96        0     18
+?262 Warning: Unable to remove shift infeasibilities of 1.86962e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.42109e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.52488e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.72862e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.57492e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.24896e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.41807e-13
+    3020    54.000000 -6199.957778      7    388     23 6253.96        2     18
+?262 Warning: Unable to remove shift infeasibilities of 1.51611e-11
+?262 Warning: Unable to remove shift infeasibilities of 6.00076e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.00187e-12
+?262 Warning: Unable to remove shift infeasibilities of 8.69416e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.73559e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.41771e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.06581e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.2109e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.16563e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.02733e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.3936e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.64233e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.08402e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.27072e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.57505e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.05471e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.85902e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.43361e-13
+    3122    54.000000 -6199.957778      7    364     15 6253.96        8     19
+?262 Warning: Unable to remove shift infeasibilities of 3.45668e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.28778e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.39777e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.32223e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.66294e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.1271e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.02283e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.30118e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.59233e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.44329e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.10141e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.19349e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.32987e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.56299e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.46133e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.28231e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.22558e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.81288e-11
+?262 Warning: Unable to remove shift infeasibilities of 6.41709e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.99201e-16
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.44169e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.19949e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.67546e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.00364e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.68434e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.33696e-11
+?262 Warning: Unable to remove shift infeasibilities of 9.66623e-5
+?262 Warning: Unable to remove shift infeasibilities of 9.63674e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.61093e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.53286e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.28952e-12
+?262 Warning: Unable to remove shift infeasibilities of 7.39964e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.55351e-15
+?262 Warning: Unable to remove shift infeasibilities of 7.18092e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.42109e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.20854e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.59712e-14
+    3223    54.000000 -6199.957778      7    334     20 6253.96        0     19
+?262 Warning: Unable to remove shift infeasibilities of 2.34257e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.62093e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.41074e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.36398e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.77081e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.46025e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.16018e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.67194e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.63553e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.93168e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.4766e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.79456e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.34202e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.99076e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.60645e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.67688e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.0739e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.23821e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.99361e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.88578e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.33698e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.49401e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.10862e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.54792e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.26843e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.30767e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.27996e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.68754e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.1402e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.80529e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.08722e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.93809e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.95669e-6
+?262 Warning: Unable to remove shift infeasibilities of 6.39488e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.70339e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.22249e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.68976e-11
+?262 Warning: Unable to remove shift infeasibilities of 3.47465e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.33178e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.47139e-14
+    3323    54.000000 -6199.957778      7    315     15 6253.96        8     20
+?262 Warning: Unable to remove shift infeasibilities of 3.31957e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.32019e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.33067e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.31898e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.15188e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.35234e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.66089e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.32907e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.26565e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.98952e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.16236e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.24931e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.66294e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.04614e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.7423e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.94351e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.55271e-15
+?262 Warning: Unable to remove shift infeasibilities of 5.68394e-11
+?262 Warning: Unable to remove shift infeasibilities of 5.88418e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+?262 Warning: Unable to remove shift infeasibilities of 5.88973e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.83897e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.11302e-11
+?262 Warning: Unable to remove shift infeasibilities of 8.99991e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.65423e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.94351e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.29503e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.10916e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.41394e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.1422e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.00697e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.71418e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.42966e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.33067e-15
+    3423    54.000000 -6199.957778      7    301     16 6253.96        7     21
+?262 Warning: Unable to remove shift infeasibilities of 2.8777e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.66533e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.04503e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.10387e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.41154e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.41025e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.3503e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.99201e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.54872e-15
+?262 Warning: Unable to remove shift infeasibilities of 7.21645e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.60494e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.03195e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.2363e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.09475e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.54952e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.74856e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.50275e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.37428e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.97105e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.18714e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.39151e-11
+?262 Warning: Unable to remove shift infeasibilities of 3.5405e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.05946e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.80087e-12
+?262 Warning: Unable to remove shift infeasibilities of 8.24896e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.7053e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.35947e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.90958e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.79616e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.52496e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.22737e-12
+?262 Warning: Unable to remove shift infeasibilities of 7.80348e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.40006e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.62309e-10
+?262 Warning: Unable to remove shift infeasibilities of 1.43108e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.93019e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.12887e-12
+    3525    54.000000 -6182.839619      7    273     18 6236.84        5     22
+?262 Warning: Unable to remove shift infeasibilities of 1.68893e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.77274e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.54043e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.26485e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 7.45744e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.62648e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.71925e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.04992e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.48166e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.30171e-12
+?262 Warning: Unable to remove shift infeasibilities of 6.05808e-11
+?262 Warning: Unable to remove shift infeasibilities of 5.21805e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.96883e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.08722e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.9595e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.07532e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.02255e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.48336e-8
+?262 Warning: Unable to remove shift infeasibilities of 2.16493e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.23706e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.17406e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.33289e-12
+?262 Warning: Unable to remove shift infeasibilities of 6.40377e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.09912e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.02141e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.96812e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.10578e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.16414e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.9809e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.87548e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.56568e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.08087e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.56875e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.03695e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.60822e-16
+?262 Warning: Unable to remove shift infeasibilities of 5.10703e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.71269e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.19782e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.76081e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.71685e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.73843e-13
+    3626    54.000000 -5842.100000      7    248      9  5896.1       12     23
+?262 Warning: Unable to remove shift infeasibilities of 1.74652e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.10543e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.73809e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.22409e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-16
+?262 Warning: Unable to remove shift infeasibilities of 5.26412e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.7108e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.19174e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.63314e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.77476e-15
+?262 Warning: Unable to remove shift infeasibilities of 5.08824e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.08622e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.51434e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.21653e-12
+?262 Warning: Unable to remove shift infeasibilities of 7.23865e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.32907e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.17684e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.81489e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.89491e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.77556e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.24367e-11
+?262 Warning: Unable to remove shift infeasibilities of 6.05072e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.71765e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.93185e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.43769e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.84084e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.84255e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.60405e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.57652e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.27276e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.71845e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.40998e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.17684e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.06501e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.95e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.68434e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.77156e-15
+    3726    54.000000 -5842.100000      7    221     13  5896.1        5     24
+?262 Warning: Unable to remove shift infeasibilities of 1.42109e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.86628e-11
+?262 Warning: Unable to remove shift infeasibilities of 6.69464e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.77556e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.93346e-10
+?262 Warning: Unable to remove shift infeasibilities of 4.35152e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.08007e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.10862e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.0193e-12
+?262 Warning: Unable to remove shift infeasibilities of 4.02301e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.00193e-11
+?262 Warning: Unable to remove shift infeasibilities of 7.9492e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.40998e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.6348e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.0263e-5
+?262 Warning: Unable to remove shift infeasibilities of 2.70006e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.27924e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.13163e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.90434e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.03961e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.89013e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.89182e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.10862e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.21485e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.47378e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.00293e-12
+?262 Warning: Unable to remove shift infeasibilities of 6.23113e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.03628e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.62093e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.04874e-11
+?262 Warning: Unable to remove shift infeasibilities of 6.21725e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.20146e-11
+?262 Warning: Unable to remove shift infeasibilities of 7.20165e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.25278e-12
+?262 Warning: Unable to remove shift infeasibilities of 4.29434e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.97472e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.41366e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.76001e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.11137e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.63674e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.6374e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.21725e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.44249e-15
+?262 Warning: Unable to remove shift infeasibilities of 5.15143e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.10383e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.14826e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.05471e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.05471e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.40554e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.2268e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.99201e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.21965e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.09246e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.90857e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.77556e-17
+    3826    54.000000 -5842.100000      7    189     14  5896.1        8     25
+?262 Warning: Unable to remove shift infeasibilities of 1.41998e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.12923e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.28508e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.33822e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.67043e-6
+?262 Warning: Unable to remove shift infeasibilities of 1.08913e-13
+?262 Warning: Unable to remove shift infeasibilities of .000258198
+?262 Warning: Unable to remove shift infeasibilities of 2.47136e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.62004e-11
+?262 Warning: Unable to remove shift infeasibilities of 9.99201e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.52971e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.67484e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.55271e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.43818e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.93099e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.91909e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.77476e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.19078e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.33327e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.11893e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.4284e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.06363e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.59632e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.88227e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.39888e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.5965e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.24025e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.19128e-12
+?262 Warning: Unable to remove shift infeasibilities of 6.42819e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.12208e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.72123e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.42109e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.35336e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.2339e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 6.33937e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.10623e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.24154e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.97307e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.01918e-13
+Elapsed time (sec): 26, estimated tree completion: 0.75879
+Heap usage: 3329MB (peak 3400MB, 14MB system)
+B&B tree size: 24MB total
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+    3928    54.000000 -5744.000000      7    163     16    5798        7     26
+?262 Warning: Unable to remove shift infeasibilities of 3.23186e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.90126e-15
+?262 Warning: Unable to remove shift infeasibilities of 5.66214e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.27486e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.16414e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.01165e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.60982e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.91699e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.52656e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.78506e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.4869e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.93099e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.90795e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.05498e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.12608e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.5079e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.89346e-11
+?262 Warning: Unable to remove shift infeasibilities of 4.15107e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.88868e-11
+?262 Warning: Unable to remove shift infeasibilities of 1.58207e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.88498e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.18412e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.66034e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.74081e-5
+?262 Warning: Unable to remove shift infeasibilities of 9.99201e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.09379e-12
+?262 Warning: Unable to remove shift infeasibilities of 8.41549e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.00728e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.03473e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.31239e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.48215e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.99347e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.68712e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.98934e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.91711e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.77156e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.84741e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.52101e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.1816e-11
+?262 Warning: Unable to remove shift infeasibilities of 4.37512e-11
+    4030    54.000000 -5744.000000      7    133     16    5798        6     27
+?262 Warning: Unable to remove shift infeasibilities of 7.33857e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.67997e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.99627e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.95239e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.32907e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.88571e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.30358e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.16934e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.17604e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.70228e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.47145e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.50158e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.32325e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.25437e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.99441e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.64313e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.79456e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.12053e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.22257e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.93019e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.18301e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.13576e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.49141e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.15872e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.67342e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.18714e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.9968e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.27436e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.42029e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.21725e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.03029e-13
+    4130    54.000000 -5744.000000      7    117     11    5798       10     28
+?262 Warning: Unable to remove shift infeasibilities of 6.39488e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.85878e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.33466e-10
+?262 Warning: Unable to remove shift infeasibilities of 2.04836e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.25067e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.15463e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.73035e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.04731e-6
+?262 Warning: Unable to remove shift infeasibilities of 1.13243e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.56222e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.99163e-10
+?262 Warning: Unable to remove shift infeasibilities of 1.44773e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.3229e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.06024e-12
+?262 Warning: Unable to remove shift infeasibilities of 4.58892e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.79079e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.56042e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.39044e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.99361e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.51629e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.94733e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.59712e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.63536e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.01068e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.29161e-11
+?262 Warning: Unable to remove shift infeasibilities of 2.45803e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.47993e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.71803e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.9484e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.63203e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.30633e-12
+?262 Warning: Unable to remove shift infeasibilities of 4.86278e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.4599e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.28231e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.52176e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.4869e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.69149e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.59792e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.0589e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.13687e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.76081e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.9825e-14
+    4230    54.000000 -5744.000000      7     97     12    5798        9     29
+?262 Warning: Unable to remove shift infeasibilities of 5.61495e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.5735e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.22962e-12
+?262 Warning: Unable to remove shift infeasibilities of 9.84657e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.53682e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.88258e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.79061e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.55858e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.54952e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.56906e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.31006e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.07607e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.11466e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.4877e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.61671e-12
+?262 Warning: Unable to remove shift infeasibilities of 9.27036e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.66644e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.87544e-10
+?262 Warning: Unable to remove shift infeasibilities of 3.11245e-10
+?262 Warning: Unable to remove shift infeasibilities of 2.80886e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+?262 Warning: Unable to remove shift infeasibilities of 5.77316e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.10942e-15
+?262 Warning: Unable to remove shift infeasibilities of 7.11653e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.54952e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.10743e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.02481e-9
+?262 Warning: Unable to remove shift infeasibilities of 1.16573e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.4615e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.88359e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.15004e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.08822e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.85407e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.27991e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.4506e-9
+?262 Warning: Unable to remove shift infeasibilities of 2.17604e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.99361e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.02851e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.21014e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.37217e-13
+    4330    54.000000 -5153.894718      7     79     10 5207.89     1413     30
+?262 Warning: Unable to remove shift infeasibilities of 4.72955e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.01141e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.33067e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.08541e-5
+?262 Warning: Unable to remove shift infeasibilities of 4.36318e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.13132e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.37335e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.99316e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.4748e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.62537e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.21965e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.03251e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.63203e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.27196e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.10689e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.12577e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.21725e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.40149e-17
+?262 Warning: Unable to remove shift infeasibilities of 3.10862e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.79141e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.22945e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.21156e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.67215e-10
+?262 Warning: Unable to remove shift infeasibilities of 1.72307e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.24341e-12
+?262 Warning: Unable to remove shift infeasibilities of 3.38618e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.62904e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.82632e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.25597e-13
+    4430    54.000000 -5153.894718      7     64     12 5207.89        8     32
+?262 Warning: Unable to remove shift infeasibilities of .000270234
+?262 Warning: Unable to remove shift infeasibilities of 6.73905e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.33147e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.4369e-15
+?262 Warning: Unable to remove shift infeasibilities of 5.52274e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.57492e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.9865e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.36976e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.49338e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.33662e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.30821e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.53294e-7
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 7.09302e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.11751e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.2e-17
+?262 Warning: Unable to remove shift infeasibilities of 5.44469e-15
+?262 Warning: Unable to remove shift infeasibilities of 9.72555e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.31561e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.26166e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.22484e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.55598e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.78142e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.9706e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.21014e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.65565e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.88523e-13
+?262 Warning: Unable to remove shift infeasibilities of 6.48925e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.0095e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.04501e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.28788e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.43052e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.13163e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.65021e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.71685e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.38778e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.86593e-5
+?262 Warning: Unable to remove shift infeasibilities of 1.81521e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.10703e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.40086e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.71178e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.77396e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.66343e-12
+    4530    54.000000 -4415.000000      7     46     12    4469       11     33
+?262 Warning: Unable to remove shift infeasibilities of 8.65974e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.3145e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.27398e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.01195e-12
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.50047e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.30767e-14
+?262 Warning: Unable to remove shift infeasibilities of 7.07374e-6
+?262 Warning: Unable to remove shift infeasibilities of 3.53273e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.12725e-11
+?262 Warning: Unable to remove shift infeasibilities of 3.89688e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.13589e-13
+?262 Warning: Unable to remove shift infeasibilities of 9.19265e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.73905e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.71307e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.00534e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.22024e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.52551e-11
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-16
+?262 Warning: Unable to remove shift infeasibilities of 6.38378e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.87548e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.71321e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.67422e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.6934e-12
+?262 Warning: Unable to remove shift infeasibilities of 8.82627e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.75286e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.33333e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.26388e-13
+?262 Warning: Unable to remove shift infeasibilities of 7.0588e-13
+?262 Warning: Unable to remove shift infeasibilities of 8.32667e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.99146e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.82077e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.85643e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.39808e-13
+?262 Warning: Unable to remove shift infeasibilities of 3.55271e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.21565e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.12355e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.65423e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.90767e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.20934e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.06581e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.66294e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.43769e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.59872e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.24185e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.38458e-15
+?262 Warning: Unable to remove shift infeasibilities of 8.04912e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.29261e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.50852e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.27248e-12
+    4630    54.000000 -4415.000000      7     29     14    4469        8     36
+?262 Warning: Unable to remove shift infeasibilities of 3.76366e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.54019e-13
+?262 Warning: Unable to remove shift infeasibilities of 4.30767e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.77476e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.55112e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 3.85164e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.38778e-17
+?262 Warning: Unable to remove shift infeasibilities of 5.78599e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.35447e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.66454e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.69067e-16
+?262 Warning: Unable to remove shift infeasibilities of 6.63705e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.33615e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.49214e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.03029e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.51466e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.4493e-6
+?262 Warning: Unable to remove shift infeasibilities of 7.10543e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.10623e-15
+?262 Warning: Unable to remove shift infeasibilities of 7.77156e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.83187e-15
+?262 Warning: Unable to remove shift infeasibilities of 7.83262e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.12923e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.7069e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.9762e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.01112e-13
+?262 Warning: Unable to remove shift infeasibilities of 5.50194e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.42029e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.77254e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.44255e-10
+?262 Warning: Unable to remove shift infeasibilities of 1.48463e-6
+?262 Warning: Unable to remove shift infeasibilities of 7.89369e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.43996e-13
+    4731    54.000000 -4415.000000      7     19     13    4469        9     38
+?262 Warning: Unable to remove shift infeasibilities of 4.45199e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.69498e-12
+?262 Warning: Unable to remove shift infeasibilities of 6.15064e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.7597e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 1.66533e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.31482e-14
+?262 Warning: Unable to remove shift infeasibilities of 6.66134e-16
+?262 Warning: Unable to remove shift infeasibilities of 2.57572e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.75053e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.84297e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.70415e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.92913e-12
+?262 Warning: Unable to remove shift infeasibilities of 2.65898e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.75138e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.61811e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.78333e-13
+?262 Warning: Unable to remove shift infeasibilities of 1.77636e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.95239e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.19862e-14
+?262 Warning: Unable to remove shift infeasibilities of 3.63043e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.77396e-15
+?262 Warning: Unable to remove shift infeasibilities of 1.12133e-14
+?262 Warning: Unable to remove shift infeasibilities of 2.83662e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.9809e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.11022e-16
+?262 Warning: Unable to remove shift infeasibilities of 6.21725e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.25375e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.88178e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.54792e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.92464e-14
+?262 Warning: Unable to remove shift infeasibilities of 5.36238e-14
+?262 Warning: Unable to remove shift infeasibilities of 1.33227e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.29934e-14
+?262 Warning: Unable to remove shift infeasibilities of 8.90565e-13
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-15
+?262 Warning: Unable to remove shift infeasibilities of 4.9738e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.33556e-14
+    4832    54.000000 -3330.000000      7      6     15    3384        8     42
+?262 Warning: Unable to remove shift infeasibilities of 3.88578e-14
+?262 Warning: Unable to remove shift infeasibilities of 9.54792e-15
+?262 Warning: Unable to remove shift infeasibilities of 3.01981e-14
+?262 Warning: Unable to remove shift infeasibilities of 4.44089e-16
+?262 Warning: Unable to remove shift infeasibilities of 8.10463e-15
+?262 Warning: Unable to remove shift infeasibilities of 2.22045e-15
+?262 Warning: Unable to remove shift infeasibilities of 6.46055e-11
+?262 Warning: Unable to remove shift infeasibilities of 3.61711e-13
+ *** Search completed ***
+Numerical issues encountered:
+   Dual failures    :     38 out of     18475 (ratio: 0.0021)
+   Primal failures  :     90 out of     14863 (ratio: 0.0061)
+   Singular bases   :     28 out of     57681 (ratio: 0.0005)
+   Nodes w/LP fails :      9 out of      4723 (ratio: 0.0019)
+Uncrunching matrix
+Heap usage: 20MB (peak 3400MB, 4840KB system)
+Final MINLP bound                     : 5.399994600000000e+01
+  Max primal violation      (abs/rel) :       0.0 /       0.0
+  Max integer violation     (abs    ) :       0.0
+  Number of solutions found / nodes   :         7 /      4887
+  Solution time / primaldual integral :     43.83s/ 99.581016%
+  Work / work units per second        :     17.89 /      0.41

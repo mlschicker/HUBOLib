@@ -1,0 +1,66 @@
+[INFO] date/time : 2026-05-23 14:12:21 +02:00
+[INFO] hardware  : host=htc-cmp524, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./03-max-xor-sat/results/hues//logs/max_xor_n055_m055_k05_s25.log -s ./03-max-xor-sat/results/hues//solutions/max_xor_n055_m055_k05_s25.sol ./03-max-xor-sat/models/spin/instances/max_xor_n055_m055_k05_s25.hubo
+[INFO] 
+[INFO] reading ./03-max-xor-sat/models/spin/instances/max_xor_n055_m055_k05_s25.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=55  n_terms=55  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=55, terms=55
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 55 -> 55, terms 55 -> 55
+[INFO] objective granularity: grid spacing = 2, base = 1 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=55, n_terms=55
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=55, n_terms=55, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-51, iters=417890, time=0.014s, tts=0.005s
+[INFO] Tabu: n_vars=55, n_terms=55, restarts=1, tenure=8, max_iter=110000
+[INFO] Tabu finished: status=completed, obj=-51, iters=110000, time=0.048s, tts=0.000s
+[INFO] PT: n_vars=55, n_terms=55, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=-53, iters=52800000, time=0.464s, swap_rate=0.560
+[INFO] root-level cut generation: added 55 global cuts
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │            -55 │      n/a │   0.002 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -51 │            -55 │     7.27 │   0.016 │
+│ ws-pt      │        0 │        1 │        0 │        0 │            -53 │            -55 │     3.64 │   0.528 │
+│ expand     │      200 │       19 │       91 │        0 │            -53 │            -55 │     3.64 │   0.752 │
+│ expand     │      400 │       25 │      188 │        0 │            -53 │            -55 │     3.64 │   0.950 │
+│ expand     │      600 │       25 │      288 │        0 │            -53 │            -55 │     3.64 │   1.142 │
+│ expand     │      800 │       25 │      388 │        0 │            -53 │            -55 │     3.64 │   1.340 │
+│ expand     │     1000 │       11 │      495 │        0 │            -53 │            -55 │     3.64 │   1.529 │
+│ expand     │     1200 │       19 │      591 │        0 │            -53 │            -55 │     3.64 │   1.725 │
+│ expand     │     1400 │       19 │      691 │        0 │            -53 │            -55 │     3.64 │   1.921 │
+│ expand     │     1600 │       27 │      787 │        0 │            -53 │            -55 │     3.64 │   2.120 │
+│ expand     │     1800 │       13 │      894 │        0 │            -53 │            -55 │     3.64 │   2.307 │
+│ expand     │     2000 │       13 │      994 │        0 │            -53 │            -55 │     3.64 │   2.502 │
+│ expand     │     2200 │       25 │     1088 │        0 │            -53 │            -55 │     3.64 │   2.698 │
+│ expand     │     2400 │       19 │     1191 │        0 │            -53 │            -55 │     3.64 │   2.889 │
+│ expand     │     2600 │       23 │     1289 │        0 │            -53 │            -55 │     3.64 │   3.084 │
+│ expand     │     2800 │       19 │     1391 │        0 │            -53 │            -55 │     3.64 │   3.275 │
+│ expand     │     3000 │       21 │     1490 │        0 │            -53 │            -55 │     3.64 │   3.475 │
+│ expand     │     3200 │       27 │     1587 │        0 │            -53 │            -55 │     3.64 │   3.673 │
+│ expand-inc │     3302 │       14 │     1644 │        1 │            -55 │            -55 │     0.00 │   3.765 │
+│ final      │        0 │        0 │        0 │        0 │            -55 │            -55 │     0.00 │   3.765 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] lifted solution: obj = -55, best_bound = -55, solution = ----+-++--+--+-+-+++-++-+-+--+-+++-+-+---+++-+++---+-+-
+[INFO] solution written to ./03-max-xor-sat/results/hues//solutions/max_xor_n055_m055_k05_s25.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -55
+  best bound : -55
+  time       : 3.765 s
+  tts        : 3.765 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : ----+-++--+--+-+-+++-++-+-+--+-+++-+-+---+++-+++---+-+-
+══════════════════════════════════════

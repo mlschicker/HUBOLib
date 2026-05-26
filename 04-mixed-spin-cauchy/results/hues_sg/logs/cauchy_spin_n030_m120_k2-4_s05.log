@@ -1,0 +1,50 @@
+[INFO] date/time : 2026-05-23 21:20:58 +02:00
+[INFO] hardware  : host=htc-cmp512, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./04-mixed-spin-cauchy/results/hues_sg//logs/cauchy_spin_n030_m120_k2-4_s05.log -s ./04-mixed-spin-cauchy/results/hues_sg//solutions/cauchy_spin_n030_m120_k2-4_s05.sol ./04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n030_m120_k2-4_s05.hubo
+[INFO] 
+[INFO] reading ./04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n030_m120_k2-4_s05.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Spin  n_vars=30  n_terms=120  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=30, terms=120
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 30 -> 30, terms 120 -> 120
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.000s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=30, n_terms=120
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=30, n_terms=120, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-273.6300080753778, iters=227940, time=0.006s, tts=0.000s
+[INFO] Tabu: n_vars=30, n_terms=120, restarts=1, tenure=6, max_iter=60000
+[INFO] Tabu finished: status=completed, obj=-273.63000807566203, iters=60000, time=0.044s, tts=0.044s
+[INFO] PT: n_vars=30, n_terms=120, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=-295.41660787981533, iters=28800000, time=0.477s, swap_rate=0.525
+[INFO] root-level cut generation: added 3 global cuts
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │    -329.630694 │      n/a │   0.009 │
+│ ws-sa      │        0 │        1 │        0 │        0 │    -273.630008 │    -329.630694 │    16.99 │   0.015 │
+│ ws-pt      │        0 │        1 │        0 │        0 │    -295.416608 │    -329.630694 │    10.38 │   0.536 │
+│ enum-par   │        0 │        0 │        0 │        1 │    -295.416608 │    -295.416608 │     0.00 │   1.511 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] parallel gray-code enumeration: 30 vars, k=5 (32 tasks, 96 threads)
+[INFO] lifted solution: obj = -295.41660787981533, best_bound = -295.41660787981533, solution = --------+-+++-+-+-----++---++-
+[INFO] solution written to ./04-mixed-spin-cauchy/results/hues_sg//solutions/cauchy_spin_n030_m120_k2-4_s05.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -295.41660787981533
+  best bound : -295.41660787981533
+  time       : 1.511 s
+  tts        : 0.477 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : --------+-+++-+-+-----++---++-
+══════════════════════════════════════

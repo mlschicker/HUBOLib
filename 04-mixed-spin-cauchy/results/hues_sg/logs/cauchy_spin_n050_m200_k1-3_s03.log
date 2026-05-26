@@ -1,0 +1,56 @@
+[INFO] date/time : 2026-05-23 21:23:56 +02:00
+[INFO] hardware  : host=htc-cmp512, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./04-mixed-spin-cauchy/results/hues_sg//logs/cauchy_spin_n050_m200_k1-3_s03.log -s ./04-mixed-spin-cauchy/results/hues_sg//solutions/cauchy_spin_n050_m200_k1-3_s03.sol ./04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n050_m200_k1-3_s03.hubo
+[INFO] 
+[INFO] reading ./04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n050_m200_k1-3_s03.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Spin  n_vars=50  n_terms=200  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=50, terms=200
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 50 -> 49, terms 200 -> 199
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.000s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=49, n_terms=199
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=49, n_terms=199, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-447.0788169103816, iters=372302, time=0.011s, tts=0.000s
+[INFO] Tabu: n_vars=49, n_terms=199, restarts=1, tenure=7, max_iter=98000
+[INFO] Tabu finished: status=completed, obj=-447.0788169108458, iters=98000, time=0.058s, tts=0.058s
+[INFO] PT: n_vars=49, n_terms=199, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-520.4165625538901, iters=47040000, time=0.500s, swap_rate=0.430
+[INFO] root-level cut generation: added 1 global cut
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │    -581.392061 │      n/a │   0.016 │
+│ ws-sa      │        0 │        1 │        0 │        0 │    -447.078817 │    -581.392061 │    23.10 │   0.028 │
+│ ws-pt      │        0 │        1 │        0 │        0 │    -520.416563 │    -581.392061 │    10.49 │   0.586 │
+│ bound      │      145 │      114 │       16 │        0 │    -520.416563 │    -574.562984 │     9.42 │   2.820 │
+│ bound      │      247 │      136 │       56 │        0 │    -520.416563 │    -568.215749 │     8.41 │   3.262 │
+│ bound      │      361 │      106 │      128 │        0 │    -520.416563 │    -562.072451 │     7.41 │   3.502 │
+│ bound      │      473 │       66 │      204 │        0 │    -520.416563 │    -555.998341 │     6.40 │   3.664 │
+│ bound      │      517 │       46 │      236 │        0 │    -520.416563 │    -549.873005 │     5.36 │   3.694 │
+│ bound      │      558 │       17 │      271 │        0 │    -520.416563 │    -544.053627 │     4.34 │   3.708 │
+│ final      │        0 │        0 │        0 │        0 │    -520.416563 │    -520.416563 │     0.00 │   3.709 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] lifted solution: obj = -520.4165625538901, best_bound = -520.4165625538901, solution = ---++-++--+--++++--+---++--++---++++----+-++------
+[INFO] solution written to ./04-mixed-spin-cauchy/results/hues_sg//solutions/cauchy_spin_n050_m200_k1-3_s03.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -520.4165625538901
+  best bound : -520.4165625538901
+  time       : 3.709 s
+  tts        : 0.500 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : ---++-++--+--++++--+---++--++---++++----+-++------
+══════════════════════════════════════

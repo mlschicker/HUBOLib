@@ -1,0 +1,57 @@
+=== Run environment ===
+Date:        2026-05-15 09:58:36 +0200
+Host:        htc-gpu112.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      38%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./03-max-xor-sat/models/spin/instances/max_xor_n040_m160_k06_s34.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./03-max-xor-sat/results/qbpp//logs/max_xor_n040_m160_k06_s34.log
+Sol file:    ./03-max-xor-sat/results/qbpp//solutions/max_xor_n040_m160_k06_s34.sol
+
+Variables:   40
+Terms:       160
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      0
+
+Warning: exhaustive solver is O(2^n) — 40 variables may take very long
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.005s Energy = -34
+TTS = 0.005s Energy = -40
+TTS = 0.006s Energy = -42
+TTS = 0.006s Energy = -44
+TTS = 0.006s Energy = -46
+TTS = 0.007s Energy = -48
+TTS = 0.007s Energy = -50
+TTS = 0.017s Energy = -52
+TTS = 0.018s Energy = -54
+TTS = 0.028s Energy = -56
+TTS = 0.030s Energy = -66
+TTS = 0.289s Energy = -68
+TTS = 1.445s Energy = -70
+TTS = 5.933s Energy = -72
+TTS = 27.108s Energy = -76
+TTS = 38.953s Energy = -82
+TTS = 591.393s Energy = -84
+TTS = 712.477s Energy = -86

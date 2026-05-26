@@ -1,0 +1,51 @@
+[INFO] date/time : 2026-05-23 14:47:23 +02:00
+[INFO] hardware  : host=htc-cmp514, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./05-sourlas-codes/results/hues//logs/sourlas_n030_m090_k06_p0150_s29.log -s ./05-sourlas-codes/results/hues//solutions/sourlas_n030_m090_k06_p0150_s29.sol ./05-sourlas-codes/models/spin/instances/sourlas_n030_m090_k06_p0150_s29.hubo
+[INFO] 
+[INFO] reading ./05-sourlas-codes/models/spin/instances/sourlas_n030_m090_k06_p0150_s29.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=30  n_terms=90  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=30, terms=90
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 30 -> 29, terms 90 -> 90
+[INFO] objective granularity: grid spacing = 2, base = 6 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.003s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=29, n_terms=90
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=29, n_terms=90, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-44, iters=220342, time=0.007s, tts=0.000s
+[INFO] Tabu: n_vars=29, n_terms=90, restarts=1, tenure=6, max_iter=58000
+[INFO] Tabu finished: status=completed, obj=-50, iters=58000, time=0.062s, tts=0.001s
+[INFO] PT: n_vars=29, n_terms=90, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-66, iters=27840000, time=0.500s, swap_rate=0.568
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │            -78 │      n/a │   0.004 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -44 │            -78 │    43.59 │   0.010 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │            -50 │            -78 │    35.90 │   0.072 │
+│ ws-pt      │        0 │        1 │        0 │        0 │            -66 │            -78 │    15.38 │   0.573 │
+│ enum-par   │        0 │        0 │        0 │        1 │            -66 │            -66 │     0.00 │   1.034 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] parallel gray-code enumeration: 29 vars, k=4 (16 tasks, 96 threads)
+[INFO] lifted solution: obj = -66, best_bound = -66, solution = ++--+-++---+--+++-+++--+--++++
+[INFO] solution written to ./05-sourlas-codes/results/hues//solutions/sourlas_n030_m090_k06_p0150_s29.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -66
+  best bound : -66
+  time       : 1.034 s
+  tts        : 0.500 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : ++--+-++---+--+++-+++--+--++++
+══════════════════════════════════════

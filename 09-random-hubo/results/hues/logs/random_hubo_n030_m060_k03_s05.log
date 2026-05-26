@@ -1,0 +1,49 @@
+[INFO] date/time : 2026-05-23 16:04:24 +02:00
+[INFO] hardware  : host=htc-cmp522, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 96 -l ./09-random-hubo/results/hues//logs/random_hubo_n030_m060_k03_s05.log -s ./09-random-hubo/results/hues//solutions/random_hubo_n030_m060_k03_s05.sol ./09-random-hubo/models/hubo/instances/random_hubo_n030_m060_k03_s05.hubo
+[INFO] 
+[INFO] reading ./09-random-hubo/models/hubo/instances/random_hubo_n030_m060_k03_s05.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Bin  n_vars=30  n_terms=60  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Bin, vars=30, terms=60
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 30 -> 25, terms 60 -> 59
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.000s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Bin, n_vars=25, n_terms=59
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=25, n_terms=59, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-96.42710834793061, iters=189950, time=0.005s, tts=0.000s
+[INFO] Tabu: n_vars=25, n_terms=59, restarts=1, tenure=5, max_iter=50000
+[INFO] Tabu finished: status=completed, obj=-96.42710834795795, iters=50000, time=0.017s, tts=0.017s
+[INFO] PT: n_vars=25, n_terms=59, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=-96.42710834793063, iters=24000000, time=0.457s, swap_rate=0.723
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │    -139.599514 │      n/a │   0.001 │
+│ ws-sa      │        0 │        1 │        0 │        0 │     -96.427108 │    -139.599514 │    30.93 │   0.006 │
+│ enum-serial │        0 │        0 │        0 │        1 │     -96.427108 │     -96.427108 │     0.00 │   0.838 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] serial gray-code enumeration: 25 vars (33554432 assignments)
+[INFO] lifted solution: obj = -96.42710834793063, best_bound = -96.42710834793063, solution = 110111010100111011100110101111
+[INFO] solution written to ./09-random-hubo/results/hues//solutions/random_hubo_n030_m060_k03_s05.sol
+[INFO] kernelized BnB solved reduced problem with 5 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -96.42710834793063
+  best bound : -96.42710834793063
+  time       : 0.838 s
+  tts        : 0.005 s
+  explored   : 0
+  unexplored : 0
+  pruned     : 0
+  solution   : 110111010100111011100110101111
+══════════════════════════════════════

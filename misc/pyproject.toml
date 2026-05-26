@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hues-benchlib"
+version = "0.1.0"
+description = "Companion benchmarking library and scripts for hues HUBO solver"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["benchlib"]

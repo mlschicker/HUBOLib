@@ -1,0 +1,1 @@
+Labs and Golay have one instance per size.

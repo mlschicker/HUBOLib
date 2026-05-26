@@ -1,0 +1,58 @@
+[INFO] date/time : 2026-05-23 17:49:02 +02:00
+[INFO] hardware  : host=htc-cmp143, os=linux, arch=x86_64, logical_cpus=128, cpu_model=Intel(R) Xeon(R) Gold 6338 CPU @ 2.00GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-threads 32 -l /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/logs/pspin_n035_p06_m105_s27_t032.log -s /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/pspin_n035_p06_m105_s27_t032.sol /scratch/htc/mschicker/projects/HUBOLib/01-p-spin/models/spin/instances/pspin_n035_p06_m105_s27.hubo
+[INFO] 
+[INFO] reading /scratch/htc/mschicker/projects/HUBOLib/01-p-spin/models/spin/instances/pspin_n035_p06_m105_s27.hubo
+[INFO] parsed successfully (auto-detected float coefficients)
+[INFO] instance: var_type=Spin  n_vars=35  n_terms=105  offset=0  coeff_type=f64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=35, terms=105
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 35 -> 34, terms 105 -> 105
+[INFO] objective granularity: not available (float coefficients — bounds are not rounded to an integer grid)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (32 threads): var_type=Spin, n_vars=34, n_terms=105
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=34, n_terms=105, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-48.96371594585495, iters=258332, time=0.011s, tts=0.002s
+[INFO] Tabu: n_vars=34, n_terms=105, restarts=1, tenure=6, max_iter=68000
+[INFO] Tabu finished: status=completed, obj=-55.48099822105672, iters=68000, time=0.121s, tts=0.004s
+[INFO] PT: n_vars=34, n_terms=105, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=time limit, obj=-60.657261064163166, iters=32640000, time=0.500s, swap_rate=0.482
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │     -78.888128 │      n/a │   0.003 │
+│ ws-sa      │        0 │        1 │        0 │        0 │     -48.963716 │     -78.888128 │    37.93 │   0.014 │
+│ ws-tabu    │        0 │        1 │        0 │        0 │     -55.480998 │     -78.888128 │    29.67 │   0.135 │
+│ ws-pt      │        0 │        1 │        0 │        0 │     -60.657261 │     -78.888128 │    23.11 │   0.636 │
+│ incumbent  │      230 │      102 │        2 │       94 │     -63.640708 │     -78.888128 │    19.33 │   3.916 │
+│ progress   │      230 │      102 │        2 │       94 │     -63.640708 │     -78.888128 │    19.33 │   3.916 │
+│ progress   │      441 │       93 │        2 │      204 │     -63.640708 │     -78.888128 │    19.33 │   8.220 │
+│ progress   │      647 │       79 │        2 │      314 │     -63.640708 │     -78.888128 │    19.33 │  12.524 │
+│ progress   │      849 │       37 │        2 │      436 │     -63.640708 │     -78.888128 │    19.33 │  17.830 │
+│ progress   │     1052 │       10 │        2 │      551 │     -63.640708 │     -78.888128 │    19.33 │  22.835 │
+│ final      │     1080 │        0 │        2 │      602 │     -63.640708 │     -63.640708 │     0.00 │  24.937 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 602 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=24.937s, threads=32, explored=1080, pruned=2, best_bound=-63.640707728260935
+[INFO] lifted solution: obj = -63.640707728260935, best_bound = -63.640707728260935, solution = --++++-++-+---++-+-----+++++++++-++
+[INFO] solution written to /scratch/htc/mschicker/projects/HUBOLib/misc/metrics/hues_scaling/solutions/pspin_n035_p06_m105_s27_t032.sol
+[INFO] kernelized BnB solved reduced problem with 1 variables removed
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -63.640707728260935
+  best bound : -63.640707728260935
+  time       : 24.937 s
+  tts        : 0.500 s
+  explored   : 1080
+  unexplored : 0
+  pruned     : 2
+  solution   : --++++-++-+---++-+-----+++++++++-++
+══════════════════════════════════════

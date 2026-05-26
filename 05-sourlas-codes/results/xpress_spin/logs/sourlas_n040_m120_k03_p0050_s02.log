@@ -1,0 +1,111 @@
+OUTPUTLOG = 1
+THREADS = 96
+INPUTTOL = 0
+TIMELIMIT = 1800
+NLPPOSTSOLVE = 1
+XSLP_DELETIONCONTROL = 0
+XSLP_OBJSENSE = 1
+ ------------------- Calling global solver ----------------- 
+FICO Xpress v9.8.1, Hyper, solve started 3:57:13, May 24, 2026
+Heap usage: 200KB (peak 200KB, 196KB system)
+Minimizing MINLP sourlas_n040_m120_k03_p0050_s02 using up to 96 threads and up to 503GB memory
+Original problem has:
+        41 rows           42 cols            1 elements        40 entities
+Presolved problem has:
+        94 rows          356 cols          146 elements        40 entities
+Presolve finished in 0 seconds
+Heap usage: 1593KB (peak 1606KB, 196KB system)
+
+Coefficient range                    original                 solved        
+  Coefficients   [min,max] : [ 1.00e+00,  1.00e+00] / [ 5.00e-01,  1.00e+00]
+  RHS and bounds [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  2.00e+00]
+  Objective      [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  1.00e+00]
+Autoscaling applied standard scaling
+
+Will try to keep branch and bound tree memory usage below 478.1GB
+Starting concurrent solve with dual (1 thread)
+
+ Concurrent-Solve,   0s
+            Dual        
+    objective   sum inf 
+ P -120.00000   .0000000
+                        
+------- optimal --------
+Concurrent statistics:
+           Dual: 505 simplex iterations, 0.02s
+Optimal solution found
+ 
+   Its         Obj Value      S   Ninf  Nneg        Sum Inf  Time
+   505       -120.000000      P      0     0        .000000     0
+Dual solved problem
+  505 simplex iterations in 0.02 seconds at time 0
+
+Final objective                       : -1.200000000000000e+02
+  Max primal violation      (abs/rel) :       0.0 /       0.0
+  Max dual violation        (abs/rel) :       0.0 /       0.0
+  Max complementarity viol. (abs/rel) :       0.0 /       0.0
+
+Starting root cutting & heuristics
+Deterministic mode with up to 9 additional threads
+ 
+ Its Type    BestSoln    BestBound   Sols    Add    Del     Gap     GInf   Time
+   1  K                -120.000000      0     26    906               53      0
+   2  K                -120.000000      0    218     28               48      0
+   3  K                -120.000000      0    359    223               37      0
+   4  K                -119.869565      0    251    362               11      0
+   5  K                -119.678571      0    414    234               35      0
+   6  K                -119.564103      0    403    345               49      0
+   7  K                -119.560000      0    386    353               48      0
+   8  K                -119.557823      0    406    370               52      0
+   9  K                -119.556701      0    418    391               42      0
+  10  K                -119.556131      0    396    355               53      0
+  11  K                -119.555844      0    386    407               49      0
+  12  K                -119.500000      0    370    384                7      0
+  13                   -119.333550      0    375    272               20      0
+  14  K                -119.333442      0    366    487               51      0
+  15  K                -119.333442      0    380    181               53      0
+  16  K                -119.333442      0    383    464               56      0
+  17  K                -119.333442      0    384    272               57      0
+  18  K                -119.333442      0    378    285               52      0
+  19  K                -119.333442      0    395    467               51      0
+  20  K                -119.333442      0    380   1111               54      0
+  21  G                -119.000000      0    338      0               38      0
+  22  G                -119.000000      0    376    771               20      0
+Heuristic search 'R' started
+R           24.000000  -119.000000      1                   143        0      0
+Heuristic search 'R' stopped
+ 
+Cuts in the matrix         : 172
+Cut elements in the matrix : 767
+
+Starting tree search.
+Deterministic mode with up to 96 running threads and up to 128 tasks.
+Heap usage: 5640KB (peak 6839KB, 204KB system)
+ 
+    Node     BestSoln    BestBound   Sols Active  Depth     Gap     GInf   Time
+       1    24.000000  -119.000000      1      2      1     143        5      0
+       2    24.000000  -119.000000      1      2      2     143       20      1
+       3    24.000000  -119.000000      1      2      2     143        4      1
+       4    24.000000  -119.000000      1      2      4     143       24      1
+       5    24.000000  -119.000000      1      2      3     143       34      1
+       7    24.000000  -119.000000      1      2      5     143       59      1
+       9    24.000000  -119.000000      1      6      5     143       33      1
+      10    24.000000  -118.666667      1     10      4 142.667       34      1
+      20    24.000000  -118.666667      1     10      7 142.667       29      1
+      31  -110.000000  -118.666667      2     10      8    7.30%       2      1
+      41  -110.000000  -118.666667      2     15      7    7.30%      15      1
+      52  -110.000000  -117.422894      2     17      8    6.32%      63      1
+      62  -110.000000  -116.666667      2     15      1    5.71%       2      1
+      74  -110.000000  -116.666667      2     11      9    5.71%      53      1
+      85  -110.000000  -116.666667      2      9      7    5.71%      41      1
+      96  -110.000000  -116.666667      2      5      7    5.71%      59      1
+     107  -110.000000  -116.666667      2      4      7    5.71%      20      1
+ *** Search completed ***
+Uncrunching matrix
+Heap usage: 5390KB (peak 122MB, 140KB system)
+Final MINLP bound                     : -1.100001100000000e+02
+  Max primal violation      (abs/rel) : 4.441e-16 / 4.441e-16
+  Max integer violation     (abs    ) : 2.220e-16
+  Number of solutions found / nodes   :         2 /       135
+  Solution time / primaldual integral :      1.58s/ 78.929496%
+  Work / work units per second        :      0.65 /      0.41

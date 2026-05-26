@@ -1,0 +1,77 @@
+feasible solution found by trivial heuristic after 0.0 seconds, objective value 0.000000e+00
+presolving:
+(round 1, fast)       1 del vars, 0 del conss, 0 add conss, 2 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 2, fast)       1 del vars, 0 del conss, 0 add conss, 3 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 0 clqs, 0 implints
+(round 3, exhaustive) 1 del vars, 0 del conss, 100 add conss, 3 chg bounds, 0 chg sides, 0 chg coeffs, 1 upgd conss, 0 impls, 0 clqs, 100 implints
+(round 4, fast)       2 del vars, 0 del conss, 100 add conss, 3 chg bounds, 0 chg sides, 0 chg coeffs, 1 upgd conss, 0 impls, 50 clqs, 100 implints
+(round 5, fast)       2 del vars, 0 del conss, 100 add conss, 3 chg bounds, 1 chg sides, 0 chg coeffs, 1 upgd conss, 0 impls, 50 clqs, 100 implints
+   (0.0s) probing cycle finished: starting next cycle
+   (0.0s) symmetry computation started: requiring (bin +, int +, cont +), (fixed: bin -, int -, cont -)
+   (0.0s) no symmetry present (symcode time: 0.00)
+presolving (6 rounds: 6 fast, 2 medium, 2 exhaustive):
+ 2 deleted vars, 0 deleted constraints, 100 added constraints, 3 tightened bounds, 0 added holes, 1 changed sides, 0 changed coefficients
+ 0 implications, 50 cliques, 100 implied integral variables (0 bin, 0 int, 100 cont)
+presolved problem has 149 variables (49 bin, 0 int, 100 cont) and 101 constraints
+    100 constraints of type <and>
+      1 constraints of type <linear>
+Presolving Time: 0.01
+transformed 1/1 original solutions to the transformed problem space
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+p 0.0s|     1 |     0 |     0 |     - |   locks|   0 | 149 | 101 | 200 |   0 |  0 |   2 |   0 |-2.442659e+02 |-1.666573e-01 |  Large | unknown
+  0.0s|     1 |     0 |   166 |     - |  2719k |   0 | 149 | 101 | 200 |   0 |  0 |   2 |   0 |-2.001466e+02 |-1.666573e-01 |  Large | unknown
+L 0.0s|     1 |     0 |   166 |     - |undercov|   0 | 149 | 101 | 200 |   0 |  0 |   2 |   0 |-2.001466e+02 |-1.326942e+02 |  50.83%| unknown
+  0.0s|     1 |     0 |   225 |     - |  2800k |   0 | 149 | 101 | 224 |  24 |  1 |   2 |   0 |-1.837126e+02 |-1.326942e+02 |  38.45%| unknown
+  0.0s|     1 |     0 |   291 |     - |  3007k |   0 | 149 | 101 | 243 |  43 |  2 |   2 |   0 |-1.729143e+02 |-1.326942e+02 |  30.31%| unknown
+  0.0s|     1 |     0 |   339 |     - |  3103k |   0 | 149 | 101 | 264 |  64 |  3 |   2 |   0 |-1.620187e+02 |-1.326942e+02 |  22.10%| unknown
+  0.0s|     1 |     0 |   384 |     - |  3316k |   0 | 149 | 101 | 272 |  72 |  4 |   2 |   0 |-1.589459e+02 |-1.326942e+02 |  19.78%| unknown
+  0.1s|     1 |     0 |   439 |     - |  3541k |   0 | 149 | 101 | 289 |  89 |  5 |   2 |   0 |-1.556905e+02 |-1.326942e+02 |  17.33%| unknown
+  0.1s|     1 |     0 |   453 |     - |  3876k |   0 | 149 | 101 | 296 |  96 |  6 |   2 |   0 |-1.550257e+02 |-1.326942e+02 |  16.83%| unknown
+  0.1s|     1 |     0 |   472 |     - |  3965k |   0 | 149 | 101 | 298 |  98 |  7 |   2 |   0 |-1.542580e+02 |-1.326942e+02 |  16.25%| unknown
+d 0.1s|     1 |     0 |   472 |     - |conflict|   0 | 149 | 101 | 298 |   0 |  8 |   2 |   0 |-1.542580e+02 |-1.542580e+02 |   0.00%| unknown
+  0.1s|     1 |     0 |   472 |     - |  3968k |   0 | 149 | 101 | 298 |  98 |  8 |   2 |   0 |-1.542580e+02 |-1.542580e+02 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 0.13
+Solving Nodes      : 1
+Primal Bound       : -1.54257963692532e+02 (4 solutions)
+Dual Bound         : -1.54257963692532e+02
+Gap                : 0.00 %
+objective value:                    -154.257963692532
+x0                                  0.999999999999999 	(obj:0)
+x2                                                  1 	(obj:0)
+x4                                                  1 	(obj:0)
+x5                                                  1 	(obj:0)
+x6                                                  1 	(obj:0)
+x8                                                  1 	(obj:0)
+x9                                                  1 	(obj:0)
+x11                                                 1 	(obj:0)
+x12                                                 1 	(obj:0)
+x13                                 0.999999999999999 	(obj:0)
+x15                                                 1 	(obj:0)
+x16                                 0.999999999999999 	(obj:0)
+x17                                                 1 	(obj:0)
+x19                                                 1 	(obj:0)
+x20                                                 1 	(obj:0)
+x21                                                 1 	(obj:0)
+x22                                 0.999999999999999 	(obj:0)
+x24                                                 1 	(obj:0)
+x25                                                 1 	(obj:0)
+x27                                 0.999999999999999 	(obj:0)
+x28                                                 1 	(obj:0)
+x30                                 0.999999999999999 	(obj:0)
+x31                                 0.999999999999999 	(obj:0)
+x32                                 0.999999999999999 	(obj:0)
+x35                                                 1 	(obj:0)
+x36                                                 1 	(obj:0)
+x37                                                 1 	(obj:0)
+x38                                                 1 	(obj:0)
+x39                                 0.999999999999999 	(obj:0)
+x41                                                 1 	(obj:0)
+x42                                                 1 	(obj:0)
+x44                                                 1 	(obj:0)
+x45                                 0.999999999999999 	(obj:0)
+x46                                                 1 	(obj:0)
+x48                                 0.999999999999999 	(obj:0)
+x49                                                 1 	(obj:0)
+z                                   -154.257963692531 	(obj:1)

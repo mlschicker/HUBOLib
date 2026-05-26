@@ -1,0 +1,76 @@
+=== Run environment ===
+Date:        2026-05-16 07:48:57 +0200
+Host:        htc-gpu115.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      38%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./07-densest-subhypergraph/models/hubo/instances/densest_n60_m120_k04_t24.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./07-densest-subhypergraph/results/qbpp//logs/densest_n60_m120_k04_t24.log
+Sol file:    ./07-densest-subhypergraph/results/qbpp//solutions/densest_n60_m120_k04_t24.sol
+
+Variables:   60
+Terms:       1950
+Var type:    BIN
+Offset:      0
+
+Warning: exhaustive solver is O(2^n) — 60 variables may take very long
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.004s Energy = -5687
+TTS = 0.004s Energy = -11132
+TTS = 0.004s Energy = -16335
+TTS = 0.004s Energy = -21296
+TTS = 0.004s Energy = -26015
+TTS = 0.004s Energy = -30492
+TTS = 0.004s Energy = -34727
+TTS = 0.004s Energy = -38720
+TTS = 0.005s Energy = -42471
+TTS = 0.005s Energy = -45980
+TTS = 0.005s Energy = -49247
+TTS = 0.005s Energy = -52272
+TTS = 0.005s Energy = -55055
+TTS = 0.005s Energy = -57596
+TTS = 0.006s Energy = -59895
+TTS = 0.006s Energy = -61952
+TTS = 0.007s Energy = -63767
+TTS = 0.007s Energy = -65340
+TTS = 0.007s Energy = -66671
+TTS = 0.008s Energy = -66672
+TTS = 0.008s Energy = -67760
+TTS = 0.009s Energy = -67761
+TTS = 0.009s Energy = -68608
+TTS = 0.010s Energy = -68609
+TTS = 0.010s Energy = -69214
+TTS = 0.011s Energy = -69577
+TTS = 0.013s Energy = -69698
+TTS = 0.018s Energy = -69699
+TTS = 0.033s Energy = -69700
+TTS = 0.134s Energy = -69701
+TTS = 0.155s Energy = -69702
+TTS = 1.056s Energy = -69703
+TTS = 1.997s Energy = -69704
+TTS = 25.631s Energy = -69705
+TTS = 49.542s Energy = -69706
+TTS = 120.708s Energy = -69707
+TTS = 621.633s Energy = -69708

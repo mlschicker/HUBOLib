@@ -1,0 +1,11 @@
+[package]
+name = "cauchy_spin_gen"
+version = "0.1.0"
+edition = "2024"
+
+# Raw mixed-degree spin instance generator with Cauchy-distributed couplings.
+# Writes a plain-text `.cspin` describing the sampled couplings; the HUBO
+# encoding is produced by the `models/spin/` converter.
+
+[dependencies]
+rand = "0.10.1"

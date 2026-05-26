@@ -1,0 +1,18 @@
+# Anchor instances for the HUES parallel-BnB scaling study.
+# One instance per line, absolute or repo-relative path. Lines starting
+# with '#' and blank lines are ignored.
+#
+# Selection rule: 96-thread wall-clock in [10, 30] s (~"around 20 s"),
+# Optimal status, sourced from each family's main HUES benchmark.
+# Families with no instance in this window (golay, densest, cover,
+# random-hubo) are intentionally omitted.
+01-p-spin/models/spin/instances/pspin_n035_p05_m105_s19.hubo
+01-p-spin/models/spin/instances/pspin_n035_p06_m105_s27.hubo
+02-labs-golay/models/spin/instances/labs_L033.hubo
+03-max-xor-sat/models/spin/instances/max_xor_n035_m140_k05_s18.hubo
+03-max-xor-sat/models/spin/instances/max_xor_n055_m055_k06_s39.hubo
+04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n040_m160_k2-4_s06.hubo
+04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n060_m240_k1-3_s04.hubo
+05-sourlas-codes/models/spin/instances/sourlas_n040_m120_k04_p0150_s14.hubo
+05-sourlas-codes/models/spin/instances/sourlas_n050_m150_k03_p0150_s07.hubo
+06-costas-arrays/models/hubo/instances/costas_n08.hubo

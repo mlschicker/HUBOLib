@@ -1,0 +1,53 @@
+=== Run environment ===
+Date:        2026-05-16 04:54:08 +0200
+Host:        htc-gpu112.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      38%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./06-costas-arrays/models/hubo/instances/costas_n06.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./06-costas-arrays/results/qbpp//logs/costas_n06.log
+Sol file:    ./06-costas-arrays/results/qbpp//solutions/costas_n06.sol
+
+Variables:   36
+Terms:       2252
+Var type:    BIN
+Offset:      504
+
+Warning: exhaustive solver is O(2^n) — 36 variables may take very long
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.005s Energy = 420
+TTS = 0.005s Energy = 252
+TTS = 0.005s Energy = 172
+TTS = 0.005s Energy = 168
+TTS = 0.012s Energy = 94
+TTS = 0.012s Energy = 90
+TTS = 0.014s Energy = 84
+TTS = 0.072s Energy = 0
+
+=== Result ===
+Incumbent:   0.000000
+Wall time:   97.293s
+TTS:         0.072s
+Solution:    [0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0]

@@ -1,0 +1,71 @@
+[INFO] date/time : 2026-05-23 21:32:37 +02:00
+[INFO] hardware  : host=htc-cmp521, os=linux, arch=x86_64, logical_cpus=96, cpu_model=Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz
+[INFO] solver    : hues 0.1.0
+[INFO] command   : /scratch/htc/mschicker/projects/hues/target/release/hues -t 1800 --bnb-lb-method sg --bnb-subgrad-max-iter 1024 --bnb-threads 96 -l ./05-sourlas-codes/results/hues_sg//logs/sourlas_n040_m120_k03_p0150_s06.log -s ./05-sourlas-codes/results/hues_sg//solutions/sourlas_n040_m120_k03_p0150_s06.sol ./05-sourlas-codes/models/spin/instances/sourlas_n040_m120_k03_p0150_s06.hubo
+[INFO] 
+[INFO] reading ./05-sourlas-codes/models/spin/instances/sourlas_n040_m120_k03_p0150_s06.hubo
+[INFO] parsed successfully (auto-detected integer coefficients)
+[INFO] instance: var_type=Spin  n_vars=40  n_terms=119  offset=0  coeff_type=i64
+[INFO] 
+[INFO] kernelizing instance: var_type=Spin, vars=40, terms=119
+[INFO] Applying kernelization fixes to instance...
+[INFO] kernelization complete: vars 40 -> 40, terms 119 -> 119
+[INFO] objective granularity: grid spacing = 2, base = 12 (bounds rounded up to nearest feasible value)
+[INFO] kernelization complete: time=0.001s
+[INFO] 
+[INFO] starting branch-and-bound (96 threads): var_type=Spin, n_vars=40, n_terms=119
+[INFO] Detecting symmetry...
+[INFO] No permutation symmetries detected
+[INFO] SA: n_vars=40, n_terms=119, restarts=1, T0=2, Tf=0.001, cooling=0.999
+[INFO] SA finished: status=completed, obj=-76, iters=303920, time=0.008s, tts=0.000s
+[INFO] Tabu: n_vars=40, n_terms=119, restarts=1, tenure=7, max_iter=80000
+[INFO] Tabu finished: status=completed, obj=-76, iters=80000, time=0.041s, tts=0.000s
+[INFO] PT: n_vars=40, n_terms=119, n_runs=8, n_replicas=12, n_sweeps=10000, T_min=0.1, T_max=10
+[INFO] PT finished: status=completed, obj=-76, iters=38400000, time=0.488s, swap_rate=0.619
+┌────────────┬──────────┬──────────┬──────────┬──────────┬────────────────┬────────────────┬──────────┬─────────┐
+│ event      │ explored │ frontier │ pruned   │ leaves   │ incumbent      │ best_bound     │ gap %    │ time(s) │
+├────────────┼──────────┼──────────┼──────────┼──────────┼────────────────┼────────────────┼──────────┼─────────┤
+│ root-lb    │        0 │        1 │        0 │        0 │            n/a │           -104 │      n/a │   0.009 │
+│ ws-sa      │        0 │        1 │        0 │        0 │            -76 │           -104 │    26.92 │   0.017 │
+│ expand     │      200 │      201 │        0 │        0 │            -76 │           -104 │    26.92 │   0.904 │
+│ progress   │      602 │      121 │      576 │        0 │            -76 │           -102 │    25.49 │   2.226 │
+│ progress   │      962 │      150 │      885 │        3 │            -76 │           -102 │    25.49 │   2.326 │
+│ progress   │     1282 │      130 │     1222 │        5 │            -76 │           -102 │    25.49 │   2.426 │
+│ progress   │     1555 │      139 │     1473 │       11 │            -76 │           -102 │    25.49 │   2.527 │
+│ progress   │     1800 │      166 │     1683 │       13 │            -76 │           -102 │    25.49 │   2.627 │
+│ progress   │     2038 │      171 │     1901 │       22 │            -76 │           -102 │    25.49 │   2.731 │
+│ progress   │     2333 │      156 │     2187 │       36 │            -76 │           -102 │    25.49 │   2.831 │
+│ progress   │     2654 │      139 │     2499 │       48 │            -76 │           -102 │    25.49 │   2.931 │
+│ progress   │     3024 │      192 │     2791 │       60 │            -76 │           -102 │    25.49 │   3.032 │
+│ progress   │     3328 │      158 │     3117 │       67 │            -76 │           -102 │    25.49 │   3.132 │
+│ progress   │     3598 │      150 │     3368 │       73 │            -76 │           -102 │    25.49 │   3.232 │
+│ progress   │     3855 │      168 │     3595 │       82 │            -76 │           -100 │    24.00 │   3.332 │
+│ progress   │     4130 │      194 │     3824 │       90 │            -76 │           -100 │    24.00 │   3.432 │
+│ progress   │     4394 │      165 │     4104 │       98 │            -76 │           -100 │    24.00 │   3.532 │
+│ progress   │     4698 │      153 │     4377 │      115 │            -76 │           -100 │    24.00 │   3.632 │
+│ progress   │     5007 │       96 │     4729 │      122 │            -76 │           -100 │    24.00 │   3.732 │
+│ progress   │     5353 │      182 │     4962 │      137 │            -76 │           -100 │    24.00 │   3.832 │
+│ progress   │     5698 │      159 │     5312 │      146 │            -76 │           -100 │    24.00 │   3.932 │
+│ progress   │     6045 │      123 │     5677 │      152 │            -76 │            -98 │    22.45 │   4.032 │
+│ progress   │     6386 │       75 │     6054 │      158 │            -76 │            -98 │    22.45 │   4.132 │
+│ progress   │     6677 │        3 │     6407 │      162 │            -76 │            -98 │    22.45 │   4.233 │
+│ final      │     6863 │        0 │     6668 │      218 │            -76 │            -76 │     0.00 │   4.737 │
+└────────────┴──────────┴──────────┴──────────┴──────────┴────────────────┴────────────────┴──────────┴─────────┘
+[INFO] small-subproblem enumeration: gray-code (≤25 vars) = 218 subproblems
+[INFO] parallel BnB finished: status=Optimal, time=4.737s, threads=96, explored=6863, pruned=6668, best_bound=-76
+[INFO] lifted solution: obj = -76, best_bound = -76, solution = ++--++---+-+--++-+-++--++-++-+---++-----
+[INFO] solution written to ./05-sourlas-codes/results/hues_sg//solutions/sourlas_n040_m120_k03_p0150_s06.sol
+
+══════════════════════════════════════
+  HUES Result  (BnB)
+──────────────────────────────────────
+  status     : Optimal
+  objective  : -76
+  best bound : -76
+  time       : 4.737 s
+  tts        : 0.008 s
+  explored   : 6863
+  unexplored : 0
+  pruned     : 6668
+  solution   : ++--++---+-+--++-+-++--++-++-+---++-----
+══════════════════════════════════════

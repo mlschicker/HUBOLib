@@ -1,0 +1,8 @@
+[package]
+name = "golay_gen"
+version = "0.1.0"
+edition = "2024"
+
+# Golay-pair instances are fully specified by the sequence length L.
+
+[dependencies]

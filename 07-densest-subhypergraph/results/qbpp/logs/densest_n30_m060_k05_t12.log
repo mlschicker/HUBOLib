@@ -1,0 +1,64 @@
+=== Run environment ===
+Date:        2026-05-16 05:38:00 +0200
+Host:        htc-gpu112.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      38%
+GPU:
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.126.20, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./07-densest-subhypergraph/models/hubo/instances/densest_n30_m060_k05_t12.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./07-densest-subhypergraph/results/qbpp//logs/densest_n30_m060_k05_t12.log
+Sol file:    ./07-densest-subhypergraph/results/qbpp//solutions/densest_n30_m060_k05_t12.sol
+
+Variables:   30
+Terms:       525
+Var type:    BIN
+Offset:      0
+
+Warning: exhaustive solver is O(2^n) — 30 variables may take very long
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.004s Energy = -1403
+TTS = 0.004s Energy = -2684
+TTS = 0.004s Energy = -3843
+TTS = 0.004s Energy = -4880
+TTS = 0.004s Energy = -5795
+TTS = 0.004s Energy = -6588
+TTS = 0.004s Energy = -7259
+TTS = 0.004s Energy = -7808
+TTS = 0.005s Energy = -8235
+TTS = 0.005s Energy = -8540
+TTS = 0.005s Energy = -8723
+TTS = 0.005s Energy = -8724
+TTS = 0.005s Energy = -8784
+TTS = 0.005s Energy = -8785
+TTS = 0.006s Energy = -8786
+TTS = 0.006s Energy = -8787
+TTS = 0.009s Energy = -8788
+TTS = 0.033s Energy = -8789
+TTS = 0.209s Energy = -8790
+
+=== Result ===
+Incumbent:   -8790.000000
+Wall time:   3.845s
+TTS:         0.209s
+Solution:    [1 1 0 0 0 0 1 0 1 1 0 1 0 1 0 1 0 0 1 1 0 0 1 0 0 0 0 1 0 0]

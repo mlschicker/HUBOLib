@@ -1,0 +1,62 @@
+FICO Xpress v9.8.1, Hyper, solve started 2:23:48, May 24, 2026
+Heap usage: 436KB (peak 436KB, 73KB system)
+Minimizing MIQCQP random_hubo_n030_m060_k02_s01 using up to 96 threads and up to 503GB memory, with these control settings:
+OUTPUTLOG = 1
+THREADS = 96
+TIMELIMIT = 1800
+NLPPOSTSOLVE = 1
+XSLP_DELETIONCONTROL = 0
+XSLP_OBJSENSE = 1
+Original problem has:
+         1 rows           31 cols            1 elements        30 entities
+         1 qrows          60 qrowelem
+Presolved problem has:
+       180 rows           89 cols          420 elements        29 entities
+Presolve finished in 0 seconds
+Heap usage: 1666KB (peak 1666KB, 73KB system)
+
+Coefficient range                    original                 solved        
+  Coefficients   [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  1.00e+00]
+  RHS and bounds [min,max] : [ 1.00e+00,  1.00e+00] / [ 1.00e+00,  1.00e+00]
+  Objective      [min,max] : [ 1.00e+00,  1.00e+00] / [ 2.08e-02,  9.97e+00]
+  Quadratic      [min,max] : [ 2.08e-02,  9.97e+00] / [      0.0,       0.0]
+Autoscaling applied standard scaling
+
+Will try to keep branch and bound tree memory usage below 478.1GB
+ *** Solution found:      .000000   Time:   0.00    Heuristic: T ***
+Starting concurrent solve with dual (1 thread)
+
+ Concurrent-Solve,   0s
+            Dual        
+    objective   dual inf
+ D -125.59239   .0000000
+                        
+------- optimal --------
+Concurrent statistics:
+           Dual: 52 simplex iterations, 0.00s
+Optimal solution found
+ 
+   Its         Obj Value      S   Ninf  Nneg   Sum Dual Inf  Time
+    52       -125.592394      D      0     0        .000000     0
+Dual solved problem
+  52 simplex iterations in 0.00 seconds at time 0
+
+Final objective                       : -1.255923938016862e+02
+  Max primal violation      (abs/rel) :       0.0 /       0.0
+  Max dual violation        (abs/rel) :       0.0 /       0.0
+  Max complementarity viol. (abs/rel) :       0.0 /       0.0
+
+Starting root cutting & heuristics
+Deterministic mode with up to 9 additional threads
+ 
+ Its Type    BestSoln    BestBound   Sols    Add    Del     Gap     GInf   Time
+k         -125.592394  -125.592394      2                  0.00%       0      0
+ *** Search completed ***
+Uncrunching matrix
+Final MIP objective                   : -1.255923938016862e+02
+Final MIP bound                       : -1.255923938016862e+02
+  Solution time / primaldual integral :      0.01s/ 78.455607%
+  Work / work units per second        :      0.00 /      0.10
+  Number of solutions found / nodes   :         2 /         1
+  Max primal violation      (abs/rel) :       0.0 /       0.0
+  Max integer violation     (abs    ) :       0.0

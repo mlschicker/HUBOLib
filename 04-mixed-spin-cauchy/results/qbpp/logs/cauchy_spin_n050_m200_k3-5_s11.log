@@ -1,0 +1,171 @@
+=== Run environment ===
+Date:        2026-05-19 01:38:52 +0200
+Host:        htc-gpu112.zib.de
+QUBO++ ver:  2026.05.09
+CPU:
+  Architecture:                            x86_64
+  CPU(s):                                  128
+  Model name:                              AMD EPYC 9335 32-Core Processor
+  Thread(s) per core:                      2
+  Core(s) per socket:                      32
+  Socket(s):                               2
+  CPU(s) scaling MHz:                      39%
+GPU:
+  NVIDIA H200 NVL, 580.159.04, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.159.04, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.159.04, 143771 MiB, 0 MiB
+  NVIDIA H200 NVL, 580.159.04, 143771 MiB, 0 MiB
+
+=== QBPP HUBO Runner ===
+File:        ./04-mixed-spin-cauchy/models/spin/instances/cauchy_spin_n050_m200_k3-5_s11.hubo
+Solver:      exhaustive
+Verbose:     on
+Log file:    ./04-mixed-spin-cauchy/results/qbpp//logs/cauchy_spin_n050_m200_k3-5_s11.log
+Sol file:    ./04-mixed-spin-cauchy/results/qbpp//solutions/cauchy_spin_n050_m200_k3-5_s11.sol
+
+Variables:   50
+Terms:       200
+Var type:    SPIN (s_i = 2*x_i - 1)
+Offset:      0
+
+Warning: exhaustive solver is O(2^n) — 50 variables may take very long
+
+Scaling coefficients by 1000000000 for integer arithmetic
+  (solver 'Energy' output is scaled — divide by 1000000000 for true value)
+
+Building expression...
+QUBO++ Ver. 2026.05.09
+No license key. Run `qbpp-license -s` to obtain a sign-up code, then register at https://qubo-plus.github.io/portal/ to receive a Trial license.
+Variable Limit: 100/100 (CPU/GPU)
+Simplifying (binary domain)...
+
+Running ExhaustiveSolver (full enumeration)...
+TTS = 0.005s Energy = 123058200012
+TTS = 0.005s Energy = 110532233076
+TTS = 0.005s Energy = 110508485882
+TTS = 0.005s Energy = 105403458972
+TTS = 0.005s Energy = 104113616940
+TTS = 0.005s Energy = 104089869746
+TTS = 0.005s Energy = -213190166
+TTS = 0.005s Energy = -1186396174
+TTS = 0.005s Energy = -2158761804
+TTS = 0.005s Energy = -34067100986
+TTS = 0.005s Energy = -37721409110
+TTS = 0.005s Energy = -39239091628
+TTS = 0.005s Energy = -42451104020
+TTS = 0.005s Energy = -42496598236
+TTS = 0.005s Energy = -44014280754
+TTS = 0.005s Energy = -45327869980
+TTS = 0.005s Energy = -48642136390
+TTS = 0.005s Energy = -52774797670
+TTS = 0.005s Energy = -53747163300
+TTS = 0.005s Energy = -58805316048
+TTS = 0.005s Energy = -59329163420
+TTS = 0.005s Energy = -60301529050
+TTS = 0.005s Energy = -60700638648
+TTS = 0.005s Energy = -67072380622
+TTS = 0.005s Energy = -68568593624
+TTS = 0.005s Energy = -69363428022
+TTS = 0.005s Energy = -70055812120
+TTS = 0.005s Energy = -70485487138
+TTS = 0.005s Energy = -71457852768
+TTS = 0.005s Energy = -71922243958
+TTS = 0.005s Energy = -85214796514
+TTS = 0.005s Energy = -87309221260
+TTS = 0.005s Energy = -87403393614
+TTS = 0.005s Energy = -87833068632
+TTS = 0.005s Energy = -95230745132
+TTS = 0.005s Energy = -95319196554
+TTS = 0.005s Energy = -100424223464
+TTS = 0.005s Energy = -101737812690
+TTS = 0.005s Energy = -101829712776
+TTS = 0.005s Energy = -101897622674
+TTS = 0.005s Energy = -105874375274
+TTS = 0.005s Energy = -108874342034
+TTS = 0.005s Energy = -111392891994
+TTS = 0.005s Energy = -122789954468
+TTS = 0.006s Energy = -123123072636
+TTS = 0.006s Energy = -125390573436
+TTS = 0.006s Energy = -128264089946
+TTS = 0.006s Energy = -128561423612
+TTS = 0.006s Energy = -130673209454
+TTS = 0.006s Energy = -135076124090
+TTS = 0.006s Energy = -140796723840
+TTS = 0.006s Energy = -142077538810
+TTS = 0.006s Energy = -143226200500
+TTS = 0.006s Energy = -143747770194
+TTS = 0.006s Energy = -145978087056
+TTS = 0.006s Energy = -146195969090
+TTS = 0.006s Energy = -146717538784
+TTS = 0.006s Energy = -148088447574
+TTS = 0.006s Energy = -150649592052
+TTS = 0.006s Energy = -150873935590
+TTS = 0.006s Energy = -151613387318
+TTS = 0.007s Energy = -154390653828
+TTS = 0.007s Energy = -160111253578
+TTS = 0.007s Energy = -161969531176
+TTS = 0.007s Energy = -170328668220
+TTS = 0.007s Energy = -173576556460
+TTS = 0.007s Energy = -179975933226
+TTS = 0.007s Energy = -180420797174
+TTS = 0.007s Energy = -209336048440
+TTS = 0.007s Energy = -216355672572
+TTS = 0.007s Energy = -222209732450
+TTS = 0.007s Energy = -230001683912
+TTS = 0.007s Energy = -237307744696
+TTS = 0.007s Energy = -243707121462
+TTS = 0.007s Energy = -245041434138
+TTS = 0.007s Energy = -251109719638
+TTS = 0.007s Energy = -252904974508
+TTS = 0.007s Energy = -262712847890
+TTS = 0.007s Energy = -262881689194
+TTS = 0.007s Energy = -266360822850
+TTS = 0.008s Energy = -267449790154
+TTS = 0.008s Energy = -269459662116
+TTS = 0.009s Energy = -276571865216
+TTS = 0.009s Energy = -276930909394
+TTS = 0.009s Energy = -279767478242
+TTS = 0.009s Energy = -282887142688
+TTS = 0.009s Energy = -291618564858
+TTS = 0.009s Energy = -295776411008
+TTS = 0.009s Energy = -298696883408
+TTS = 0.009s Energy = -304550943286
+TTS = 0.009s Energy = -304943368516
+TTS = 0.009s Energy = -307210869316
+TTS = 0.010s Energy = -311538676518
+TTS = 0.010s Energy = -314759351056
+TTS = 0.010s Energy = -316058312148
+TTS = 0.010s Energy = -316684072596
+TTS = 0.010s Energy = -319231792954
+TTS = 0.010s Energy = -320284854386
+TTS = 0.011s Energy = -322972462248
+TTS = 0.011s Energy = -330787017450
+TTS = 0.011s Energy = -331526469178
+TTS = 0.011s Energy = -343057079798
+TTS = 0.011s Energy = -347874295620
+TTS = 0.015s Energy = -351238126840
+TTS = 0.015s Energy = -355563098564
+TTS = 0.015s Energy = -363686588966
+TTS = 0.015s Energy = -363925747624
+TTS = 0.016s Energy = -369343165852
+TTS = 0.016s Energy = -373807865110
+TTS = 0.016s Energy = -374547316838
+TTS = 0.017s Energy = -382536672984
+TTS = 0.017s Energy = -388815000952
+TTS = 0.017s Energy = -392180054532
+TTS = 0.017s Energy = -393166989422
+TTS = 0.017s Energy = -397762238112
+TTS = 0.018s Energy = -405143717468
+TTS = 0.533s Energy = -410019994694
+TTS = 1.271s Energy = -410785526084
+TTS = 1.271s Energy = -416774798948
+TTS = 8.246s Energy = -417760151068
+TTS = 9.437s Energy = -422824976704
+TTS = 9.845s Energy = -424784403746
+TTS = 9.988s Energy = -426095262984
+TTS = 10.044s Energy = -428046815840
+TTS = 13.305s Energy = -429224491188
+TTS = 84.639s Energy = -430972204338
+TTS = 84.640s Energy = -437237519356
+TTS = 99.166s Energy = -444070993540
+TTS = 666.007s Energy = -446198934008
