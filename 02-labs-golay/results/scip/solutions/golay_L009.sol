@@ -1,0 +1,9 @@
+objective value:                                   16
+x0                                                  1 	(obj:0)
+x4                                                  1 	(obj:0)
+x6                                                  1 	(obj:0)
+x7                                                  1 	(obj:0)
+x9                                                  1 	(obj:0)
+x12                                                 1 	(obj:0)
+x17                                                 1 	(obj:0)
+z                                                  16 	(obj:1)

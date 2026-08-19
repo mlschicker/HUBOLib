@@ -1,0 +1,12 @@
+objective value:                                   44
+x1                                                  1 	(obj:0)
+x5                                                  1 	(obj:0)
+x7                                                  1 	(obj:0)
+x10                                                 1 	(obj:0)
+x19                                                 1 	(obj:0)
+x20                                                 1 	(obj:0)
+x23                                                 1 	(obj:0)
+x24                                                 1 	(obj:0)
+x25                                                 1 	(obj:0)
+x27                                                 1 	(obj:0)
+z                                                  44 	(obj:1)

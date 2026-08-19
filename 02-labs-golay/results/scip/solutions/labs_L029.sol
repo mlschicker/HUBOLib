@@ -1,0 +1,12 @@
+objective value:                                  138
+x1                                                  1 	(obj:0)
+x6                                                  1 	(obj:0)
+x10                                                 1 	(obj:0)
+x12                                                 1 	(obj:0)
+x15                                                 1 	(obj:0)
+x16                                                 1 	(obj:0)
+x17                                                 1 	(obj:0)
+x18                                                 1 	(obj:0)
+x25                                                 1 	(obj:0)
+x28                                                 1 	(obj:0)
+z                                                 138 	(obj:1)

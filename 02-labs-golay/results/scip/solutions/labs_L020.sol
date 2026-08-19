@@ -1,0 +1,9 @@
+objective value:                                   26
+x2                                                  1 	(obj:0)
+x3                                                  1 	(obj:0)
+x5                                                  1 	(obj:0)
+x6                                                  1 	(obj:0)
+x11                                                 1 	(obj:0)
+x16                                                 1 	(obj:0)
+x18                                                 1 	(obj:0)
+z                                                  26 	(obj:1)

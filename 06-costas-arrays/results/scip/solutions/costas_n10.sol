@@ -1,0 +1,11 @@
+objective value:                                    0
+x7                                                  1 	(obj:0)
+x11                                                 1 	(obj:0)
+x20                                                 1 	(obj:0)
+x36                                                 1 	(obj:0)
+x48                                                 1 	(obj:0)
+x53                                                 1 	(obj:0)
+x64                                                 1 	(obj:0)
+x72                                                 1 	(obj:0)
+x85                                                 1 	(obj:0)
+x99                                                 1 	(obj:0)

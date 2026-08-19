@@ -1,0 +1,12 @@
+objective value:                    -152.469601968154
+x1                                                  1 	(obj:0)
+x3                                                  1 	(obj:0)
+x10                                                 1 	(obj:0)
+x27                                                 1 	(obj:0)
+x30                                                 1 	(obj:0)
+x31                                                 1 	(obj:0)
+x32                                                 1 	(obj:0)
+x35                                                 1 	(obj:0)
+x37                                                 1 	(obj:0)
+x38                                                 1 	(obj:0)
+z                                   -152.469601968154 	(obj:1)

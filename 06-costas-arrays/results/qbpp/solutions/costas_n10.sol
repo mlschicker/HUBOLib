@@ -1,0 +1,110 @@
+# QBPP runner solution
+# date     = 2026-05-16 05:37:51 +0200
+# input    = ./06-costas-arrays/models/hubo/instances/costas_n10.hubo
+# solver   = exhaustive
+# var_type = BIN
+# n        = 100
+# energy   = 232.000000
+# wall_s   = 86.143
+# tts_s    = 23.139
+# Format: one variable per line, '*' = free (eliminated by simplify)
+0
+0
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+0
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+0
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0

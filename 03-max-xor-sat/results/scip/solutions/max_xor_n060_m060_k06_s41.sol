@@ -1,0 +1,9 @@
+objective value:                                  -30
+x2                                                  1 	(obj:0)
+x8                                                  1 	(obj:0)
+x11                                                 1 	(obj:0)
+x24                                                 1 	(obj:0)
+x29                                                 1 	(obj:0)
+x30                                                 1 	(obj:0)
+x49                                                 1 	(obj:0)
+z                                                 -30 	(obj:1)
